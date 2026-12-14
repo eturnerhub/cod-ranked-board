@@ -9,7 +9,7 @@ This file has every callout and objective on the board, plus the workflow for An
 1. Use physical, descriptive location names that are short and fast to say in comms.
 2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Conveyor Ramp` / `Loading Ramp` / `Fans Ramp` / `Alley Ramp` not `Ramp`, `Storage Cut` not `Cut`).
 3. Avoid bare colors on roads/streets (save colors for buildings/distinct objects) and avoid compass directions (`West Cut`, `North Alley`, etc.).
-4. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
+4. Avoid abbreviations, clipped slang, or cryptic shorthand (`Generators` not `Gens`, `Bulldozer` not `Dozer`, `Semi Truck` not `Semi`, `Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
 5. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
 6. Only include names actually used by pros or the competitive community (TacMaps.gg, CDL broadcasts & pro listen-ins, RankKD, official tac maps). Every callout needs a real source.
 7. Edit `callouts/<map>.csv` directly (place `x,y` on the actual feature, or leave blank to compute from `cell` + `spot`), then run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt`.
@@ -23,7 +23,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
-Callouts already on the board (34):
+Callouts already on the board (36):
 
 * Flowers: B2 SE
 * Spawn Street: C2 center
@@ -59,6 +59,8 @@ Callouts already on the board (34):
 * Coffee: G7 W
 * Hostel: B2 N
 * Gardens: H7 NE
+* Balcony: F3 S
+* Fire Crates: G3 center
 
 Objectives:
 
@@ -80,7 +82,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
-Callouts already on the board (34):
+Callouts already on the board (37):
 
 * Chopper: C1 S
 * Convoy: E1 SE
@@ -93,9 +95,9 @@ Callouts already on the board (34):
 * Maps: F2 SE
 * Courtyard: G2 S
 * Hut: G2 E
-* Gens: H2 E
+* Generators: H2 E
 * Side Road: H2 N
-* Semi: C3 S
+* Semi Truck: C3 S
 * Crane: C3 NE
 * Oil Tanker: C3 NW
 * Balcony: E3 W
@@ -116,6 +118,9 @@ Callouts already on the board (34):
 * Statue: H4 E
 * Garage: D4 NW
 * Mural: I5 NW
+* Pipes: F2 SW
+* Ladder: F3 NE
+* Square: E3 SW
 
 Objectives:
 
@@ -146,7 +151,7 @@ Callouts already on the board (32):
 * Tarp: F2 SE
 * Water Hop: F2 NW
 * Water: G2 NE
-* Gens: I2 SW
+* Generators: I2 SW
 * Pit Ramp: B3 NE
 * Pit Box: C3 W
 * Lockers: D3 NE
@@ -166,7 +171,7 @@ Callouts already on the board (32):
 * Yellow Crate: H5 W
 * Forklift: D6 NE
 * Pallets: D6 S
-* Dozer: E6 center
+* Bulldozer: E6 center
 * Packing: F6 NE
 * Back Alley: H6 S
 * Garage: E7 NW
@@ -190,7 +195,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (39):
+Callouts already on the board (41):
 
 * Engine: G2 W
 * Office: I3 W
@@ -206,7 +211,7 @@ Callouts already on the board (39):
 * Control Platform: C7 NW
 * Mid Cut: E7 N
 * Mid: F7 N
-* Gens: H7 NE
+* Generators: H7 NE
 * Dark: B8 NW (under)
 * Pool: C8 N
 * Reactor: D8 center
@@ -231,6 +236,8 @@ Callouts already on the board (39):
 * Barrels: H12 S
 * Statue: F14 N
 * Street Door: F5 S
+* Blue Platform: H11 SE
+* Lights: C10 S
 
 Objectives:
 
@@ -238,7 +245,7 @@ Objectives:
 * Hardpoint P2 "Barrels": H12 center
 * Hardpoint P3 "Mid": F7 N
 * Hardpoint P4 "Flood": C12 E
-* Hardpoint P5 "Gens": I7 NW
+* Hardpoint P5 "Generators": I7 NW
 * Search & Destroy A bomb site: C9 center
 * Search & Destroy B bomb site: I10 NE
 * Start spawn North start (Engine, Office): F2 center
@@ -248,7 +255,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (37):
+Callouts already on the board (42):
 
 * Scaffold: F1 E
 * Parking: A2 center
@@ -279,7 +286,7 @@ Callouts already on the board (37):
 * Dark: H3 N (under)
 * Glass: H3 S
 * Square: D4 NW
-* Gens: E4 W
+* Generators: E4 W
 * AC: F4 W
 * Water Tower: G4 center
 * Dish: H4 center
@@ -287,6 +294,11 @@ Callouts already on the board (37):
 * Graffiti: J4 W
 * HVAC: C4 center
 * Tower: I4 N
+* Mid Cut: F3 N
+* Greenhouse: I2 W
+* Skylight: H3 center
+* Catwalk: H4 N
+* Pigeons: G3 SE
 
 Objectives:
 
@@ -305,7 +317,7 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (41):
+Callouts already on the board (44):
 
 * Elbow: B1 SE
 * Shack: D1 SW
@@ -343,11 +355,14 @@ Callouts already on the board (41):
 * Mid Alley: G5 N
 * Vent: G5 NE (under)
 * Server: H5 SW
-* Gens: I5 SW
+* Generators: I5 SW
 * Garage: C5 S
 * Green Crates: D6 NW
 * Bridge: F6 NW
 * Depot: I4 NE
+* Back Medical: J1 S
+* Substation: J5 center
+* Fuel: B3 N
 
 Objectives:
 
@@ -413,7 +428,7 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: `grid/silkworm-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg)
 
-Callouts already on the board (30):
+Callouts already on the board (34):
 
 * Court: E2 center
 * Warehouse: F2 E
@@ -445,6 +460,10 @@ Callouts already on the board (30):
 * Apartments: B8 center
 * Crosswalk: D3 S
 * Cars: E8 E
+* Apartment Stairs: C8 SE
+* Karaoke: E3 S
+* Barbecue: G3 W
+* Mid Cut: F5 S
 
 Objectives:
 

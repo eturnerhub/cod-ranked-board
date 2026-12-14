@@ -10,9 +10,9 @@ Top TV,E2,W,0.4184,0.3465,3,,RankKD MW4 map guide
 Maps,F2,SE,0.5921,0.3670,2,,RankKD MW4 map guide
 Courtyard,G2,S,0.6559,0.4204,1,,RankKD MW4 map guide
 Hut,G2,E,0.6901,0.3272,1,,RankKD MW4 map guide (Hardpoint name)
-Gens,H2,E,0.7717,0.3535,2,,RankKD MW4 map guide
+Generators,H2,E,0.7717,0.3535,2,,RankKD MW4 map guide
 Side Road,H2,N,0.7498,0.2230,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Semi,C3,S,0.2500,0.6021,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (32:37, 36:24); https://www.youtube.com/watch?v=TFQfoGqT0pI (27:58, 30:30)"
+Semi Truck,C3,S,0.2500,0.6021,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (32:37, 36:24); https://www.youtube.com/watch?v=TFQfoGqT0pI (27:58, 30:30)"
 Crane,C3,NE,0.2674,0.4259,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Oil Tanker,C3,NW,0.2182,0.4488,3,,RankKD MW4 map guide
 Balcony,E3,W,0.4076,0.5175,2,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (8:03); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:53) (was Plat)
@@ -33,3 +33,6 @@ Loading Ramp,G4,SE,0.7150,0.7980,3,,https://www.tacmaps.gg/
 Statue,H4,E,0.7994,0.7541,2,,RankKD MW4 map guide
 Garage,D4,NW,0.3220,0.6480,2,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
 Mural,I5,NW,0.8100,0.8550,3,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+Pipes,F2,SW,0.5332,0.4126,3,,https://www.tacmaps.gg/
+Ladder,F3,NE,0.5850,0.4850,3,,https://www.tacmaps.gg/
+Square,E3,SW,0.4170,0.6021,3,,https://www.tacmaps.gg/

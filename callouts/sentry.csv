@@ -35,8 +35,11 @@ Catwalk,F5,center,0.5480,0.7818,2,,RankKD MW4 map guide
 Mid Alley,G5,N,0.6347,0.6823,2,,RankKD MW4 map guide
 Vent,G5,NE,0.6724,0.7181,3,under,RankKD MW4 map guide
 Server,H5,SW,0.7260,0.8426,1,,RankKD MW4 map guide
-Gens,I5,SW,0.8150,0.8450,2,,RankKD MW4 map guide
+Generators,I5,SW,0.8150,0.8450,2,,RankKD MW4 map guide
 Garage,C5,S,0.2420,0.8250,1,,RankKD MW4 map guide
 Green Crates,D6,NW,0.3170,0.8784,3,,https://www.tacmaps.gg/
 Bridge,F6,NW,0.5239,0.8805,1,,RankKD MW4 map guide (Hardpoint name)
 Depot,I4,NE,0.8950,0.5650,2,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+Back Medical,J1,S,0.9337,0.1319,3,,RankKD MW4 map guide
+Substation,J5,center,0.9420,0.7650,2,,Official MW4 Sentry map description (callofduty.com)
+Fuel,B3,N,0.1550,0.3850,3,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
