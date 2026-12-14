@@ -6,12 +6,14 @@ This file has every callout and objective on the board, plus the workflow for An
 
 `callouts/*.csv` is the single source of truth. When updating callouts:
 
-1. Use physical, descriptive location names that make sense on the map.
-2. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffolding` not `Skaffold`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
-3. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
-4. Only include names actually used by pros or the competitive community (TacMaps.gg, CDL broadcasts & pro listen-ins, RankKD, official tac maps). Every callout needs a real source.
-5. Edit `callouts/<map>.csv` directly (place `x,y` on the actual feature, or leave blank to compute from `cell` + `spot`), then run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt`.
-6. Open a pull request against `main`. Merging to `main` automatically deploys `board/` to GitHub Pages.
+1. Use physical, descriptive location names that are short and fast to say in comms.
+2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Bridge Ramp` / `Loading Ramp` not `Ramp`, `Storage Cut` not `Cut`).
+3. Avoid bare colors on roads/streets (save colors for buildings/distinct objects) and avoid compass directions (`West Cut`, `North Alley`, etc.).
+4. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
+5. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
+6. Only include names actually used by pros or the competitive community (TacMaps.gg, CDL broadcasts & pro listen-ins, RankKD, official tac maps). Every callout needs a real source.
+7. Edit `callouts/<map>.csv` directly (place `x,y` on the actual feature, or leave blank to compute from `cell` + `spot`), then run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt`.
+8. Open a pull request against `main`. Merging to `main` automatically deploys `board/` to GitHub Pages.
 
 ## How the grid works
 
@@ -24,7 +26,7 @@ Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. G
 Callouts already on the board (32):
 
 * Flowers: B2 SE
-* Yellow Street: C2 center
+* Spawn Street: C2 center
 * Landing: D2 N
 * Fish Truck: F2 SW
 * Water: G2 center
@@ -83,7 +85,7 @@ Callouts already on the board (32):
 * Missile Truck: G1 SW
 * Nuke: C2 SE
 * Hangar: D2 S
-* Hop Up: E2 E
+* Mid Hop: E2 E
 * Showers: E2 S
 * Top TV: E2 W
 * Maps: F2 SE
@@ -108,7 +110,7 @@ Callouts already on the board (32):
 * Fences: D4 S
 * Missile Room: E4 E
 * Loading: G4 E
-* Ramp: G4 SE
+* Loading Ramp: G4 SE
 * Statue: H4 E
 
 Objectives:
@@ -138,7 +140,7 @@ Callouts already on the board (31):
 * Refinery: E2 S
 * Water Stairs: E2 N
 * Tarp: F2 SE
-* Hop Up: F2 NW
+* Water Hop: F2 NW
 * Water: G2 NE
 * Gens: I2 SW
 * Pit Ramp: B3 NE
@@ -150,9 +152,9 @@ Callouts already on the board (31):
 * Silos: B4 W
 * Metal Truck: C4 NE
 * Washroom: H4 NE
-* Ramp: H4 W
+* Bridge Ramp: H4 W
 * Gate: J4 NW
-* West Cut: C5 NW
+* Silo Cut: C5 NW
 * Fire: E5 NW
 * Main Road: F5 N
 * Jeep: G5 N
@@ -196,7 +198,7 @@ Callouts already on the board (39):
 * Sign: I5 N
 * Printer: D6 N
 * Pillars: I6 NE
-* Platform: C7 NW
+* Control Platform: C7 NW
 * Mid Cut: E7 N
 * Mid: F7 S
 * Dock: F7 NE
@@ -255,7 +257,7 @@ Callouts already on the board (36):
 * Patio: E2 N
 * Construction: G2 NW
 * Pallets: F2 S
-* Cut: G2 S
+* Storage Cut: G2 S
 * Storage: G2 SE
 * Sandbags: H2 NW
 * Garden: I2 SW
@@ -310,7 +312,7 @@ Callouts already on the board (40):
 * Mid Street: F2 S
 * Green: G2 NW
 * Freezer: H2 NW
-* Stairs: H2 center
+* Medical Stairs: H2 center
 * Medical: J2 NW
 * Main Gate: A3 SW
 * Driveway: C3 NW
@@ -330,14 +332,14 @@ Callouts already on the board (40):
 * Silos: D5 NE
 * Dome: E5 SE
 * Office: E5 NW
-* Hole: E5 W
+* Office Hole: E5 W
 * Catwalk: F5 center
 * Mid Alley: G5 N
 * Vent: G5 NE
 * Server: H5 SW
 * Gens: I5 SW
 * Garage: C6 NW
-* Crates: D6 NW
+* Green Crates: D6 NW
 * Bridge: F6 NW
 
 Objectives:
@@ -372,16 +374,16 @@ Callouts already on the board (34):
 * Loading: B8 N
 * Stockpiles: B8 SE
 * Catwalk: C8 SW
-* Steps: D8 S
+* Mid Steps: D8 S
 * Forklift: F8 W
 * Scaffold: G8 NW
 * Overpass: H8 W
 * Garage Alley: I8 NE
-* Ramp: C9 W
+* Bridge Ramp: C9 W
 * Bridge: F9 NW
 * Under Bridge: F9 S
 * Posters: D10 SE
-* Hop Up: F10 NW
+* Truck Hop: F10 NW
 * Tunnel: H10 E
 * Red: B11 E
 * Trucks: E11 NE
@@ -421,7 +423,7 @@ Callouts already on the board (27):
 * Music: I6 center
 * Back Alley: B7 center
 * Main Street: E7 NW
-* Yellow: G7 SE
+* Store Street: G7 SE
 * Counter: I7 SE
 * Store: H8 NE
 * Crab: F9 SW
