@@ -1,7 +1,7 @@
 name,cell,spot,x,y,weight,level,source
 Catwalk,D1,SE,0.3789,0.1300,2,,RankKD MW4 map guide
 Pit,C2,N,0.2586,0.1740,1,,RankKD MW4 map guide
-Refinery,E2,SE,0.4750,0.2700,1,,https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lithium; https://www.tacmaps.gg/
+Refinery,E2,SE,0.4820,0.2700,1,,https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lithium; https://www.tacmaps.gg/
 Water Stairs,E2,N,0.4500,0.1735,3,,https://www.tacmaps.gg/
 Tarp,F2,SE,0.5994,0.2680,2,,RankKD MW4 map guide
 Water Hop Up,F2,NW,0.5170,0.1735,3,,https://www.tacmaps.gg/
@@ -11,13 +11,13 @@ Pit Ramp,B3,NE,0.1830,0.3218,3,,https://www.tacmaps.gg/
 Pit Box,C3,W,0.2320,0.3550,3,,https://www.tacmaps.gg/
 Lockers,D3,NE,0.3703,0.3179,2,,RankKD MW4 map guide
 Fans,F3,NE,0.5880,0.3350,3,,https://www.tacmaps.gg/
-Bridge,G3,S,0.6500,0.4197,1,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (38:02); https://www.youtube.com/watch?v=Qn5T4WrqfVE (39:30, 54:16, Empire listen-in); https://www.youtube.com/watch?v=r7NJMFJUgO8 (51:40, OpTic listen-in)"
+Bridge,G3,S,0.6560,0.4197,1,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (38:02); https://www.youtube.com/watch?v=Qn5T4WrqfVE (39:30, 54:16, Empire listen-in); https://www.youtube.com/watch?v=r7NJMFJUgO8 (51:40, OpTic listen-in)"
 Underpass,G3,N,0.6627,0.3386,2,under,RankKD MW4 map guide
 Silos,B4,W,0.1253,0.4956,1,,RankKD MW4 map guide
-Metal Truck,C4,NE,0.2740,0.4872,3,,https://www.tacmaps.gg/
-Washroom,H3,S,0.7350,0.4250,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Metal Truck,C4,NE,0.2860,0.4920,3,,https://www.tacmaps.gg/
+Washroom,H3,S,0.7400,0.4150,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Bridge Ramp,H4,W,0.7081,0.5206,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Back Gate,J4,NW,0.9306,0.4849,2,,Official tac map (callofduty.com)
+Back Gate,J4,W,0.9150,0.4950,2,,Official tac map (callofduty.com)
 Silo Cut,C5,NW,0.2252,0.6387,2,,RankKD MW4 map guide
 Fire,E5,NW,0.4286,0.6311,2,,RankKD MW4 map guide
 Main Road,F5,N,0.5446,0.6350,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
@@ -26,8 +26,8 @@ Dumpster,H5,E,0.7900,0.6850,3,,"https://www.tacmaps.gg/; https://www.youtube.com
 Yellow Crate,H5,W,0.7094,0.6773,3,,RankKD MW4 map guide
 Forklift,D6,NE,0.3921,0.7461,3,,RankKD MW4 map guide
 Pallets,D6,S,0.3500,0.8646,3,,https://www.tacmaps.gg/
-Excavator,E6,center,0.4628,0.8231,3,,Official tac map (callofduty.com)
-Packing,F6,NE,0.5764,0.7900,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Excavator,E6,center,0.4640,0.7950,3,,Official tac map (callofduty.com)
+Packing,F6,NE,0.5680,0.7800,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Back Alley,H6,S,0.7399,0.8497,2,,RankKD MW4 map guide
 Garage,E7,NW,0.4165,0.9011,1,,RankKD MW4 map guide
 Warehouse,D5,E,0.3750,0.6650,1,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)

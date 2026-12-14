@@ -21,7 +21,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Official CoD POIs: Alley, Boathouse, Fish Market, Hostel, Residential. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
-Callouts already on the board (36):
+Callouts already on the board (37):
 
 * Flowers: B2 SE
 * Spawn Street: C2 center
@@ -29,28 +29,28 @@ Callouts already on the board (36):
 * Fish Truck: F2 SW
 * Water: G2 center
 * Houses: B3 NW
-* Spawn Tank: D3 NW
+* Spawn Tank: D3 N
 * Kitchen: E3 S
-* Sushi: E3 W
+* Sushi: E3 center
 * Boat: H2 SW
-* Fire: H3 S
+* Fire: H4 N
 * Courtyard: B4 center
-* Parking: C4 center
+* Parking: C4 S
 * Boxes: D4 center
 * Gate: E4 NE
 * Fish: F4 SE
 * Docks: G4 N
 * Benches: I4 NE
 * Broken: I4 S
-* Red: D5 SW
+* Red: D5 center
 * Mid Cut: E5 SE
-* Mid Tank: E5 NE
+* Mid Tank: E4 S
 * Mid Street: F5 center
 * Street: I5 NW
 * Planters: D6 SE
-* Gun: E6 SW
+* Gun: E6 W
 * White Truck: G6 N
-* Market: G6 SE
+* Market: G6 E
 * Statue: H6 S
 * Alley: E7 E
 * Shed: F7 N
@@ -59,6 +59,7 @@ Callouts already on the board (36):
 * Gardens: H7 NE
 * Balcony: F3 S
 * Fire Crates: G3 center
+* Street Tank: H5 W
 
 Objectives:
 
@@ -82,9 +83,9 @@ Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. O
 
 Callouts already on the board (37):
 
-* Chopper: C1 S
-* Convoy: E1 SE
-* Missile Truck: G1 SW
+* Chopper: C1 SE
+* Convoy: E1 S
+* Missile Truck: F1 SE
 * Nuke: C2 SE
 * Hangar: D2 S
 * Mid Hop Up: E2 E
@@ -110,8 +111,8 @@ Callouts already on the board (37):
 * Water Tower: C4 SE
 * Crate: D4 NE
 * Fences: D4 S
-* Missile Room: F4 NW
-* Loading: G4 E
+* Missile Room: E4 NE
+* Loading: G4 center
 * Loading Ramp: G4 SE
 * Statue: H4 E
 * Garage: D4 NW
@@ -160,7 +161,7 @@ Callouts already on the board (32):
 * Metal Truck: C4 NE
 * Washroom: H3 S
 * Bridge Ramp: H4 W
-* Back Gate: J4 NW
+* Back Gate: J4 W
 * Silo Cut: C5 NW
 * Fire: E5 NW
 * Main Road: F5 N
@@ -208,27 +209,27 @@ Callouts already on the board (41):
 * Pillars: I6 NE
 * Control Platform: C7 NW
 * Mid Cut: E7 N
-* Mid: F7 N
+* Mid: F7 center
 * Generators: H7 NE
 * Dark: B8 NW (under)
 * Pool: C8 N
 * Reactor: D8 center
 * Train Door: F8 center
 * Cans: B9 NE
-* Maintenance: B9 SW
+* Maintenance: B9 S
 * Boxes: D9 SW
 * Broken: D9 E
 * Desk: E9 S
 * Alley: G9 NE
 * Balcony: H9 S
-* Forklift: I9 N
+* Forklift: I9 NW
 * Shed: I9 SW
 * Lockers: E10 center
-* Blue: G10 S
-* Pumps: C11 S
+* Blue: G11 center
+* Pumps: C11 SE
 * Connector: D11 NE
 * Train: F11 N
-* Flood: C12 SE
+* Flood: C12 S
 * Caution: E12 W
 * Waste: G12 SW
 * Barrels: H12 S
@@ -239,7 +240,7 @@ Callouts already on the board (41):
 
 Coverage gap scan candidates (playable floor far from any callout):
 
-* B11 W (`0.1050, 0.6614`) — 1.56 grid cells from Maintenance
+* B11 W (`0.1050, 0.6614`) — 1.57 grid cells from Maintenance
 
 Objectives:
 
@@ -260,11 +261,11 @@ Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Official 
 Callouts already on the board (42):
 
 * Scaffold: F1 E
-* Parking: A2 center
+* Parking: A2 E
 * Cones: B2 S
 * Elevator: B2 NW
 * Vents: B2 NE
-* Fans: C2 SW
+* Fans: C2 S
 * Fans Ramp: C2 NE
 * Electrical: D2 S
 * Bar: E2 E
@@ -275,11 +276,11 @@ Callouts already on the board (42):
 * Storage: G2 SE
 * Sandbags: H2 NW
 * Garden: I2 SW
-* Chopper: B3 S
-* Platform: D3 W
+* Chopper: B3 SE
+* Platform: D3 center
 * Bins: E3 E
 * Connector: E3 SE (under)
-* Laundry: E3 W
+* Laundry: E3 N
 * Stairwell: E3 SW
 * Mid: F3 SW
 * Blue Tarp: F3 SE
@@ -287,7 +288,7 @@ Callouts already on the board (42):
 * Lights: G3 NE
 * Dark: H3 N (under)
 * Glass: H3 S
-* Square: D4 NW
+* Square: D4 N
 * Generators: E4 W
 * AC: F4 W
 * Water Tower: G4 center
@@ -297,7 +298,7 @@ Callouts already on the board (42):
 * HVAC: C4 center
 * Tower: I4 N
 * Mid Cut: F3 N
-* Greenhouse: I2 W
+* Greenhouse: I2 NW
 * Skylight: H3 center
 * Catwalk: H4 N
 * Pigeons: G3 SE
@@ -324,24 +325,24 @@ Callouts already on the board (43):
 * Elbow: B1 SE
 * Shack: D1 SW
 * Overhang: E1 E (under)
-* Barracks: G1 center
+* Barracks: G1 SW
 * Fridge: H1 W
-* Tanker: B2 SE
+* Tanker: B2 E
 * Block: D2 W
 * Trees: D2 NW
 * Mid Street: F2 S
 * Green: G2 NW
 * Freezer: H2 NW
 * Medical Stairs: H2 center
-* Medical: J2 NW
+* Medical: I2 NE
 * Main Gate: A3 SW
-* Driveway: C3 NW
+* Driveway: C3 N
 * Square: F3 center
 * Utility: G3 SE
-* Containers: H3 center
-* Helipad: I3 NE
-* Crash: B4 E
-* White Truck: C4 N
+* Containers: H3 NW
+* Helipad: I2 SE
+* Crash: B4 N
+* White Truck: C4 NE
 * Control: D4 E
 * Mid: E4 NE
 * Broken: F4 center
@@ -359,7 +360,7 @@ Callouts already on the board (43):
 * Server: H5 SW
 * Generators: I5 SW
 * Garage: C5 S
-* Green Crates: D6 NW
+* Green Crates: D6 N
 * Bridge: F6 NW
 * Fuel Depot: I4 NE
 * Back Medical: J1 S
@@ -386,35 +387,35 @@ Callouts already on the board (36):
 * Statue: H3 W
 * Mud: B4 W
 * Trench: C4 NW
-* Smokestack: E4 SW
+* Smokestack: E4 center
 * Platform: H4 NE
 * Barrels: B5 SE
 * Radio: E5 center
-* Garage: H6 SE
+* Garage: H7 NE
 * Gate: D7 E
 * Mid Street: E7 NE
 * Lockers: F7 E
 * Loading: B8 N
-* Stockpiles: B10 S
+* Stockpiles: B10 E
 * Catwalk: C8 SW
 * Mid Steps: D8 S
-* Forklift: F8 W
+* Forklift: E8 E
 * Scaffold: G8 NW
-* Overpass: H8 W
+* Overpass: H8 SW
 * Garage Alley: I8 NE
 * Conveyor Ramp: C9 center
-* Conveyor: F9 NW
+* Conveyor: E9 E
 * Under Conveyor: F9 S (under)
 * Posters: D10 SE
 * Truck Hop Up: F10 NW
-* Tunnel: H10 E (under)
+* Tunnel: H10 center (under)
 * Red: B11 E
 * Trucks: E11 NE
 * Trash: F11 S
 * Sorting: C12 SW
 * Wood: E12 N
-* Blue: F12 SW
-* Office: C14 center
+* Blue: F12 SE
+* Office: D14 W
 * Chute: D6 center
 * Flood Plain: F14 NW
 
@@ -450,18 +451,18 @@ Callouts already on the board (34):
 * Main Street: E7 NW
 * Store Street: G7 SE
 * Counter: I7 SE
-* Store: H8 NE
+* Store: H7 SE
 * Crab: F9 SW
 * Bar: H9 NW
 * Bar Alley: H9 S
 * Tents: I9 N
 * Bikes: A10 NE
 * Tank: F11 N
-* Parking: G11 center
+* Parking: G11 NE
 * Apartments: B8 center
 * Crosswalk: D3 S
 * Cars: E8 E
-* Apartment Stairs: C8 SE
+* Apartment Stairs: D8 W
 * Karaoke: E3 S
 * Barbecue: G3 W
 * Mid Cut: F5 S
