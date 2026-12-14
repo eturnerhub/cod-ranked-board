@@ -80,7 +80,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
-Callouts already on the board (37):
+Callouts already on the board (34):
 
 * Chopper: C1 S
 * Convoy: E1 SE
@@ -110,14 +110,11 @@ Callouts already on the board (37):
 * Water Tower: C4 SE
 * Crate: D4 NE
 * Fences: D4 S
-* Missile Room: E4 E
+* Missile Room: F4 NW
 * Loading: G4 E
 * Loading Ramp: G4 SE
 * Statue: H4 E
-* Garage: D4 N
-* War Room: F2 N
-* Monitors: D2 NE
-* Ladder: F3 NE
+* Garage: D4 NW
 * Mural: I5 NW
 
 Objectives:
@@ -140,11 +137,11 @@ Objectives:
 
 Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: `grid/lithium-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg)
 
-Callouts already on the board (34):
+Callouts already on the board (32):
 
 * Catwalk: D1 SE
 * Pit: C2 N
-* Refinery: E2 S
+* Refinery: E2 SE
 * Water Stairs: E2 N
 * Tarp: F2 SE
 * Water Hop: F2 NW
@@ -158,7 +155,7 @@ Callouts already on the board (34):
 * Underpass: G3 N
 * Silos: B4 W
 * Metal Truck: C4 NE
-* Washroom: H4 NE
+* Washroom: H3 S
 * Bridge Ramp: H4 W
 * Gate: J4 NW
 * Silo Cut: C5 NW
@@ -174,8 +171,6 @@ Callouts already on the board (34):
 * Back Alley: H6 S
 * Garage: E7 NW
 * Warehouse: D5 E
-* Runoff: F1 SE
-* Lab: H3 SW
 
 Objectives:
 
@@ -195,7 +190,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (40):
+Callouts already on the board (39):
 
 * Engine: G2 W
 * Office: I3 W
@@ -203,20 +198,19 @@ Callouts already on the board (40):
 * Hallway: E4 S
 * Street: F4 center
 * Control Stairs: B5 S
-* Control: C5 SW
+* Control: C5 center
 * Street Cut: G5 center
 * Sign: I5 N
 * Printer: D6 N
 * Pillars: I6 NE
 * Control Platform: C7 NW
 * Mid Cut: E7 N
-* Mid: F7 S
-* Dock: F7 NE
-* Gens: I7 W
+* Mid: F7 N
+* Gens: H7 NE
 * Dark: B8 NW
 * Pool: C8 N
 * Reactor: D8 center
-* Big Door: F8 center
+* Train Door: F8 center
 * Cans: B9 NE
 * Maintenance: B9 SW
 * Boxes: D9 SW
@@ -236,7 +230,7 @@ Callouts already on the board (40):
 * Waste: G12 SW
 * Barrels: H12 S
 * Statue: F14 N
-* Transformers: H6 center
+* Street Door: F5 S
 
 Objectives:
 
@@ -254,7 +248,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (41):
+Callouts already on the board (38):
 
 * Scaffold: F1 E
 * Parking: A2 center
@@ -293,9 +287,6 @@ Callouts already on the board (41):
 * Paint: I4 center
 * Graffiti: J4 W
 * HVAC: C4 center
-* Greenhouse: I2 W
-* Skylight: H3 E
-* Server: F2 NW
 * Tower: I4 N
 
 Objectives:
@@ -315,7 +306,7 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (43):
+Callouts already on the board (41):
 
 * Elbow: B1 SE
 * Shack: D1 SW
@@ -354,12 +345,10 @@ Callouts already on the board (43):
 * Vent: G5 NE
 * Server: H5 SW
 * Gens: I5 SW
-* Garage: C6 NW
+* Garage: C5 S
 * Green Crates: D6 NW
 * Bridge: F6 NW
 * Depot: I4 NE
-* Substation: J5 W
-* Fuel: B3 N
 
 Objectives:
 
