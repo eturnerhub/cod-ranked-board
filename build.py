@@ -19,6 +19,7 @@ BOARD_HTML = ROOT / "board" / "index.html"
 MAPS_DIR = ROOT / "board" / "maps"
 GRID_DIR = ROOT / "grid"
 OBJECTIVES_CSV = ROOT / "objectives.csv"
+LANES_JSON = ROOT / "lanes.json"
 
 MAPS = [
     ("lotus", "Lotus", ["Hardpoint", "Search & Destroy", "Hijack"]),
@@ -110,11 +111,19 @@ def update_board_html(all_callouts: dict[str, list[dict]]) -> None:
     if not m:
         raise RuntimeError("Could not find 'const DATA = {...};' in board/index.html")
     data = json.loads(m.group(2))
+    lanes_data = json.loads(LANES_JSON.read_text(encoding="utf-8")) if LANES_JSON.exists() else {}
     for map_id, rows in all_callouts.items():
         if map_id in data["maps"]:
             data["maps"][map_id]["callouts"] = [
                 [r["name"], round(r["x"], 4), round(r["y"], 4)] for r in rows
             ]
+            valid_names = {r["name"] for r in rows}
+            map_lanes = lanes_data.get(map_id, {})
+            unknown = set(map_lanes) - valid_names
+            if unknown:
+                raise ValueError(f"Unknown lane callout(s) in lanes.json for {map_id}: {sorted(unknown)}")
+            data["maps"][map_id]["lanes"] = map_lanes
+    data["order"] = sorted(data["order"], key=lambda k: data["maps"][k]["name"].lower())
     new_json = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
     html = html[: m.start(2)] + new_json + html[m.end(2) :]
     BOARD_HTML.write_text(html, encoding="utf-8")
