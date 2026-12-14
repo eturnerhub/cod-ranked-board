@@ -39,7 +39,7 @@ Callouts already on the board (37):
 * Boxes: D4 center
 * Gate: E4 NE
 * Fish: F4 SE
-* Docks: G4 N
+* Dock: G4 N
 * Benches: I4 NE
 * Broken: I4 S
 * Red: D5 center
@@ -58,7 +58,7 @@ Callouts already on the board (37):
 * Hostel: B2 N
 * Gardens: H7 NE
 * Balcony: F3 S
-* Fire Crates: G3 center
+* Dock Crates: G3 center
 * Burning Tank: H5 W
 
 Objectives:

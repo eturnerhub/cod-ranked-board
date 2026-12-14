@@ -15,7 +15,7 @@ Parking,C4,S,0.2520,0.4950,1,,https://www.tacmaps.gg/
 Boxes,D4,center,0.3480,0.4700,2,,RankKD MW4 map guide
 Gate,E4,NE,0.5050,0.4320,2,,RankKD MW4 map guide
 Fish,F4,SE,0.5800,0.5050,1,,RankKD MW4 map guide (Hardpoint name)
-Docks,G4,N,0.6489,0.4243,1,,RankKD MW4 map guide
+Dock,G4,N,0.6489,0.4243,1,,RankKD MW4 map guide
 Benches,I4,NE,0.8671,0.4244,3,,RankKD MW4 map guide
 Broken,I4,S,0.8508,0.5044,3,,RankKD MW4 map guide
 Red,D5,center,0.3380,0.6020,1,,RankKD MW4 map guide (Hardpoint name)
@@ -34,5 +34,5 @@ Coffee,G7,W,0.6080,0.8750,3,,RankKD MW4 map guide
 Hostel,B2,N,0.1550,0.1450,3,,Official MW4 Lotus map description (callofduty.com)
 Gardens,H7,NE,0.8100,0.8300,3,,Official MW4 Lotus map description (callofduty.com)
 Balcony,F3,S,0.5500,0.3813,3,,https://www.tacmaps.gg/
-Fire Crates,G3,center,0.6500,0.3369,3,,https://www.tacmaps.gg/
+Dock Crates,G3,center,0.6500,0.3369,3,,https://www.tacmaps.gg/
 Burning Tank,H5,W,0.7130,0.5980,2,,Physical landmark & Hijack power position (armored tank below Burning between Mid Street and Street; formerly T1/Top Tank on TacMaps.gg)
