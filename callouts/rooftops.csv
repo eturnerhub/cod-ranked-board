@@ -16,23 +16,22 @@ Storage,G2,SE,0.6830,0.4440,https://www.tacmaps.gg/; https://github.com/Emad4770
 Sandbags,H2,NW,0.7170,0.2839,https://www.tacmaps.gg/
 Garden,I2,SW,0.8077,0.4716,RankKD MW4 map guide (Hardpoint name)
 Chopper,B3,SE,0.1830,0.6867,https://www.tacmaps.gg/
-Zig,C3,S,0.2500,0.6867,https://www.tacmaps.gg/
 Plat,D3,W,0.3285,0.5774,RankKD MW4 map guide
 Bins,E3,E,0.4830,0.6066,https://www.tacmaps.gg/
-Conn,E3,SE,0.4830,0.6867,https://www.tacmaps.gg/
+Connector,E3,SE,0.4830,0.6867,https://www.tacmaps.gg/
 Laundry,E3,W,0.4161,0.6233,RankKD MW4 map guide (Hardpoint name)
 Stairwell,E3,SW,0.4170,0.6867,https://www.tacmaps.gg/
 Mid,F3,SW,0.5177,0.7021,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53) (was Center)
-Tarp,F3,SE,0.5830,0.7164,https://www.youtube.com/watch?v=niYYt337IdU (1:14:17); https://www.youtube.com/watch?v=mph1d7T_myQ (11:28) (was Blue Tarp)
+Blue Tarp,F3,SE,0.5830,0.7164,RankKD MW4 map guide
 Boiler Room,G3,W,0.6234,0.6022,RankKD MW4 map guide
 Lights,G3,NE,0.6784,0.5323,RankKD MW4 map guide
 Dark,H3,N,0.7368,0.4907,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (5:22, KOI listen-in)"
 Glass,H3,S,0.7451,0.7005,RankKD MW4 map guide
 Square,D4,NW,0.3212,0.7983,RankKD MW4 map guide
-Gens,E4,W,0.4170,0.8492,"https://www.youtube.com/watch?v=mJszG9-zupo (21:43); https://www.youtube.com/watch?v=Ymvx0nv7vjY (18:35, 19:22); https://www.tacmaps.gg/"
+Generators,E4,W,0.4170,0.8492,"https://www.youtube.com/watch?v=mJszG9-zupo (21:43); https://www.youtube.com/watch?v=Ymvx0nv7vjY (18:35, 19:22); https://www.tacmaps.gg/"
 AC,F4,W,0.5161,0.8508,RankKD MW4 map guide (Hardpoint name)
 Water Tower,G4,W,0.6170,0.8492,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (4:49, 5:25, 5:38, KOI listen-in)"
-Dish,H4,center,0.7500,0.8492,https://www.tacmaps.gg/
+Satellite Dish,H4,center,0.7500,0.8492,https://www.tacmaps.gg/
 Balcony,I4,W,0.8045,0.8489,RankKD MW4 map guide
 Paint,I4,SE,0.8738,0.8938,https://www.tacmaps.gg/
 Graffiti,J4,W,0.9015,0.8442,RankKD MW4 map guide
