@@ -53,7 +53,7 @@ rooftops,Hardpoint,P5,Bar,E2,NE,0.4817,0.2690,CDL map data
 rooftops,Hardpoint,P6,Glass,G3,SE,0.6847,0.6581,CDL map data
 rooftops,Search & Destroy,A bomb site,,F2,NW,0.5197,0.3017,CDL map data / RankKD
 rooftops,Search & Destroy,B bomb site,,E4,NE,0.4728,0.8069,CDL map data / RankKD
-rooftops,Start spawn,West start (Parking Lot),,A3,E,0.0758,0.5736,CDL map data
+rooftops,Start spawn,West start (Parking),,A3,E,0.0758,0.5736,CDL map data
 rooftops,Start spawn,East start (Graffiti),,J3,SW,0.9133,0.6855,CDL map data
 sentry,Hardpoint,P1,Mid,E3,SE,0.4822,0.4740,CDL map data
 sentry,Hardpoint,P2,Green,G2,NW,0.6178,0.1742,CDL map data
