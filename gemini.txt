@@ -7,7 +7,7 @@ This file has every callout and objective on the board, plus the workflow for An
 `callouts/*.csv` is the single source of truth. When updating callouts:
 
 1. Use physical, descriptive location names that are short and fast to say in comms.
-2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Bridge Ramp` / `Loading Ramp` not `Ramp`, `Storage Cut` not `Cut`).
+2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Conveyor Ramp` / `Loading Ramp` / `Fans Ramp` / `Alley Ramp` not `Ramp`, `Storage Cut` not `Cut`).
 3. Avoid bare colors on roads/streets (save colors for buildings/distinct objects) and avoid compass directions (`West Cut`, `North Alley`, etc.).
 4. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
 5. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
@@ -248,7 +248,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (38):
+Callouts already on the board (37):
 
 * Scaffold: F1 E
 * Parking: A2 center
@@ -284,7 +284,6 @@ Callouts already on the board (38):
 * Water Tower: G4 center
 * Dish: H4 center
 * Balcony: I4 W
-* Paint: I4 center
 * Graffiti: J4 W
 * HVAC: C4 center
 * Tower: I4 N
@@ -380,14 +379,14 @@ Callouts already on the board (36):
 * Mid Street: E7 NE
 * Lockers: F7 E
 * Loading: B8 N
-* Stockpiles: B10 NW
+* Stockpiles: B10 S
 * Catwalk: C8 SW
 * Mid Steps: D8 S
 * Forklift: F8 W
 * Scaffold: G8 NW
 * Overpass: H8 W
 * Garage Alley: I8 NE
-* Conveyor Ramp: C9 W
+* Conveyor Ramp: C9 center
 * Conveyor: F9 NW
 * Under Conveyor: F9 S (under)
 * Posters: D10 SE

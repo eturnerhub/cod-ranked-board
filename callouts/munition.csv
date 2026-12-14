@@ -26,10 +26,10 @@ Gate,H3,SW,0.7149,0.6016,2,,RankKD MW4 map guide
 Shack,H3,E,0.7820,0.5449,1,,RankKD MW4 map guide (Hardpoint name)
 Water Tower,C4,SE,0.2896,0.8196,1,,RankKD MW4 map guide (Hardpoint name)
 Crate,D4,NE,0.3881,0.6703,3,,RankKD MW4 map guide
-Fences,D4,S,0.3500,0.8149,3,,https://www.tacmaps.gg/
+Fences,D4,S,0.3750,0.8149,3,,https://www.tacmaps.gg/
 Missile Room,F4,NW,0.5020,0.6880,1,,RankKD MW4 map guide (Hardpoint name)
-Loading,G4,E,0.6777,0.7492,2,,RankKD MW4 map guide
-Loading Ramp,G4,SE,0.6830,0.7880,3,,https://www.tacmaps.gg/
+Loading,G4,E,0.6650,0.7280,2,,RankKD MW4 map guide
+Loading Ramp,G4,SE,0.7150,0.7980,3,,https://www.tacmaps.gg/
 Statue,H4,E,0.7994,0.7541,2,,RankKD MW4 map guide
 Garage,D4,NW,0.3220,0.6480,2,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
 Mural,I5,NW,0.8100,0.8550,3,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
