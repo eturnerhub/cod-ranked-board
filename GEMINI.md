@@ -44,7 +44,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 ## Lotus
 
-Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg
+Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
 Callouts already on the board (22):
 
@@ -89,7 +89,7 @@ Objectives:
 
 ## Munition
 
-Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg
+Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
 Callouts already on the board (26):
 
@@ -138,7 +138,7 @@ Objectives:
 
 ## Lithium
 
-Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg
+Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: `grid/lithium-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg)
 
 Callouts already on the board (21):
 
@@ -180,7 +180,7 @@ Objectives:
 
 ## Reactor U92
 
-Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg
+Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
 Callouts already on the board (28):
 
@@ -227,7 +227,7 @@ Objectives:
 
 ## Rooftops
 
-Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg
+Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
 Callouts already on the board (23):
 
@@ -270,7 +270,7 @@ Objectives:
 
 ## Sentry
 
-Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg
+Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
 Callouts already on the board (27):
 
@@ -314,26 +314,44 @@ Objectives:
 
 ## Coal
 
-Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg
+Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: `grid/coal-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg)
 
-Callouts already on the board (16):
+Callouts already on the board (34):
 
-* Kitchen: D2 SE
-* Monument: H3 W
+* Tractors: G1 E
+* Broken: D2 SE
+* Spawn Truck: F3 SE
+* Statue: H3 W
+* Beach: A4 E
 * Trench: C4 NW
-* Smokestack: E4 SW
+* Bricks: E4 SW
 * Barrels: B5 SE
-* Garage: H6 SE
-* Service Road: E7 NE
-* Graffiti: B8 N
+* Open: D6 center
+* Coal: H6 SE
+* Top Crates: B7 E
+* Mid: E7 NE
+* Connector: F7 E
+* Coal Truck: H7 N
+* Top Coal: I7 W
+* Steps: A8 E
+* Crates: B8 N
 * Stockpiles: B8 SE
+* Mid Truck: E8 E
 * Overpass: H8 W
-* Conveyor: F9 NW
-* Under Structure: I10 N
+* Outer: I8 N
+* Bottom Tracks: D9 center
+* Top Window: E9 SW
+* Bridge: F9 NW
+* Top Bridge: G9 E
+* Secret: H9 S
+* Under Bridge: F10 N
+* Bed: H10 center
+* Underpass: I10 N
+* White Cut: B11 E
 * Trucks: E11 NE
-* Sorting: C12 SW
-* Blue Conveyor: F12 SW
-* Foreman's Office: C14 center
+* White: C12 SW
+* Green: F12 SW
+* Useless: C14 center
 
 Objectives:
 
@@ -344,7 +362,7 @@ Objectives:
 
 ## Silkworm
 
-Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg
+Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: `grid/silkworm-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg)
 
 Callouts already on the board (9):
 
@@ -367,4 +385,4 @@ Objectives:
 
 ## Sources for the current callouts
 
-RankKD MW4 map guide and hill names, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.
+Gemini research (see `research/`), RankKD MW4 map guide and hill names, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.

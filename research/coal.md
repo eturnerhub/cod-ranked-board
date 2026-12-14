@@ -1,6 +1,6 @@
 # Coal
 
-From Gemini, 2026-12-13. Claude is checking these before they go on the board.
+From Gemini, 2026-12-13. **On the board since 2026-12-13:** every new callout except Plat and Street (marked low, held back), and all 11 renames. Spots were placed by hand on the map.
 
 ## New callouts
 
