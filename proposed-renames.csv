@@ -1,32 +1,24 @@
 map,old_name,new_name,source
-munition,Side Road,Curve,https://www.youtube.com/watch?v=ca8dZPHoaDw (0:19)
-munition,Hut,L,https://www.youtube.com/watch?v=_FdFdbdwNJk (8:53); https://www.youtube.com/watch?v=ca8dZPHoaDw (0:24)
-munition,Maps,Office,https://www.youtube.com/watch?v=_FdFdbdwNJk (8:35); https://www.youtube.com/watch?v=ca8dZPHoaDw (2:10)
-munition,Basement,Lab,https://www.youtube.com/watch?v=mph1d7T_myQ (15:47)
-munition,Plat,Balcony,https://www.youtube.com/watch?v=_FdFdbdwNJk (8:03); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:53)
+munition,Street,Chopper,https://www.tacmaps.gg/
+munition,Plat,Balc,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (8:03); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:53)
 munition,Mid Window,P2 Window,https://www.youtube.com/watch?v=s7LNXiJizVg (14:23); https://www.youtube.com/watch?v=mph1d7T_myQ (14:21)
-munition,Missile Room,War,https://www.youtube.com/watch?v=_FdFdbdwNJk (7:02); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:08)
 lithium,Tractor,Dozer,"https://www.youtube.com/watch?v=Qt5jn8a4twk (37:00, 37:15); https://www.youtube.com/watch?v=Qn5T4WrqfVE (32:02, 49:38, 51:33)"
-reactor-u92,Server,Lab,https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19); https://www.youtube.com/watch?v=_FdFdbdwNJk (11:13)
-reactor-u92,Maintenance,Outer,https://www.youtube.com/watch?v=iR-ZBvlfbe4 (1:45); https://www.youtube.com/watch?v=_FdFdbdwNJk (10:50)
-rooftops,Center,Mid,https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53)
+lithium,Washroom,Blue,https://www.tacmaps.gg/
+reactor-u92,Server,Control,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19)
+reactor-u92,Office,Admin,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
+reactor-u92,Water,Pool,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34)
+rooftops,Center,Mid,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53)
+rooftops,Server,Electrical,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
 rooftops,Blue Tarp,Tarp,https://www.youtube.com/watch?v=niYYt337IdU (1:14:17); https://www.youtube.com/watch?v=mph1d7T_myQ (11:28)
-rooftops,Garden,Greenhouse,https://www.youtube.com/watch?v=mph1d7T_myQ (10:57); https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
-sentry,White Truck,Flag,"https://www.youtube.com/watch?v=mph1d7T_myQ (6:55, 8:46)"
-coal,Kitchen,Broken,https://www.youtube.com/watch?v=mph1d7T_myQ (1:05); https://www.youtube.com/watch?v=_FdFdbdwNJk (0:16); https://www.youtube.com/watch?v=l4Gpl74yvDo (0:20)
-coal,Monument,Statue,https://www.youtube.com/watch?v=l4Gpl74yvDo (0:15); https://www.youtube.com/watch?v=mph1d7T_myQ (2:36)
-coal,Smokestack,Bricks,https://www.youtube.com/watch?v=_FdFdbdwNJk (0:20); https://www.youtube.com/watch?v=l4Gpl74yvDo (0:17)
-coal,Garage,Coal,https://www.youtube.com/watch?v=_FdFdbdwNJk (1:09); https://www.youtube.com/watch?v=l4Gpl74yvDo (2:00); https://www.youtube.com/watch?v=YSn4NDfz-WU (15:33)
-coal,Service Road,Mid,"https://www.youtube.com/watch?v=Qt5jn8a4twk (19:55, 29:11); https://www.youtube.com/watch?v=aG6B9PCLBxM (14:40); https://www.youtube.com/watch?v=_FdFdbdwNJk (2:35); https://www.youtube.com/watch?v=l4Gpl74yvDo (1:41)"
-coal,Graffiti,Crates,https://www.reddit.com/r/modernwarfare4/comments/1xg7i89/map_callouts_coal/ (OP notes graffiti was an accident); https://www.youtube.com/watch?v=l4Gpl74yvDo (0:34); https://www.youtube.com/watch?v=_FdFdbdwNJk (0:45)
-coal,Conveyor,Bridge,"https://www.youtube.com/watch?v=Qt5jn8a4twk (12:55, 14:36, 17:22); https://www.youtube.com/watch?v=aG6B9PCLBxM (15:41, 22:12); https://www.youtube.com/watch?v=r7NJMFJUgO8 (17:37, 25:04); https://www.youtube.com/watch?v=_FdFdbdwNJk (1:36)"
-coal,Under Structure,Underpass,https://www.youtube.com/watch?v=mph1d7T_myQ (2:05)
-coal,Sorting,White,https://www.youtube.com/watch?v=_FdFdbdwNJk (2:03); https://www.youtube.com/watch?v=l4Gpl74yvDo (1:05)
-coal,Blue Conveyor,Green,https://www.youtube.com/watch?v=l4Gpl74yvDo (1:22); https://www.youtube.com/watch?v=_FdFdbdwNJk (2:12)
-coal,Foreman's Office,Useless,https://www.youtube.com/watch?v=_FdFdbdwNJk (2:16); https://www.youtube.com/watch?v=l4Gpl74yvDo (1:17)
-silkworm,Basketball Court,Court,https://www.youtube.com/watch?v=mph1d7T_myQ (5:47); https://www.youtube.com/watch?v=_FdFdbdwNJk (17:09); https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
-silkworm,Apartment Alley,Alley,https://www.youtube.com/watch?v=mph1d7T_myQ (4:58); https://www.youtube.com/watch?v=_FdFdbdwNJk (16:04); https://www.youtube.com/watch?v=Qt5jn8a4twk (1:07:20)
-silkworm,Main Street,Mid Street,https://www.youtube.com/watch?v=Qn5T4WrqfVE (16:07); https://www.youtube.com/watch?v=q2i2aMHR0rs (24:07)
-silkworm,Game Room,PC,"https://www.youtube.com/watch?v=_FdFdbdwNJk (16:38, 16:56)"
-silkworm,Yellow Brick Road,Shopping,https://www.youtube.com/watch?v=mph1d7T_myQ (6:06)
-silkworm,Convenience Store,Store,"https://www.youtube.com/watch?v=mph1d7T_myQ (6:33); https://www.youtube.com/watch?v=Qt5jn8a4twk (1:06:57, 1:12:38); https://www.youtube.com/watch?v=q2i2aMHR0rs (16:44, 28:37)"
+sentry,Gate,Crash,https://www.tacmaps.gg/
+coal,Monument,Statue,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:15); https://www.youtube.com/watch?v=mph1d7T_myQ (2:36)
+coal,Smokestack,Tube,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:17)
+coal,Service Road,Mid Street,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (19:55, 29:11); https://www.youtube.com/watch?v=aG6B9PCLBxM (14:40)"
+coal,Graffiti,Loading,https://www.tacmaps.gg/; https://www.reddit.com/r/modernwarfare4/comments/1xg7i89/map_callouts_coal/ (OP confirmed graffiti was accidental)
+coal,Conveyor,Bridge,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (12:55, 14:36, 17:22); https://www.youtube.com/watch?v=aG6B9PCLBxM (15:41, 22:12); https://www.youtube.com/watch?v=r7NJMFJUgO8 (17:37, 25:04)"
+coal,Blue Conveyor,Blue,https://www.tacmaps.gg/
+coal,Foreman's Office,Office,https://www.tacmaps.gg/
+silkworm,Basketball Court,Court,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
+silkworm,Apartment Alley,Back Alley,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qn5T4WrqfVE (13:53)
+silkworm,Yellow Brick Road,Yellow,https://www.tacmaps.gg/
+silkworm,Convenience Store,Store,"https://www.youtube.com/watch?v=Qt5jn8a4twk (1:06:57, 1:12:38); https://www.youtube.com/watch?v=q2i2aMHR0rs (16:44, 28:37)"
