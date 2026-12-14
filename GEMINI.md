@@ -1,17 +1,20 @@
 # CoD Ranked Board: everything in one file (Modern Warfare 4 Ranked Play)
 
-This single file has every callout and objective on the board, so you do not need to open anything else.
+This file has every callout and objective on the board, plus the job for Antigravity or Gemini.
 
-## Your job (for Gemini or any AI assistant)
+## Your job (Antigravity / Gemini)
 
-Ethan will name a map. For that map:
+Research callouts for **every map in this file except Coal**: Lotus, Munition, Lithium, Reactor U92, Rooftops, Sentry and Silkworm. Coal is already done (see `research/coal.md`).
 
-1. Look at its callouts below (and its grid image if you can open images).
-2. Research the callouts pros and the competitive community actually use on that map: CDL broadcasts and pro POVs, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
-3. Only include names you actually found being used. Never invent a name. Every callout needs a source.
-4. Skip anything already listed below under the same name.
+For each map:
 
-Reply with one line per new callout, exactly like this:
+1. Read its callouts and objectives below, and open its grid image `grid/<map>-grid.jpg` (yellow names are already on the board).
+2. Research the callouts that pros and the competitive community actually use on that map: CDL broadcasts and pro POVs, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
+3. Only include names you actually found being used. Never invent a name, a link or a timestamp. Every callout needs a real source.
+4. Skip names already on the board.
+5. Use the grid image to pick the cell and spot.
+
+Write each map's results to its own file, `research/<map>.md` (file names: `lotus`, `munition`, `lithium`, `reactor-u92`, `rooftops`, `sentry`, `silkworm`). Put one line per new callout, exactly like this:
 
 ```
 Name | Cell | Spot | What it is | Source | Sure
@@ -20,14 +23,20 @@ Name | Cell | Spot | What it is | Source | Sure
 * Cell: grid square like E7 (see "How the grid works").
 * Spot: where in that square: center, N, NE, E, SE, S, SW, W or NW.
 * What it is: a few words, like "window over B site".
-* Source: a link, or the video and timestamp where it is said.
+* Source: a link, or the video link and timestamp where it is said.
 * Sure: high, medium or low.
 
-Then list any existing names that pros call something else:
+Then, in the same file, list any existing names that pros call something else:
 
 ```
 Rename | Old name | New name | Source
 ```
+
+`research/coal.md` shows a finished example.
+
+**Only add files in `research/`.** Do not edit `callouts/`, `objectives.csv`, `board/` or this file. Claude checks every name against the map and its sources, then updates the board and the CSVs.
+
+When all seven maps are written, commit the `research/` files with the message `Callout research for all maps` and push to `main`. If the push fails, tell Ethan.
 
 ## How the grid works
 
