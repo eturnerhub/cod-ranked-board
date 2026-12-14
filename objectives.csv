@@ -43,7 +43,7 @@ reactor-u92,Hardpoint,P4,Flood,C12,E,0.2684,0.7290,CDL map data
 reactor-u92,Hardpoint,P5,Gens,I7,NW,0.8009,0.3921,CDL map data
 reactor-u92,Search & Destroy,A bomb site,,C9,center,0.2642,0.5326,CDL map data / RankKD
 reactor-u92,Search & Destroy,B bomb site,,I10,NE,0.8887,0.5856,CDL map data / RankKD
-reactor-u92,Start spawn,"North start (Engine, Admin)",,F2,center,0.5504,0.0963,CDL map data
+reactor-u92,Start spawn,"North start (Engine, Office)",,F2,center,0.5504,0.0963,CDL map data
 reactor-u92,Start spawn,South start (Statue),,F15,center,0.5337,0.9204,CDL map data
 rooftops,Hardpoint,P1,Laundry,E3,W,0.4161,0.5686,CDL map data
 rooftops,Hardpoint,P2,Fans,C2,W,0.2234,0.3771,CDL map data

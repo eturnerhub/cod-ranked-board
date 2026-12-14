@@ -1,19 +1,17 @@
 # CoD Ranked Board: everything in one file (Modern Warfare 4 Ranked Play)
 
-This file has every callout and objective on the board, plus the job for Antigravity or Gemini.
+This file has every callout and objective on the board, plus the workflow for Antigravity, Gemini, or Claude.
 
-## Your job (Antigravity / Gemini)
+## Callout rules & workflow
 
-The board now uses the TacMaps.gg + CDL rebuild from PR #1 for all 8 maps (see `research/review.md`). The next job, whenever Ethan asks:
+`callouts/*.csv` is the single source of truth. When updating callouts:
 
-1. Research more callouts that pros and the competitive community actually use on each map: TacMaps.gg, CDL broadcasts and pro listen-ins, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
-2. Only include names you actually found being used. Never invent a name, a link or a timestamp. Every callout needs a real source.
-3. Skip names already on the board (listed below and in `callouts/`).
-4. Use each map's grid image `grid/<map>-grid.jpg` to pick the cell and spot, and put each spot on the thing it names (not just the middle of the grid square).
-
-Write the results like last time: `proposed-callouts.csv` (`map,name,cell,spot,x,y,what_it_is,source,sure`) and `proposed-renames.csv` (`map,old_name,new_name,source`) at the top of the repo, on a new branch, and open a pull request. Old names must match the current `callouts/*.csv`. Spot is center, N, NE, E, SE, S, SW, W or NW inside the cell. Sure is high, medium or low.
-
-Do not edit `callouts/`, `objectives.csv`, `board/`, `grid/` or this file. Claude applies the pull request and rebuilds those.
+1. Use physical, descriptive location names that make sense on the map.
+2. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffolding` not `Skaffold`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
+3. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
+4. Only include names actually used by pros or the competitive community (TacMaps.gg, CDL broadcasts & pro listen-ins, RankKD, official tac maps). Every callout needs a real source.
+5. Edit `callouts/<map>.csv` directly (place `x,y` on the actual feature, or leave blank to compute from `cell` + `spot`), then run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt`.
+6. Open a pull request against `main`. Merging to `main` automatically deploys `board/` to GitHub Pages.
 
 ## How the grid works
 
@@ -23,7 +21,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
-Callouts already on the board (33):
+Callouts already on the board (32):
 
 * Flowers: B2 SE
 * Yellow Street: C2 center
@@ -37,7 +35,7 @@ Callouts already on the board (33):
 * Boat: H3 NW
 * Fire: H3 S
 * L: B4 center
-* Parking: C4 center
+* Parking Lot: C4 center
 * Boxes: D4 center
 * Gate: E4 NE
 * Fish: F4 SE
@@ -48,7 +46,6 @@ Callouts already on the board (33):
 * Mid Cut: E5 SE
 * Mid Tank: E5 NE
 * Mid Street: F5 center
-* T1: H5 W
 * Street: I5 NW
 * Planters: D6 SE
 * Gun: E6 SW
@@ -79,7 +76,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
-Callouts already on the board (33):
+Callouts already on the board (32):
 
 * Chopper: C1 S
 * Convoy: E1 SE
@@ -93,14 +90,13 @@ Callouts already on the board (33):
 * Courtyard: G2 S
 * Hut: G2 E
 * Gens: H2 E
-* L: H2 SW
 * Side Road: H2 N
 * 18-Wheeler: C3 S
 * Crane: C3 NE
 * Oil Tanker: C3 NW
-* Balc: E3 W
+* Balcony: E3 W
 * Low Bridge: E3 E
-* P2 Window: E3 SE
+* Mid Window: E3 SE
 * Top Bridge: E3 NE
 * Basement: F3 center
 * Mid Street: G3 SW
@@ -135,15 +131,15 @@ Objectives:
 
 Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: `grid/lithium-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg)
 
-Callouts already on the board (33):
+Callouts already on the board (32):
 
 * Cat: D1 SE
-* Cat Stairs: D1 SE
+* Catwalk Stairs: D1 SE
 * Pit: C2 N
 * Refinery: E2 S
 * Water Stairs: E2 N
 * Tarp: F2 SE
-* Water Hop: F2 NW
+* Water Hop Up: F2 NW
 * Water: G2 NE
 * Gens: I2 SW
 * Pit Ramp: B3 NE
@@ -154,12 +150,11 @@ Callouts already on the board (33):
 * Underpass: G3 N
 * Silos: B4 W
 * Metal Truck: C4 NE
-* Blue: H4 NE
+* Washroom: H4 NE
 * Ramp: H4 W
 * Gate: J4 NW
 * L: C5 NW
 * Fire: E5 NW
-* Admin: F5 SE
 * Main Road: F5 N
 * Jeep: G5 N
 * Dumpster: H5 S
@@ -189,20 +184,20 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (40):
+Callouts already on the board (39):
 
 * Engine: G2 W
-* Admin: I3 W
+* Office: I3 W
 * Entrance: E4 N
 * L: E4 S
 * Street: F4 center
 * Control Stairs: B5 S
-* Control: C5 SW
+* Control Room: C5 SW
 * Street Cut: G5 S
 * Sign: I5 N
 * Printer: D6 N
 * Pillars: I6 NE
-* Control Plat: C7 NW
+* Control Platform: C7 NW
 * Mid Cut: E7 N
 * Mid: F7 S
 * Dock: G7 N
@@ -217,10 +212,9 @@ Callouts already on the board (40):
 * Broken: D9 E
 * Desk: E9 S
 * Alley: G9 NE
-* Balc: H9 S
+* Balcony: H9 S
 * Forklift: I9 N
 * Shed: I9 SW
-* Zig: D10 S
 * Lockers: E10 center
 * Blue: G10 S
 * Pump Station: B11 S
@@ -228,7 +222,7 @@ Callouts already on the board (40):
 * Train: F11 N
 * Flood: C12 SE
 * Caution: D12 S
-* Waste: G12 SW
+* Waste Treatment: G12 SW
 * Barrels: H12 S
 * Statue: F14 N
 
@@ -241,14 +235,14 @@ Objectives:
 * Hardpoint P5 "Gens": I7 NW
 * Search & Destroy A bomb site: C9 center
 * Search & Destroy B bomb site: I10 NE
-* Start spawn North start (Engine, Admin): F2 center
+* Start spawn North start (Engine, Office): F2 center
 * Start spawn South start (Statue): F15 center
 
 ## Rooftops
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (37):
+Callouts already on the board (36):
 
 * Scaff: F1 E
 * Parking Lot: A2 center
@@ -267,23 +261,22 @@ Callouts already on the board (37):
 * Sandbags: H2 NW
 * Garden: I2 SW
 * Chopper: B3 SE
-* Zig: C3 S
 * Plat: D3 W
 * Bins: E3 E
-* Conn: E3 SE
+* Connector: E3 SE
 * Laundry: E3 W
 * Stairwell: E3 SW
 * Mid: F3 SW
-* Tarp: F3 SE
+* Blue Tarp: F3 SE
 * Boiler Room: G3 W
 * Lights: G3 NE
 * Dark: H3 N
 * Glass: H3 S
 * Square: D4 NW
-* Gens: E4 W
+* Generators: E4 W
 * AC: F4 W
 * Water Tower: G4 W
-* Dish: H4 center
+* Satellite Dish: H4 center
 * Balcony: I4 W
 * Paint: I4 SE
 * Graffiti: J4 W
@@ -305,26 +298,26 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (42):
+Callouts already on the board (41):
 
 * Elbow: B1 SE
 * Shack: D1 SW
 * Overhang: E1 E
 * Barracks: G1 center
 * Fridge: H1 W
-* Back Meds: J1 S
+* Back Medical: J1 S
 * Tanker: B2 SE
 * Block: D2 W
 * Trees: D2 NW
 * Mid Street: F2 S
 * Green: G2 NW
 * Freezer: H2 NW
-* Med Stairs: H2 center
+* Medical Stairs: H2 center
 * Medical: J2 N
 * Main Gate: A3 SW
 * Driveway: C3 NW
 * Square: F3 center
-* Util: G3 SE
+* Utility: G3 SE
 * Containers: H3 center
 * Heli: I3 NE
 * Crash: B4 E
@@ -348,7 +341,6 @@ Callouts already on the board (42):
 * Garage: C6 NW
 * Green Crates: D6 NW
 * Bridge: F6 NW
-* Zig: H6 NW
 
 Objectives:
 
@@ -364,7 +356,7 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: `grid/coal-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg)
 
-Callouts already on the board (36):
+Callouts already on the board (34):
 
 * Kitchen: D2 SE
 * Bricks: F3 SE
@@ -372,28 +364,26 @@ Callouts already on the board (36):
 * Mud: B4 W
 * Trench: C4 NW
 * Tube: E4 SW
-* Plat: H4 NE
+* Platform: H4 NE
 * Barrels: B5 SE
 * Radio: E5 center
-* Dry: G6 center
 * Garage: H6 SE
 * Gate: D7 E
 * Mid Street: E7 NE
 * Lockers: F7 E
-* Metal: H7 S
 * Loading: B8 N
 * Stockpiles: B8 SE
-* Cat: C8 SW
-* Conn Steps: D8 S
-* Fork: F8 N
-* Skaffold: G8 NW
+* Catwalk: C8 SW
+* Connector Steps: D8 S
+* Forklift: F8 N
+* Scaffolding: G8 NW
 * Overpass: H8 W
 * Garage Alley: I8 NE
 * Ramp: C9 W
 * Bridge: F9 NW
 * Under Bridge: F9 S
 * Posters: D10 SE
-* Truck Hop: F10 NW
+* Truck Hop Up: F10 NW
 * Under Structure: I10 N
 * Red: B11 E
 * Trucks: E11 NE
@@ -414,17 +404,14 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: `grid/silkworm-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg)
 
-Callouts already on the board (33):
+Callouts already on the board (27):
 
-* Court: E2 center
+* Basketball Court: E2 center
 * Warehouse: F2 E
-* L: G3 SW
 * Pillars: H3 SE
 * Secret: I3 NW
-* Bricks Steps: C4 SW
-* KTV: E4 NW
+* Brick Steps: C4 SW
 * Dumpster: A5 center
-* Triple: D5 NW
 * Bench: E5 S
 * Back Truck: G5 SE
 * Game Room: I5 SW
@@ -436,19 +423,16 @@ Callouts already on the board (33):
 * Music: I6 center
 * Back Alley: B7 center
 * Main Street: E7 NW
-* Moka: F7 S
-* Yellow: G7 SE
+* Yellow Brick Road: G7 SE
 * Counter: I7 SE
-* Zig: C8 N
 * Store: H8 NE
-* Long: B9 center
 * Crab: F9 SW
 * Bar: H9 NW
 * Bar Alley: H9 SE
 * Tents: I9 N
 * Bikes: A10 NE
 * Tank: F11 N
-* Parking: G11 center
+* Parking Lot: G11 center
 
 Objectives:
 
@@ -459,4 +443,4 @@ Objectives:
 
 ## Sources for the current callouts
 
-TacMaps.gg and CDL broadcasts (via Antigravity, see `research/review.md`), RankKD MW4 map guide and hill names, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in `callouts/`.
+RankKD MW4 map guides and hill names, TacMaps.gg (MW4), CDL 2027 Kickoff Classic broadcasts and listen-ins, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.
