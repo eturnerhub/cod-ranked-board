@@ -1,0 +1,361 @@
+# CoD Ranked Board: everything in one file (Modern Warfare 4 Ranked Play)
+
+This single file has every callout and objective on the board, so you do not need to open anything else.
+
+## Your job (for Gemini or any AI assistant)
+
+Ethan will name a map. For that map:
+
+1. Look at its callouts below (and its grid image if you can open images).
+2. Research the callouts pros and the competitive community actually use on that map: CDL broadcasts and pro POVs, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
+3. Only include names you actually found being used. Never invent a name. Every callout needs a source.
+4. Skip anything already listed below under the same name.
+
+Reply with one line per new callout, exactly like this:
+
+```
+Name | Cell | Spot | What it is | Source | Sure
+```
+
+* Cell: grid square like E7 (see "How the grid works").
+* Spot: where in that square: center, N, NE, E, SE, S, SW, W or NW.
+* What it is: a few words, like "window over B site".
+* Source: a link, or the video and timestamp where it is said.
+* Sure: high, medium or low.
+
+Then list any existing names that pros call something else:
+
+```
+Rename | Old name | New name | Source
+```
+
+## How the grid works
+
+Each map uses the in game tac map with north up and a grid on top. Columns are letters A to J from west (left) to east (right); every map has 10 columns. Rows are numbers from 1 at the top (north) going south; squares are square, so tall maps have more rows. If you cannot see the image, use the existing callouts and their cells below as landmarks to place new ones.
+
+## Lotus
+
+Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg
+
+Callouts already on the board (22):
+
+* Flowers: B2 SE
+* Water: G2 center
+* Spawn Tank: D3 NW
+* Sushi: E3 W
+* Fire: H3 S
+* L: B4 center
+* Boxes: D4 center
+* Gate: E4 NE
+* Fish: F4 SE
+* Docks: G4 N
+* Benches: I4 NE
+* Broken: I4 S
+* Red: D5 SW
+* Mid Cut: E5 SE
+* Mid Tank: E5 NE
+* Mid Street: F5 center
+* Street: I5 NW
+* Gun: E6 SW
+* Statue: H6 S
+* Alley: E7 E
+* Shed: F7 N
+* Coffee: G7 W
+
+Objectives:
+
+* Hardpoint P1 "Fish": F4 E
+* Hardpoint P2 "Red": D5 W
+* Hardpoint P3 "Fire": H3 S
+* Hardpoint P4 "Gun": E6 W
+* Hardpoint P5 "Sushi": E3 NW
+* Hardpoint P6 "Statue": H6 S
+* Search & Destroy A bomb site: G3 SE
+* Search & Destroy B bomb site: F6 SW
+* Hijack Data Spike: E4 NE (estimate, not confirmed in game)
+* Hijack Comm Station (team starting North-west): C2 center (estimate, not confirmed in game)
+* Hijack Comm Station (team starting East): I5 center (estimate, not confirmed in game)
+* Start spawn North-west start: B2 NE
+* Start spawn East start: I5 E
+
+## Munition
+
+Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg
+
+Callouts already on the board (26):
+
+* Street: C1 S
+* Convoy: E1 SE
+* Hangar: D2 S
+* Hop Up: E2 E
+* Top TV: E2 W
+* Maps: F2 SE
+* Courtyard: G2 S
+* Hut: G2 E
+* Gens: H2 E
+* Side Road: H2 N
+* Crane: C3 NE
+* Oil Tanker: C3 NW
+* Low Bridge: E3 E
+* Mid Window: E3 SE
+* Plat: E3 W
+* Top Bridge: E3 NE
+* Basement: F3 center
+* Mid Street: G3 SW
+* Mid Truck: G3 E
+* Gate: H3 SW
+* Shack: H3 center
+* Water Tower: C4 SE
+* Crate: D4 NE
+* Missile Room: E4 E
+* Loading: G4 E
+* Statue: H4 E
+
+Objectives:
+
+* Hardpoint P1 "Convoy": E1 E
+* Hardpoint P2 "Missile Room": E4 NE
+* Hardpoint P3 "Shack": H3 N
+* Hardpoint P4 "Top Bridge": E2 SE
+* Hardpoint P5 "Hut": G2 NE
+* Hardpoint P6 "Water Tower": C4 E
+* Search & Destroy A bomb site: F4 N
+* Search & Destroy B bomb site: E1 SW
+* Hijack Data Spike: E4 E (estimate, not confirmed in game)
+* Hijack Comm Station (team starting South-east): H5 NE (estimate, not confirmed in game)
+* Hijack Comm Station (team starting South-west): C4 center (estimate, not confirmed in game)
+* Start spawn South-east start (Statue): I5 NW
+* Start spawn South-west start (Water Tower): C4 W
+
+## Lithium
+
+Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg
+
+Callouts already on the board (21):
+
+* Cat: D1 SE
+* Pit: C2 N
+* Tarp: F2 SE
+* Water: G2 NE
+* Gens: I2 SW
+* Lockers: D3 NE
+* Underpass: G3 N
+* Silos: B4 W
+* Ramp: H4 W
+* Washroom: H4 NE
+* Gate: J4 NW
+* L: C5 NW
+* Fire: E5 NW
+* Main Road: F5 N
+* Jeep: G5 N
+* Yellow Crate: H5 W
+* Forklift: D6 NE
+* Tractor: E6 center
+* Packing: F6 NE
+* Back Alley: H6 S
+* Garage: E7 NW
+
+Objectives:
+
+* Hardpoint P1: E2 S
+* Hardpoint P2: F6 center
+* Hardpoint P3: H3 S
+* Hardpoint P4: D6 NE
+* Hardpoint P5: H5 NW
+* Hardpoint P6: D4 center
+* Hijack Data Spike: F4 W (estimate, not confirmed in game)
+* Hijack Comm Station (team starting East): I4 E (estimate, not confirmed in game)
+* Hijack Comm Station (team starting West): B4 NW (estimate, not confirmed in game)
+* Start spawn East start (Gate): J4 SW
+* Start spawn West start (Silos): A4 NE
+
+## Reactor U92
+
+Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg
+
+Callouts already on the board (28):
+
+* Engine: G2 W
+* Office: I3 W
+* Entrance: E4 N
+* L: E4 S
+* Server: C5 SW
+* Pillars: I6 NE
+* Mid Cut: E7 N
+* Mid: F7 S
+* Dock: G7 N
+* Gens: I7 W
+* Dark: B8 NW
+* Water: C8 N
+* Reactor: D8 center
+* Big Door: F8 center
+* Maintenance: B9 SW
+* Boxes: D9 SW
+* Broken: D9 E
+* Alley: G9 NE
+* Forklift: I9 N
+* Shed: I9 SW
+* Lockers: E10 center
+* Blue: G10 S
+* Pump Station: B11 S
+* Con: D11 NE
+* Train: F11 N
+* Flood: C12 SE
+* Barrels: H12 S
+* Statue: F14 N
+
+Objectives:
+
+* Hardpoint P1 "Reactor": D8 N
+* Hardpoint P2 "Barrels": H12 center
+* Hardpoint P3 "Mid": F7 N
+* Hardpoint P4 "Flood": C12 E
+* Hardpoint P5 "Gens": I7 NW
+* Search & Destroy A bomb site: C9 center
+* Search & Destroy B bomb site: I10 NE
+* Start spawn North start (Engine, Office): F2 center
+* Start spawn South start (Statue): F15 center
+
+## Rooftops
+
+Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg
+
+Callouts already on the board (23):
+
+* Scaff: F1 E
+* Parking Lot: A2 center
+* Vents: B2 NE
+* Fans: C2 SW
+* Ramp: C2 NE
+* Server: D2 S
+* Bar: E2 E
+* Patio: E2 NW
+* Construction: F2 NE
+* Pallets: F2 S
+* L: G2 S
+* Garden: I2 SW
+* Plat: D3 W
+* Laundry: E3 W
+* Blue Tarp: F3 SE
+* Center: F3 SW
+* Boiler Room: G3 W
+* Lights: G3 NE
+* Glass: H3 S
+* Square: D4 NW
+* AC: F4 W
+* Balcony: I4 W
+* Graffiti: J4 W
+
+Objectives:
+
+* Hardpoint P1 "Laundry": E3 W
+* Hardpoint P2 "Fans": C2 W
+* Hardpoint P3 "Garden": I2 SW
+* Hardpoint P4 "AC": F4 NW
+* Hardpoint P5 "Bar": E2 NE
+* Hardpoint P6 "Glass": G3 SE
+* Search & Destroy A bomb site: F2 NW
+* Search & Destroy B bomb site: E4 NE
+* Start spawn West start (Parking Lot): A3 E
+* Start spawn East start (Graffiti): J3 SW
+
+## Sentry
+
+Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg
+
+Callouts already on the board (27):
+
+* Shack: D1 SW
+* Barracks: G1 center
+* Tanker: B2 SE
+* Block: D2 W
+* Green: G2 NW
+* Medical: J2 N
+* Main Gate: A3 SW
+* Driveway: C3 NW
+* Containers: H3 center
+* Heli: I3 NE
+* Gate: B4 E
+* White Truck: C4 N
+* Control: D4 E
+* Mid: E4 NE
+* Broken: F4 center
+* AC: H4 NW
+* Gas Tanks: I4 NW
+* Silos: D5 NE
+* Dome: E5 SE
+* Office: E5 NW
+* Catwalk: F5 center
+* Mid Alley: G5 N
+* Vent: G5 NE
+* Server: H5 SW
+* Gens: I5 S
+* Garage: C6 NW
+* Bridge: F6 NW
+
+Objectives:
+
+* Hardpoint P1 "Mid": E3 SE
+* Hardpoint P2 "Green": G2 NW
+* Hardpoint P3 "Bridge": F5 SW
+* Hardpoint P4 "White Truck": C3 S
+* Hardpoint P5 "AC": H4 NW
+* Start spawn West start (Gate): A3 SE
+* Start spawn South-east start: J4 SW
+
+## Coal
+
+Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg
+
+Callouts already on the board (16):
+
+* Kitchen: D2 SE
+* Monument: H3 W
+* Trench: C4 NW
+* Smokestack: E4 SW
+* Barrels: B5 SE
+* Garage: H6 SE
+* Service Road: E7 NE
+* Graffiti: B8 N
+* Stockpiles: B8 SE
+* Overpass: H8 W
+* Conveyor: F9 NW
+* Under Structure: I10 N
+* Trucks: E11 NE
+* Sorting: C12 SW
+* Blue Conveyor: F12 SW
+* Foreman's Office: C14 center
+
+Objectives:
+
+* Search & Destroy A bomb site: H10 N
+* Search & Destroy B bomb site: B10 NE
+* Start spawn North-east start: G2 NE
+* Start spawn South start: E14 SW
+
+## Silkworm
+
+Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg
+
+Callouts already on the board (9):
+
+* Basketball Court: E2 center
+* Pillars: H3 SE
+* Dumpster: A5 center
+* Game Room: I5 SW
+* Subway: F6 S
+* Apartment Alley: B7 center
+* Main Street: E7 NW
+* Yellow Brick Road: G7 SE
+* Convenience Store: H8 NE
+
+Objectives:
+
+* Search & Destroy A bomb site: C6 S
+* Search & Destroy B bomb site: I6 N
+* Start spawn North-west start: C2 center
+* Start spawn South start: F11 NE
+
+## Sources for the current callouts
+
+RankKD MW4 map guide and hill names, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.

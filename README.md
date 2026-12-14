@@ -1,5 +1,7 @@
 # CoD Ranked Board (Modern Warfare 4)
 
+**AI assistants: read [GEMINI.md](GEMINI.md). It has everything in one file.**
+
 Map callouts and objectives for every map in the Modern Warfare 4 Ranked Play / CDL pool, used by a phone-friendly map board for a small squad.
 
 Ranked modes and maps:
