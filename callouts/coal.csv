@@ -4,7 +4,7 @@ Bricks,F3,SE,0.5889,0.1864,3,,https://www.tacmaps.gg/
 Statue,H3,W,0.7177,0.1748,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:15); https://www.youtube.com/watch?v=mph1d7T_myQ (2:36) (was Monument)
 Mud,B4,W,0.1170,0.2376,3,,https://www.tacmaps.gg/
 Trench,C4,NW,0.2226,0.2146,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Tube,E4,SW,0.4248,0.2538,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:17) (was Smokestack)
+Smokestack,E4,SW,0.4248,0.2538,1,,Official tac map (callofduty.com)
 Platform,H4,NE,0.7830,0.2152,3,,https://www.tacmaps.gg/
 Barrels,B5,SE,0.1900,0.3186,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Radio,E5,center,0.4500,0.3055,3,,https://www.tacmaps.gg/
@@ -24,7 +24,7 @@ Conveyor Ramp,C9,center,0.2600,0.5680,3,,https://www.tacmaps.gg/; https://www.yo
 Conveyor,F9,NW,0.4950,0.5636,1,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (12:55, 14:36, 17:22); https://www.youtube.com/watch?v=aG6B9PCLBxM (15:41, 22:12); https://www.youtube.com/watch?v=r7NJMFJUgO8 (17:37, 25:04) (was Conveyor)"
 Under Conveyor,F9,S,0.5350,0.5980,2,under,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=aG6B9PCLBxM (15:57)
 Posters,D10,SE,0.3830,0.6674,3,,https://www.tacmaps.gg/
-Truck Hop,F10,NW,0.5170,0.6226,3,,https://www.tacmaps.gg/
+Truck Hop Up,F10,NW,0.5170,0.6226,3,,https://www.tacmaps.gg/
 Tunnel,H10,E,0.7800,0.6350,2,under,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Red,B11,E,0.1830,0.7129,2,,https://www.tacmaps.gg/
 Trucks,E11,NE,0.4931,0.6936,1,,Official tac map (callofduty.com)

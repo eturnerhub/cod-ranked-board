@@ -34,7 +34,7 @@ lithium,Hardpoint,P6,,D4,center,0.3389,0.5004,CDL map data
 lithium,Hijack,Data Spike,,F4,W,0.5000,0.5070,"ESTIMATE, not confirmed in game"
 lithium,Hijack,Comm Station (team starting East),,I4,E,0.8813,0.5418,"ESTIMATE, not confirmed in game"
 lithium,Hijack,Comm Station (team starting West),,B4,NW,0.1187,0.4721,"ESTIMATE, not confirmed in game"
-lithium,Start spawn,East start (Gate),,J4,SW,0.9333,0.5465,CDL map data
+lithium,Start spawn,East start (Back Gate),,J4,SW,0.9333,0.5465,CDL map data
 lithium,Start spawn,West start (Silos),,A4,NE,0.0667,0.4674,CDL map data
 reactor-u92,Hardpoint,P1,Reactor,D8,N,0.3556,0.4496,CDL map data
 reactor-u92,Hardpoint,P2,Barrels,H12,center,0.7582,0.7232,CDL map data
