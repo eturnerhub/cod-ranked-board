@@ -59,7 +59,7 @@ Callouts already on the board (37):
 * Gardens: H7 NE
 * Balcony: F3 S
 * Fire Crates: G3 center
-* Fire Tank: H5 W
+* Burning Tank: H5 W
 
 Objectives:
 
