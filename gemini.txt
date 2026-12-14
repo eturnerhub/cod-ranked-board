@@ -7,7 +7,7 @@ This file has every callout and objective on the board, plus the workflow for An
 `callouts/*.csv` is the single source of truth. When updating callouts:
 
 1. Use physical, descriptive location names that are short and fast to say in comms.
-2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Bridge Ramp` / `Loading Ramp` not `Ramp`, `Storage Cut` not `Cut`).
+2. Give generic features a landmark identifier (`Mid Steps` not `Steps`, `Medical Stairs` not `Stairs`, `Water Hop` / `Truck Hop` / `Mid Hop` not `Hop Up`, `Conveyor Ramp` / `Loading Ramp` / `Fans Ramp` / `Alley Ramp` not `Ramp`, `Storage Cut` not `Cut`).
 3. Avoid bare colors on roads/streets (save colors for buildings/distinct objects) and avoid compass directions (`West Cut`, `North Alley`, etc.).
 4. Avoid abbreviations or cryptic shorthand (`Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`; avoid `Zig`, `L`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Triple`).
 5. Avoid hill/number codes (`P1`–`P6`, `T1`–`T3`) and redundant `Top`/`Bottom` variants of existing buildings unless genuinely distinct.
@@ -99,10 +99,10 @@ Callouts already on the board (34):
 * Crane: C3 NE
 * Oil Tanker: C3 NW
 * Balcony: E3 W
-* Low Bridge: E3 E
+* Low Bridge: E3 E (under)
 * Mid Window: E3 SE
 * Top Bridge: E3 NE
-* Basement: F3 center
+* Basement: F3 center (under)
 * Mid Street: G3 SW
 * Mid Truck: G3 E
 * Gate: H3 SW
@@ -152,7 +152,7 @@ Callouts already on the board (32):
 * Lockers: D3 NE
 * Fans: F3 NE
 * Bridge: G3 S
-* Underpass: G3 N
+* Underpass: G3 N (under)
 * Silos: B4 W
 * Metal Truck: C4 NE
 * Washroom: H3 S
@@ -207,7 +207,7 @@ Callouts already on the board (39):
 * Mid Cut: E7 N
 * Mid: F7 N
 * Gens: H7 NE
-* Dark: B8 NW
+* Dark: B8 NW (under)
 * Pool: C8 N
 * Reactor: D8 center
 * Train Door: F8 center
@@ -248,7 +248,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (38):
+Callouts already on the board (37):
 
 * Scaffold: F1 E
 * Parking: A2 center
@@ -256,7 +256,7 @@ Callouts already on the board (38):
 * Elevator: B2 NW
 * Vents: B2 NE
 * Fans: C2 SW
-* Ramp: C2 NE
+* Fans Ramp: C2 NE
 * Electrical: D2 S
 * Bar: E2 E
 * Patio: E2 N
@@ -269,14 +269,14 @@ Callouts already on the board (38):
 * Chopper: B3 S
 * Platform: D3 W
 * Bins: E3 E
-* Connector: E3 SE
+* Connector: E3 SE (under)
 * Laundry: E3 W
 * Stairwell: E3 SW
 * Mid: F3 SW
 * Blue Tarp: F3 SE
 * Boiler: G3 W
 * Lights: G3 NE
-* Dark: H3 N
+* Dark: H3 N (under)
 * Glass: H3 S
 * Square: D4 NW
 * Gens: E4 W
@@ -284,7 +284,6 @@ Callouts already on the board (38):
 * Water Tower: G4 center
 * Dish: H4 center
 * Balcony: I4 W
-* Paint: I4 center
 * Graffiti: J4 W
 * HVAC: C4 center
 * Tower: I4 N
@@ -310,7 +309,7 @@ Callouts already on the board (41):
 
 * Elbow: B1 SE
 * Shack: D1 SW
-* Overhang: E1 E
+* Overhang: E1 E (under)
 * Barracks: G1 center
 * Fridge: H1 W
 * Tanker: B2 SE
@@ -342,7 +341,7 @@ Callouts already on the board (41):
 * Office Hole: E5 W
 * Catwalk: F5 center
 * Mid Alley: G5 N
-* Vent: G5 NE
+* Vent: G5 NE (under)
 * Server: H5 SW
 * Gens: I5 SW
 * Garage: C5 S
@@ -380,19 +379,19 @@ Callouts already on the board (36):
 * Mid Street: E7 NE
 * Lockers: F7 E
 * Loading: B8 N
-* Stockpiles: B8 SE
+* Stockpiles: B10 S
 * Catwalk: C8 SW
 * Mid Steps: D8 S
 * Forklift: F8 W
 * Scaffold: G8 NW
 * Overpass: H8 W
 * Garage Alley: I8 NE
-* Bridge Ramp: C9 W
-* Bridge: F9 NW
-* Under Bridge: F9 S
+* Conveyor Ramp: C9 center
+* Conveyor: F9 NW
+* Under Conveyor: F9 S (under)
 * Posters: D10 SE
 * Truck Hop: F10 NW
-* Tunnel: H10 E
+* Tunnel: H10 E (under)
 * Red: B11 E
 * Trucks: E11 NE
 * Trash: F11 S
@@ -426,10 +425,10 @@ Callouts already on the board (30):
 * Back Truck: G6 NE
 * Game Room: I5 SW
 * Bricks: B6 N
-* Ramp: C6 SE
+* Alley Ramp: C6 SE
 * ATM: E6 E
 * Main Truck: E6 W
-* Subway: F6 S
+* Subway: F6 S (under)
 * Music: I6 center
 * Back Alley: B7 center
 * Main Street: E7 NW

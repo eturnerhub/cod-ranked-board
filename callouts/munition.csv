@@ -1,35 +1,35 @@
-name,cell,spot,x,y,weight,source
-Chopper,C1,S,0.2416,0.1434,3,https://www.tacmaps.gg/ (was Street)
-Convoy,E1,SE,0.4796,0.1831,1,RankKD MW4 map guide (Hardpoint name)
-Missile Truck,G1,SW,0.6122,0.1775,3,https://www.tacmaps.gg/
-Nuke,C2,SE,0.2732,0.3560,3,https://www.tacmaps.gg/
-Hangar,D2,S,0.3458,0.4185,1,RankKD MW4 map guide
-Mid Hop,E2,E,0.4939,0.3294,3,RankKD MW4 map guide
-Showers,E2,S,0.4394,0.4020,2,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (33:08, 37:09)"
-Top TV,E2,W,0.4184,0.3465,3,RankKD MW4 map guide
-Maps,F2,SE,0.5921,0.3670,2,RankKD MW4 map guide
-Courtyard,G2,S,0.6559,0.4204,1,RankKD MW4 map guide
-Hut,G2,E,0.6901,0.3272,1,RankKD MW4 map guide (Hardpoint name)
-Gens,H2,E,0.7717,0.3535,2,RankKD MW4 map guide
-Side Road,H2,N,0.7498,0.2230,2,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Semi,C3,S,0.2500,0.6021,2,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (32:37, 36:24); https://www.youtube.com/watch?v=TFQfoGqT0pI (27:58, 30:30)"
-Crane,C3,NE,0.2674,0.4259,3,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Oil Tanker,C3,NW,0.2182,0.4488,3,RankKD MW4 map guide
-Balcony,E3,W,0.4076,0.5175,2,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (8:03); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:53) (was Plat)
-Low Bridge,E3,E,0.4891,0.5095,2,RankKD MW4 map guide
-Mid Window,E3,SE,0.4715,0.6244,2,RankKD MW4 map guide
-Top Bridge,E3,NE,0.4922,0.4623,1,RankKD MW4 map guide (Hardpoint name)
-Basement,F3,center,0.5627,0.5433,1,RankKD MW4 map guide
-Mid Street,G3,SW,0.6030,0.5915,1,RankKD MW4 map guide
-Mid Truck,G3,E,0.6678,0.5456,2,RankKD MW4 map guide
-Gate,H3,SW,0.7149,0.6016,2,RankKD MW4 map guide
-Shack,H3,E,0.7820,0.5449,1,RankKD MW4 map guide (Hardpoint name)
-Water Tower,C4,SE,0.2896,0.8196,1,RankKD MW4 map guide (Hardpoint name)
-Crate,D4,NE,0.3881,0.6703,3,RankKD MW4 map guide
-Fences,D4,S,0.3500,0.8149,3,https://www.tacmaps.gg/
-Missile Room,F4,NW,0.5020,0.6880,1,RankKD MW4 map guide (Hardpoint name)
-Loading,G4,E,0.6777,0.7492,2,RankKD MW4 map guide
-Loading Ramp,G4,SE,0.6830,0.7880,3,https://www.tacmaps.gg/
-Statue,H4,E,0.7994,0.7541,2,RankKD MW4 map guide
-Garage,D4,NW,0.3220,0.6480,2,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
-Mural,I5,NW,0.8100,0.8550,3,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+name,cell,spot,x,y,weight,level,source
+Chopper,C1,S,0.2416,0.1434,3,,https://www.tacmaps.gg/ (was Street)
+Convoy,E1,SE,0.4796,0.1831,1,,RankKD MW4 map guide (Hardpoint name)
+Missile Truck,G1,SW,0.6122,0.1775,3,,https://www.tacmaps.gg/
+Nuke,C2,SE,0.2732,0.3560,3,,https://www.tacmaps.gg/
+Hangar,D2,S,0.3458,0.4185,1,,RankKD MW4 map guide
+Mid Hop,E2,E,0.4939,0.3294,3,,RankKD MW4 map guide
+Showers,E2,S,0.4394,0.4020,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (33:08, 37:09)"
+Top TV,E2,W,0.4184,0.3465,3,,RankKD MW4 map guide
+Maps,F2,SE,0.5921,0.3670,2,,RankKD MW4 map guide
+Courtyard,G2,S,0.6559,0.4204,1,,RankKD MW4 map guide
+Hut,G2,E,0.6901,0.3272,1,,RankKD MW4 map guide (Hardpoint name)
+Gens,H2,E,0.7717,0.3535,2,,RankKD MW4 map guide
+Side Road,H2,N,0.7498,0.2230,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Semi,C3,S,0.2500,0.6021,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (32:37, 36:24); https://www.youtube.com/watch?v=TFQfoGqT0pI (27:58, 30:30)"
+Crane,C3,NE,0.2674,0.4259,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Oil Tanker,C3,NW,0.2182,0.4488,3,,RankKD MW4 map guide
+Balcony,E3,W,0.4076,0.5175,2,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (8:03); https://www.youtube.com/watch?v=ca8dZPHoaDw (1:53) (was Plat)
+Low Bridge,E3,E,0.4891,0.5095,2,under,RankKD MW4 map guide
+Mid Window,E3,SE,0.4715,0.6244,2,,RankKD MW4 map guide
+Top Bridge,E3,NE,0.4922,0.4623,1,,RankKD MW4 map guide (Hardpoint name)
+Basement,F3,center,0.5627,0.5433,1,under,RankKD MW4 map guide
+Mid Street,G3,SW,0.6030,0.5915,1,,RankKD MW4 map guide
+Mid Truck,G3,E,0.6678,0.5456,2,,RankKD MW4 map guide
+Gate,H3,SW,0.7149,0.6016,2,,RankKD MW4 map guide
+Shack,H3,E,0.7820,0.5449,1,,RankKD MW4 map guide (Hardpoint name)
+Water Tower,C4,SE,0.2896,0.8196,1,,RankKD MW4 map guide (Hardpoint name)
+Crate,D4,NE,0.3881,0.6703,3,,RankKD MW4 map guide
+Fences,D4,S,0.3750,0.8149,3,,https://www.tacmaps.gg/
+Missile Room,F4,NW,0.5020,0.6880,1,,RankKD MW4 map guide (Hardpoint name)
+Loading,G4,E,0.6650,0.7280,2,,RankKD MW4 map guide
+Loading Ramp,G4,SE,0.7150,0.7980,3,,https://www.tacmaps.gg/
+Statue,H4,E,0.7994,0.7541,2,,RankKD MW4 map guide
+Garage,D4,NW,0.3220,0.6480,2,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+Mural,I5,NW,0.8100,0.8550,3,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
