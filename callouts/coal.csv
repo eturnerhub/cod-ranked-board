@@ -1,17 +1,35 @@
 name,cell,spot,x,y,source
 Kitchen,D2,SE,0.3691,0.1195,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Monument,H3,W,0.7177,0.1748,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Bricks,F3,center,0.5500,0.1697,TacMaps.gg (MW4)
+Statue,H3,W,0.7177,0.1748,TacMaps.gg (MW4)
+Mud,B4,W,0.1170,0.2376,TacMaps.gg (MW4)
 Trench,C4,NW,0.2226,0.2146,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Smokestack,E4,SW,0.4248,0.2538,Official tac map (callofduty.com)
+Tube,E4,SW,0.4248,0.2538,TacMaps.gg (MW4)
+Platform,H4,NE,0.7830,0.2152,TacMaps.gg (MW4)
 Barrels,B5,SE,0.1900,0.3186,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Radio,E5,center,0.4500,0.3055,TacMaps.gg (MW4)
 Garage,H6,SE,0.7820,0.4023,Official tac map (callofduty.com)
-Service Road,E7,NE,0.4897,0.4136,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Graffiti,B8,N,0.1346,0.4933,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Garage Alley,I6,center,0.8500,0.3734,TacMaps.gg (MW4)
+Gate,D7,E,0.3830,0.4413,TacMaps.gg (MW4)
+Mid Street,E7,NE,0.4897,0.4136,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Lockers,F7,center,0.5500,0.4413,TacMaps.gg (MW4)
+Loading,B8,N,0.1346,0.4933,TacMaps.gg (MW4)
 Stockpiles,B8,SE,0.1906,0.5207,Official tac map (callofduty.com)
+Catwalk,C8,SW,0.2170,0.5316,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Connector Steps,D8,S,0.3500,0.5316,TacMaps.gg (MW4)
+Forklift,F8,N,0.5500,0.4868,TacMaps.gg (MW4)
+Scaffolding,G8,NW,0.6170,0.4868,TacMaps.gg (MW4)
 Overpass,H8,W,0.7177,0.5198,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Conveyor,F9,NW,0.5119,0.5636,Official tac map (callofduty.com)
+Ramp,C9,W,0.2170,0.5771,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Bridge,F9,NW,0.5119,0.5636,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Under Bridge,F9,S,0.5500,0.5995,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Posters,D10,SE,0.3830,0.6674,TacMaps.gg (MW4)
+Truck Hop Up,F10,NW,0.5170,0.6226,TacMaps.gg (MW4)
 Under Structure,I10,N,0.8350,0.6282,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Red,B11,E,0.1830,0.7129,TacMaps.gg (MW4)
 Trucks,E11,NE,0.4931,0.6936,Official tac map (callofduty.com)
+Trash,F11,S,0.5500,0.7353,TacMaps.gg (MW4)
 Sorting,C12,SW,0.2226,0.7963,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Blue Conveyor,F12,SW,0.5087,0.7965,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Foreman's Office,C14,center,0.2384,0.9130,Official tac map (callofduty.com)
+Wood,E12,center,0.4500,0.7808,TacMaps.gg (MW4)
+Blue,F12,SW,0.5087,0.7965,TacMaps.gg (MW4)
+Office,C14,center,0.2384,0.9130,TacMaps.gg (MW4)

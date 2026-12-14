@@ -7,9 +7,9 @@ This single file has every callout and objective on the board, so you do not nee
 Ethan will name a map. For that map:
 
 1. Look at its callouts below (and its grid image if you can open images).
-2. Research the callouts pros and the competitive community actually use on that map: CDL broadcasts and pro POVs, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
+2. Research the callouts pros and the competitive community actually use on that map: CDL broadcasts and pro POVs, TacMaps.gg, YouTube callout guides, Reddit callout maps, and location names the game shows on screen.
 3. Only include names you actually found being used. Never invent a name. Every callout needs a source.
-4. Skip anything already listed below under the same name.
+4. Skip anything already listed below under the same name, skip redundant Top/Bottom variants of existing buildings, avoid abbreviations or cryptic shorthand, and skip hill/number codes (like P2 or T1).
 
 Reply with one line per new callout, exactly like this:
 
@@ -37,14 +37,21 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg
 
-Callouts already on the board (22):
+Callouts already on the board (32):
 
 * Flowers: B2 SE
+* Yellow Street: C2 SW
+* Landing: D2 N
+* Fish Truck: F2 W
 * Water: G2 center
+* Houses: B3 NW
 * Spawn Tank: D3 NW
+* Kitchen: E3 SE
 * Sushi: E3 W
+* Boat: H3 NW
 * Fire: H3 S
 * L: B4 center
+* Parking Lot: C4 center
 * Boxes: D4 center
 * Gate: E4 NE
 * Fish: F4 SE
@@ -56,7 +63,10 @@ Callouts already on the board (22):
 * Mid Tank: E5 NE
 * Mid Street: F5 center
 * Street: I5 NW
+* Planters: D6 SE
 * Gun: E6 SW
+* White Truck: G6 W
+* Market: H6 NW
 * Statue: H6 S
 * Alley: E7 E
 * Shed: F7 N
@@ -82,23 +92,27 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg
 
-Callouts already on the board (26):
+Callouts already on the board (32):
 
-* Street: C1 S
+* Chopper: C1 S
 * Convoy: E1 SE
+* Missile Truck: F1 S
+* Nuke: C2 SE
 * Hangar: D2 S
 * Hop Up: E2 E
+* Showers: E2 SW
 * Top TV: E2 W
 * Maps: F2 SE
 * Courtyard: G2 S
 * Hut: G2 E
 * Gens: H2 E
 * Side Road: H2 N
+* 18-Wheeler: C3 S
 * Crane: C3 NE
 * Oil Tanker: C3 NW
+* Balcony: E3 W
 * Low Bridge: E3 E
 * Mid Window: E3 SE
-* Plat: E3 W
 * Top Bridge: E3 NE
 * Basement: F3 center
 * Mid Street: G3 SW
@@ -107,8 +121,10 @@ Callouts already on the board (26):
 * Shack: H3 center
 * Water Tower: C4 SE
 * Crate: D4 NE
+* Fences: D4 S
 * Missile Room: E4 E
 * Loading: G4 E
+* Ramp: G4 SE
 * Statue: H4 E
 
 Objectives:
@@ -131,16 +147,25 @@ Objectives:
 
 Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg
 
-Callouts already on the board (21):
+Callouts already on the board (32):
 
 * Cat: D1 SE
+* Catwalk Stairs: D1 NW
 * Pit: C2 N
+* Refinery: E2 S
+* Water Stairs: E2 N
 * Tarp: F2 SE
+* Water Hop Up: F2 NW
 * Water: G2 NE
 * Gens: I2 SW
+* Pit Ramp: B3 NE
+* Pit Box: C3 W
 * Lockers: D3 NE
+* Fans: F3 NE
+* Bridge: G3 S
 * Underpass: G3 N
 * Silos: B4 W
+* Metal Truck: C4 center
 * Ramp: H4 W
 * Washroom: H4 NE
 * Gate: J4 NW
@@ -148,9 +173,11 @@ Callouts already on the board (21):
 * Fire: E5 NW
 * Main Road: F5 N
 * Jeep: G5 N
+* Dumpster: H5 S
 * Yellow Crate: H5 W
 * Forklift: D6 NE
-* Tractor: E6 center
+* Pallets: D6 S
+* Dozer: E6 center
 * Packing: F6 NE
 * Back Alley: H6 S
 * Garage: E7 NW
@@ -173,34 +200,47 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg
 
-Callouts already on the board (28):
+Callouts already on the board (41):
 
 * Engine: G2 W
 * Office: I3 W
 * Entrance: E4 N
 * L: E4 S
-* Server: C5 SW
+* Street: F4 center
+* Control Stairs: B5 S
+* Control Room: C5 SW
+* Street Cut: G5 S
+* Sign: I5 N
+* Printer: D6 N
 * Pillars: I6 NE
+* Control Platform: C7 NW
 * Mid Cut: E7 N
 * Mid: F7 S
 * Dock: G7 N
 * Gens: I7 W
 * Dark: B8 NW
-* Water: C8 N
+* Pool: C8 N
 * Reactor: D8 center
 * Big Door: F8 center
+* Cans: B9 NE
 * Maintenance: B9 SW
+* Yellow Boxes: C9 SE
 * Boxes: D9 SW
 * Broken: D9 E
+* Desk: E9 S
 * Alley: G9 NE
+* Balcony: H9 S
 * Forklift: I9 N
 * Shed: I9 SW
+* Blue Boxes: C10 N
 * Lockers: E10 center
 * Blue: G10 S
 * Pump Station: B11 S
 * Con: D11 NE
 * Train: F11 N
 * Flood: C12 SE
+* Caution: D12 S
+* Waste Treatment: G12 SW
 * Barrels: H12 S
 * Statue: F14 N
 
@@ -220,30 +260,43 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg
 
-Callouts already on the board (23):
+Callouts already on the board (36):
 
 * Scaff: F1 E
 * Parking Lot: A2 center
+* Cones: B2 SE
+* Elevator: B2 NW
 * Vents: B2 NE
 * Fans: C2 SW
 * Ramp: C2 NE
-* Server: D2 S
+* Electrical: D2 S
 * Bar: E2 E
 * Patio: E2 NW
 * Construction: F2 NE
 * Pallets: F2 S
 * L: G2 S
+* Storage: G2 SE
+* Sandbags: H2 NW
 * Garden: I2 SW
+* Chopper: B3 SE
 * Plat: D3 W
+* Bins: E3 E
+* Connector: E3 SE
 * Laundry: E3 W
+* Stairwell: E3 SW
 * Blue Tarp: F3 SE
-* Center: F3 SW
+* Mid: F3 SW
 * Boiler Room: G3 W
 * Lights: G3 NE
+* Dark: H3 NW
 * Glass: H3 S
 * Square: D4 NW
+* Generators: E4 W
 * AC: F4 W
+* Water Tower: G4 W
+* Satellite Dish: H4 center
 * Balcony: I4 W
+* Paint: I4 SE
 * Graffiti: J4 W
 
 Objectives:
@@ -263,34 +316,48 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg
 
-Callouts already on the board (27):
+Callouts already on the board (41):
 
+* Elbow: B1 SE
 * Shack: D1 SW
+* Overhang: E1 E
 * Barracks: G1 center
+* Fridge: H1 NW
+* Back Medical: J1 S
 * Tanker: B2 SE
 * Block: D2 W
+* Trees: D2 NW
+* Mid Street: F2 S
+* Freezer: G2 E
 * Green: G2 NW
+* Medical Stairs: H2 center
 * Medical: J2 N
 * Main Gate: A3 SW
 * Driveway: C3 NW
+* Square: F3 center
+* Utility: G3 SE
 * Containers: H3 center
 * Heli: I3 NE
-* Gate: B4 E
+* Crash: B4 E
 * White Truck: C4 N
 * Control: D4 E
 * Mid: E4 NE
 * Broken: F4 center
 * AC: H4 NW
+* Tarp: H4 SE
 * Gas Tanks: I4 NW
+* Trailer: B5 NW
 * Silos: D5 NE
 * Dome: E5 SE
 * Office: E5 NW
+* Secret Hole: E5 W
 * Catwalk: F5 center
 * Mid Alley: G5 N
 * Vent: G5 NE
 * Server: H5 SW
 * Gens: I5 S
 * Garage: C6 NW
+* Green Crates: D6 NW
 * Bridge: F6 NW
 
 Objectives:
@@ -307,24 +374,42 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg
 
-Callouts already on the board (16):
+Callouts already on the board (34):
 
 * Kitchen: D2 SE
-* Monument: H3 W
+* Bricks: F3 center
+* Statue: H3 W
+* Mud: B4 W
 * Trench: C4 NW
-* Smokestack: E4 SW
+* Tube: E4 SW
+* Platform: H4 NE
 * Barrels: B5 SE
+* Radio: E5 center
 * Garage: H6 SE
-* Service Road: E7 NE
-* Graffiti: B8 N
+* Garage Alley: I6 center
+* Gate: D7 E
+* Mid Street: E7 NE
+* Lockers: F7 center
+* Loading: B8 N
 * Stockpiles: B8 SE
+* Catwalk: C8 SW
+* Connector Steps: D8 S
+* Forklift: F8 N
+* Scaffolding: G8 NW
 * Overpass: H8 W
-* Conveyor: F9 NW
+* Ramp: C9 W
+* Bridge: F9 NW
+* Under Bridge: F9 S
+* Posters: D10 SE
+* Truck Hop Up: F10 NW
 * Under Structure: I10 N
+* Red: B11 E
 * Trucks: E11 NE
+* Trash: F11 S
 * Sorting: C12 SW
-* Blue Conveyor: F12 SW
-* Foreman's Office: C14 center
+* Wood: E12 center
+* Blue: F12 SW
+* Office: C14 center
 
 Objectives:
 
@@ -337,17 +422,35 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg
 
-Callouts already on the board (9):
+Callouts already on the board (27):
 
 * Basketball Court: E2 center
+* Warehouse: F2 E
 * Pillars: H3 SE
+* Secret: I3 NW
+* Brick Steps: C4 SW
 * Dumpster: A5 center
+* Bench: E5 S
+* Back Truck: G5 SE
 * Game Room: I5 SW
+* Bricks: B6 N
+* Ramp: C6 SE
+* Main Truck: D6 SE
+* ATM: E6 E
 * Subway: F6 S
-* Apartment Alley: B7 center
+* Music: I6 center
+* Back Alley: B7 center
 * Main Street: E7 NW
 * Yellow Brick Road: G7 SE
-* Convenience Store: H8 NE
+* Counter: I7 SE
+* Store: H8 NE
+* Crab: F9 SW
+* Bar: H9 NW
+* Bar Alley: H9 SE
+* Tents: I9 N
+* Bikes: A10 NE
+* Tank: F11 center
+* Parking Lot: G11 center
 
 Objectives:
 
@@ -358,4 +461,4 @@ Objectives:
 
 ## Sources for the current callouts
 
-RankKD MW4 map guide and hill names, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.
+RankKD MW4 map guides and hill names, TacMaps.gg (MW4), CDL 2027 Kickoff Classic broadcasts and listen-ins, the community callout map on Reddit r/modernwarfare4 ("Map callouts - all 6v6 maps"), and the official tac maps on callofduty.com. The exact source for each callout is in the CSV files in callouts/.

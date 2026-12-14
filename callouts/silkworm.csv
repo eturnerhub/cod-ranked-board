@@ -1,10 +1,28 @@
 name,cell,spot,x,y,source
 Basketball Court,E2,center,0.4443,0.1222,Official tac map (callofduty.com)
+Warehouse,F2,E,0.5830,0.1354,TacMaps.gg (MW4)
 Pillars,H3,SE,0.7836,0.2462,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Secret,I3,NW,0.8170,0.1959,TacMaps.gg (MW4)
+Brick Steps,C4,SW,0.2170,0.3457,TacMaps.gg (MW4)
 Dumpster,A5,center,0.0387,0.4100,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Bench,E5,S,0.4500,0.4360,TacMaps.gg (MW4)
+Back Truck,G5,SE,0.6830,0.4360,TacMaps.gg (MW4)
 Game Room,I5,SW,0.8256,0.4373,Official tac map (callofduty.com)
+Bricks,B6,N,0.1500,0.4667,TacMaps.gg (MW4)
+Ramp,C6,SE,0.2830,0.5262,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Main Truck,D6,SE,0.3830,0.5262,TacMaps.gg (MW4)
+ATM,E6,E,0.4830,0.4965,TacMaps.gg (MW4)
 Subway,F6,S,0.5415,0.5126,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Apartment Alley,B7,center,0.1420,0.5815,Official tac map (callofduty.com)
+Music,I6,center,0.8500,0.4965,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Back Alley,B7,center,0.1420,0.5815,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
 Main Street,E7,NW,0.4287,0.5700,Official tac map (callofduty.com)
 Yellow Brick Road,G7,SE,0.6965,0.6048,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Convenience Store,H8,NE,0.7974,0.6338,Official tac map (callofduty.com)
+Counter,I7,SE,0.8830,0.6165,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Store,H8,NE,0.7974,0.6338,CDL 2027 Kickoff Classic
+Crab,F9,SW,0.5170,0.7970,TacMaps.gg (MW4)
+Bar,H9,NW,0.7170,0.7375,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Bar Alley,H9,SE,0.7830,0.7970,TacMaps.gg (MW4)
+Tents,I9,N,0.8500,0.7375,TacMaps.gg (MW4)
+Bikes,A10,NE,0.0830,0.8277,TacMaps.gg (MW4)
+Tank,F11,center,0.5500,0.9478,TacMaps.gg (MW4)
+Parking Lot,G11,center,0.6500,0.9478,TacMaps.gg (MW4)

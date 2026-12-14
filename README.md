@@ -65,15 +65,26 @@ Rename | Old name | New name | Source
 
 New callouts are checked against the map and their sources before they are added, so unsourced or low-confidence names may be held back.
 
+## Updating callouts
+
+`callouts/*.csv` is the single source of truth. To add, rename, or move a callout:
+
+1. Edit `callouts/<map>.csv` (you can leave `x,y` blank and they will be computed from `cell` + `spot`).
+2. Run `python3 build.py` to automatically regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt`.
+3. Push to `main` — `.github/workflows/pages.yml` automatically deploys `board/` to GitHub Pages.
+
 ## Sources for the current callouts
 
-* **RankKD MW4 map guides** (rankkd.com): most callouts on Lotus, Munition, Lithium, Reactor U92, Rooftops and Sentry, plus Hardpoint names.
-* **Official tac maps** (callofduty.com): the in-game area names on Coal and Silkworm.
+* **RankKD MW4 map guides** (rankkd.com): core callouts on Lotus, Munition, Lithium, Reactor U92, Rooftops and Sentry, plus Hardpoint names.
+* **TacMaps.gg (MW4)** (tacmaps.gg) & **CDL 2027 Kickoff Classic** broadcasts/listen-ins: competitive location callouts across all 8 maps, especially Coal and Silkworm.
+* **Official tac maps** (callofduty.com): in-game area names and reference map imagery.
 * **Community callout maps**: the Reddit post "Map callouts - all 6v6 maps" (r/modernwarfare4), as collected in the MW4 Callout Atlas (github.com/Emad4770/mw4-callout-atlas).
 * **Objectives**: Hardpoint, bomb site and spawn positions come from CDL map data. **Hijack Data Spike and Comm Station positions are estimates** and have not been confirmed in game yet.
 
 ## The board
 
-[`board/`](board/) holds a snapshot of the board itself (one HTML file plus the map images). It updates whenever the callouts here change.
+Live board (once GitHub Pages is enabled in **Settings → Pages → Source: GitHub Actions**): `https://eturnerhub.github.io/cod-ranked-board/`
+
+[`board/`](board/) holds the self-contained web app (`index.html` plus the map images). It updates whenever `python3 build.py` runs.
 
 Map images are cropped from Activision's official Modern Warfare 4 tac maps and are used here only as a reference for callouts.

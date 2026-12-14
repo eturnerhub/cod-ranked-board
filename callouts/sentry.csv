@@ -1,28 +1,42 @@
 name,cell,spot,x,y,source
+Elbow,B1,SE,0.1830,0.1410,CDL 2027 Kickoff Classic
 Shack,D1,SW,0.3109,0.1283,RankKD MW4 map guide
+Overhang,E1,E,0.4830,0.0850,TacMaps.gg (MW4)
 Barracks,G1,center,0.6473,0.0983,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Fridge,H1,NW,0.7170,0.0289,TacMaps.gg (MW4)
+Back Medical,J1,S,0.9500,0.1410,TacMaps.gg (MW4)
 Tanker,B2,SE,0.1737,0.2858,RankKD MW4 map guide
 Block,D2,W,0.3061,0.2653,RankKD MW4 map guide
+Trees,D2,NW,0.3170,0.1988,TacMaps.gg (MW4) / CDL 2027 Kickoff Classic
+Mid Street,F2,S,0.5500,0.3109,TacMaps.gg (MW4)
+Freezer,G2,E,0.6830,0.2549,TacMaps.gg (MW4)
 Green,G2,NW,0.6178,0.2180,RankKD MW4 map guide (Hardpoint name)
+Medical Stairs,H2,center,0.7500,0.2549,TacMaps.gg (MW4)
 Medical,J2,N,0.9362,0.2230,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Main Gate,A3,SW,0.0278,0.4722,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Driveway,C3,NW,0.2286,0.3808,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Square,F3,center,0.5500,0.4248,TacMaps.gg (MW4)
+Utility,G3,SE,0.6830,0.4808,TacMaps.gg (MW4)
 Containers,H3,center,0.7482,0.4056,RankKD MW4 map guide
 Heli,I3,NE,0.8893,0.3651,RankKD MW4 map guide
-Gate,B4,E,0.1751,0.5785,RankKD MW4 map guide
+Crash,B4,E,0.1751,0.5785,TacMaps.gg (MW4)
 White Truck,C4,N,0.2486,0.5139,RankKD MW4 map guide (Hardpoint name)
 Control,D4,E,0.3926,0.5678,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Mid,E4,NE,0.4822,0.5178,RankKD MW4 map guide (Hardpoint name)
 Broken,F4,center,0.5384,0.6098,RankKD MW4 map guide
 AC,H4,NW,0.7041,0.5597,RankKD MW4 map guide (Hardpoint name)
+Tarp,H4,SE,0.7830,0.6507,TacMaps.gg (MW4)
 Gas Tanks,I4,NW,0.8217,0.5334,RankKD MW4 map guide
+Trailer,B5,NW,0.1170,0.7085,TacMaps.gg (MW4)
 Silos,D5,NE,0.3687,0.6859,RankKD MW4 map guide
 Dome,E5,SE,0.4783,0.8380,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Office,E5,NW,0.4318,0.7260,RankKD MW4 map guide
+Secret Hole,E5,W,0.4170,0.7646,TacMaps.gg (MW4)
 Catwalk,F5,center,0.5480,0.7818,RankKD MW4 map guide
 Mid Alley,G5,N,0.6347,0.6823,RankKD MW4 map guide
 Vent,G5,NE,0.6724,0.7181,RankKD MW4 map guide
 Server,H5,SW,0.7260,0.8426,RankKD MW4 map guide
 Gens,I5,S,0.8660,0.8184,RankKD MW4 map guide
 Garage,C6,NW,0.2228,0.8635,RankKD MW4 map guide
+Green Crates,D6,NW,0.3170,0.8784,TacMaps.gg (MW4)
 Bridge,F6,NW,0.5239,0.8805,RankKD MW4 map guide (Hardpoint name)
