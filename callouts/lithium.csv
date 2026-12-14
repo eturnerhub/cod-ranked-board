@@ -1,15 +1,14 @@
 name,cell,spot,x,y,source
-Cat,D1,SE,0.3789,0.1423,RankKD MW4 map guide
-Catwalk Stairs,D1,SE,0.3754,0.1028,https://www.tacmaps.gg/
+Catwalk,D1,SE,0.3789,0.1300,RankKD MW4 map guide
 Pit,C2,N,0.2586,0.1740,RankKD MW4 map guide
 Refinery,E2,S,0.4500,0.2714,https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lithium; https://www.tacmaps.gg/
 Water Stairs,E2,N,0.4500,0.1735,https://www.tacmaps.gg/
 Tarp,F2,SE,0.5994,0.2866,RankKD MW4 map guide
-Water Hop Up,F2,NW,0.5170,0.1735,https://www.tacmaps.gg/
+Hop Up,F2,NW,0.5170,0.1735,https://www.tacmaps.gg/
 Water,G2,NE,0.6841,0.1560,RankKD MW4 map guide
 Gens,I2,SW,0.8048,0.2591,RankKD MW4 map guide
 Pit Ramp,B3,NE,0.1830,0.3218,https://www.tacmaps.gg/
-Pit Box,C3,W,0.2170,0.3708,https://www.tacmaps.gg/
+Pit Box,C3,W,0.2320,0.3550,https://www.tacmaps.gg/
 Lockers,D3,NE,0.3703,0.3179,RankKD MW4 map guide
 Fans,F3,NE,0.5830,0.3218,https://www.tacmaps.gg/
 Bridge,G3,S,0.6500,0.4197,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (38:02); https://www.youtube.com/watch?v=Qn5T4WrqfVE (39:30, 54:16, Empire listen-in); https://www.youtube.com/watch?v=r7NJMFJUgO8 (51:40, OpTic listen-in)"
@@ -19,11 +18,11 @@ Metal Truck,C4,NE,0.2740,0.4872,https://www.tacmaps.gg/
 Washroom,H4,NE,0.7753,0.4573,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Ramp,H4,W,0.7081,0.5206,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Gate,J4,NW,0.9306,0.4849,RankKD MW4 map guide
-L,C5,NW,0.2252,0.6387,RankKD MW4 map guide
+West Cut,C5,NW,0.2252,0.6387,RankKD MW4 map guide
 Fire,E5,NW,0.4286,0.6311,RankKD MW4 map guide
-Main Road,F5,N,0.5446,0.6115,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Main Road,F5,N,0.5446,0.6350,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Jeep,G5,N,0.6518,0.6064,RankKD MW4 map guide
-Dumpster,H5,S,0.7500,0.7163,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (35:13, 36:01); https://www.youtube.com/watch?v=Qn5T4WrqfVE (52:29)"
+Dumpster,H5,E,0.7900,0.6850,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (35:13, 36:01); https://www.youtube.com/watch?v=Qn5T4WrqfVE (52:29)"
 Yellow Crate,H5,W,0.7094,0.6773,RankKD MW4 map guide
 Forklift,D6,NE,0.3921,0.7461,RankKD MW4 map guide
 Pallets,D6,S,0.3500,0.8646,https://www.tacmaps.gg/
