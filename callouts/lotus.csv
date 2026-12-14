@@ -1,37 +1,38 @@
 name,cell,spot,x,y,weight,level,source
 Flowers,B2,SE,0.1853,0.2446,3,,RankKD MW4 map guide
-Spawn Street,C2,center,0.2520,0.2050,2,,https://www.tacmaps.gg/
+Hostel Street,C2,center,0.2520,0.2050,2,,https://www.tacmaps.gg/
 Landing,D2,N,0.3500,0.1577,3,,https://www.tacmaps.gg/
-Fish Truck,F2,SW,0.5000,0.2523,3,,https://www.tacmaps.gg/
+Fish Truck,F2,SW,0.5020,0.2580,3,,https://www.tacmaps.gg/
 Water,G2,center,0.6403,0.1991,1,,RankKD MW4 map guide
 Houses,B3,NW,0.1170,0.2924,2,,https://www.tacmaps.gg/
-Spawn Tank,D3,NW,0.3279,0.2844,3,,RankKD MW4 map guide
+Sushi Tank,D3,N,0.3360,0.2860,3,,RankKD MW4 map guide
 Kitchen,E3,S,0.4480,0.3950,2,,"https://www.youtube.com/watch?v=mJszG9-zupo (6:35, KOI listen-in)"
-Sushi,E3,W,0.4198,0.3397,1,,RankKD MW4 map guide (Hardpoint name)
+Sushi,E3,center,0.4350,0.3400,1,,RankKD MW4 map guide (Hardpoint name)
 Boat,H2,SW,0.7100,0.2680,3,,https://www.tacmaps.gg/
-Fire,H3,S,0.7496,0.4022,1,,RankKD MW4 map guide (Hardpoint name)
-Courtyard,B4,center,0.1650,0.4520,2,,RankKD MW4 map guide
-Parking,C4,center,0.2500,0.4716,1,,https://www.tacmaps.gg/
-Boxes,D4,center,0.3369,0.4869,2,,RankKD MW4 map guide
+Burning,H4,N,0.7520,0.4220,1,,RankKD MW4 map guide (Hardpoint name)
+Courtyard,B4,center,0.1550,0.4650,2,,RankKD MW4 map guide
+Parking,C4,S,0.2520,0.4950,1,,https://www.tacmaps.gg/
+Boxes,D4,center,0.3480,0.4700,2,,RankKD MW4 map guide
 Gate,E4,NE,0.5050,0.4320,2,,RankKD MW4 map guide
-Fish,F4,SE,0.5675,0.5171,1,,RankKD MW4 map guide (Hardpoint name)
+Fish,F4,SE,0.5800,0.5050,1,,RankKD MW4 map guide (Hardpoint name)
 Docks,G4,N,0.6489,0.4243,1,,RankKD MW4 map guide
 Benches,I4,NE,0.8671,0.4244,3,,RankKD MW4 map guide
 Broken,I4,S,0.8508,0.5044,3,,RankKD MW4 map guide
-Red,D5,SW,0.3168,0.6528,1,,RankKD MW4 map guide (Hardpoint name)
-Mid Cut,E5,SE,0.4911,0.6621,2,,RankKD MW4 map guide
-Mid Tank,E5,NE,0.4764,0.5437,3,,RankKD MW4 map guide
+Red,D5,center,0.3380,0.6020,1,,RankKD MW4 map guide (Hardpoint name)
+Mid Cut,E5,SE,0.4980,0.6580,2,,RankKD MW4 map guide
+Mid Tank,E4,S,0.4640,0.5330,3,,RankKD MW4 map guide
 Mid Street,F5,center,0.5665,0.6185,1,,RankKD MW4 map guide
 Street,I5,NW,0.8089,0.5818,2,,RankKD MW4 map guide
-Planters,D6,SE,0.3750,0.7850,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (3:51)
-Gun,E6,SW,0.4300,0.7350,1,,RankKD MW4 map guide (Hardpoint name)
-White Truck,G6,N,0.6429,0.7113,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (6:11, M80 listen-in); https://www.tacmaps.gg/"
-Market,G6,SE,0.6950,0.7680,2,,https://www.tacmaps.gg/
-Statue,H6,S,0.7522,0.7770,1,,RankKD MW4 map guide
+Planters,D6,SE,0.3690,0.7820,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (3:51)
+Gun,E6,W,0.4220,0.7300,1,,RankKD MW4 map guide (Hardpoint name)
+White Truck,G6,N,0.6420,0.7180,2,,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (6:11, M80 listen-in); https://www.tacmaps.gg/"
+Market,G6,E,0.6800,0.7620,2,,https://www.tacmaps.gg/
+Statue,H6,S,0.7460,0.7800,1,,RankKD MW4 map guide
 Alley,E7,E,0.4863,0.8731,2,,RankKD MW4 map guide
-Shed,F7,N,0.5641,0.8391,3,,RankKD MW4 map guide
-Coffee,G7,W,0.6198,0.8731,3,,RankKD MW4 map guide
+Shed,F7,N,0.5610,0.8420,3,,RankKD MW4 map guide
+Coffee,G7,W,0.6080,0.8750,3,,RankKD MW4 map guide
 Hostel,B2,N,0.1550,0.1450,3,,Official MW4 Lotus map description (callofduty.com)
 Gardens,H7,NE,0.8100,0.8300,3,,Official MW4 Lotus map description (callofduty.com)
 Balcony,F3,S,0.5500,0.3813,3,,https://www.tacmaps.gg/
 Fire Crates,G3,center,0.6500,0.3369,3,,https://www.tacmaps.gg/
+Fire Tank,H5,W,0.7130,0.5980,2,,Physical landmark & Hijack power position (armored tank between Mid Street and Street; formerly T1/Top Tank on TacMaps.gg)

@@ -1,42 +1,42 @@
 name,cell,spot,x,y,weight,level,source
-Engine,G2,W,0.6237,0.0970,2,,RankKD MW4 map guide
-Office,I3,W,0.8177,0.1636,1,,RankKD MW4 map guide
+Engine,G2,W,0.6140,0.0960,2,,RankKD MW4 map guide
+Office,I3,W,0.8220,0.1650,1,,RankKD MW4 map guide
 Entrance,E4,N,0.4420,0.1850,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Hallway,E4,S,0.4580,0.2420,3,,RankKD MW4 map guide
-Street,F4,center,0.5500,0.2215,2,,https://www.tacmaps.gg/
+Street,F4,center,0.5580,0.2220,2,,https://www.tacmaps.gg/
 Control Stairs,B5,S,0.1500,0.3057,3,,https://www.tacmaps.gg/
-Control,C5,center,0.2650,0.2850,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19) (was Server)
+Control,C5,center,0.2550,0.2780,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19) (was Server)
 Street Cut,G5,center,0.6500,0.2750,3,,https://www.tacmaps.gg/
 Sign,I5,N,0.8500,0.2639,3,,https://www.tacmaps.gg/
 Printer,D6,N,0.3500,0.3272,3,,https://www.tacmaps.gg/
 Pillars,I6,NE,0.8858,0.3349,3,,RankKD MW4 map guide
 Control Platform,C7,NW,0.2170,0.3905,2,,https://www.tacmaps.gg/
 Mid Cut,E7,N,0.4382,0.3892,3,,RankKD MW4 map guide
-Mid,F7,N,0.5450,0.3980,1,,RankKD MW4 map guide (Hardpoint name)
-Generators,H7,NE,0.7680,0.3820,1,,RankKD MW4 map guide (Hardpoint name)
+Mid,F7,center,0.5420,0.4020,1,,RankKD MW4 map guide (Hardpoint name)
+Generators,H7,NE,0.7720,0.3820,1,,RankKD MW4 map guide (Hardpoint name)
 Dark,B8,NW,0.1113,0.4525,3,under,RankKD MW4 map guide
-Pool,C8,N,0.2621,0.4530,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34) (was Water)
-Reactor,D8,center,0.3556,0.4755,1,,RankKD MW4 map guide (Hardpoint name)
+Pool,C8,N,0.2580,0.4540,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34) (was Water)
+Reactor,D8,center,0.3650,0.4760,1,,RankKD MW4 map guide (Hardpoint name)
 Train Door,F8,center,0.5450,0.4760,2,,RankKD MW4 map guide
 Cans,B9,NE,0.1830,0.5171,3,,https://www.tacmaps.gg/
-Maintenance,B9,SW,0.1130,0.5631,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Maintenance,B9,S,0.1450,0.5650,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Boxes,D9,SW,0.3160,0.5528,3,,RankKD MW4 map guide
 Broken,D9,E,0.3991,0.5431,3,,RankKD MW4 map guide
 Desk,E9,S,0.4500,0.5589,3,,https://www.tacmaps.gg/
 Alley,G9,NE,0.6951,0.5093,2,,RankKD MW4 map guide
 Balcony,H9,S,0.7500,0.5589,3,,https://www.tacmaps.gg/
-Forklift,I9,N,0.8428,0.5193,3,,RankKD MW4 map guide
+Forklift,I9,NW,0.8180,0.5220,3,,RankKD MW4 map guide
 Shed,I9,SW,0.8069,0.5668,3,,RankKD MW4 map guide
 Lockers,E10,center,0.4550,0.6120,2,,RankKD MW4 map guide
-Blue,G10,S,0.6557,0.6305,1,,RankKD MW4 map guide
-Pumps,C11,S,0.2550,0.6880,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Blue,G11,center,0.6350,0.6550,1,,RankKD MW4 map guide
+Pumps,C11,SE,0.2680,0.6920,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Connector,D11,NE,0.3689,0.6442,2,,RankKD MW4 map guide
-Train,F11,N,0.5539,0.6362,1,,RankKD MW4 map guide
-Flood,C12,SE,0.2684,0.7549,1,,RankKD MW4 map guide (Hardpoint name)
+Train,F11,N,0.5350,0.6360,1,,RankKD MW4 map guide
+Flood,C12,S,0.2650,0.7580,1,,RankKD MW4 map guide (Hardpoint name)
 Caution,E12,W,0.4150,0.7250,3,,https://www.tacmaps.gg/
 Waste,G12,SW,0.6170,0.7487,3,,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
 Barrels,H12,S,0.7582,0.7490,1,,RankKD MW4 map guide (Hardpoint name)
-Statue,F14,N,0.5411,0.8330,1,,RankKD MW4 map guide
+Statue,F14,N,0.5380,0.8320,1,,RankKD MW4 map guide
 Street Door,F5,S,0.5450,0.3050,2,,Physical landmark (north blast door of Mid opening to Street)
 Blue Platform,H11,SE,0.7830,0.6854,3,,https://www.tacmaps.gg/ (was Plat)
 Lights,C10,S,0.2500,0.6222,3,,https://www.tacmaps.gg/
