@@ -1,0 +1,27 @@
+name,cell,spot,x,y,source
+Street,C1,S,0.2416,0.1434,RankKD MW4 map guide
+Convoy,E1,SE,0.4796,0.1831,RankKD MW4 map guide (Hardpoint name)
+Hangar,D2,S,0.3458,0.4185,RankKD MW4 map guide
+Hop Up,E2,E,0.4939,0.3294,RankKD MW4 map guide
+Top TV,E2,W,0.4184,0.3465,RankKD MW4 map guide
+Maps,F2,SE,0.5921,0.3670,RankKD MW4 map guide
+Courtyard,G2,S,0.6559,0.4204,RankKD MW4 map guide
+Hut,G2,E,0.6901,0.3272,RankKD MW4 map guide (Hardpoint name)
+Gens,H2,E,0.7717,0.3535,RankKD MW4 map guide
+Side Road,H2,N,0.7498,0.2230,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Crane,C3,NE,0.2674,0.4259,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Oil Tanker,C3,NW,0.2182,0.4488,RankKD MW4 map guide
+Low Bridge,E3,E,0.4891,0.5095,RankKD MW4 map guide
+Mid Window,E3,SE,0.4715,0.6244,RankKD MW4 map guide
+Plat,E3,W,0.4076,0.5175,RankKD MW4 map guide
+Top Bridge,E3,NE,0.4922,0.4623,RankKD MW4 map guide (Hardpoint name)
+Basement,F3,center,0.5627,0.5433,RankKD MW4 map guide
+Mid Street,G3,SW,0.6030,0.5915,RankKD MW4 map guide
+Mid Truck,G3,E,0.6678,0.5456,RankKD MW4 map guide
+Gate,H3,SW,0.7149,0.6016,RankKD MW4 map guide
+Shack,H3,center,0.7651,0.5449,RankKD MW4 map guide (Hardpoint name)
+Water Tower,C4,SE,0.2896,0.8196,RankKD MW4 map guide (Hardpoint name)
+Crate,D4,NE,0.3881,0.6703,RankKD MW4 map guide
+Missile Room,E4,E,0.4922,0.7526,RankKD MW4 map guide (Hardpoint name)
+Loading,G4,E,0.6777,0.7492,RankKD MW4 map guide
+Statue,H4,E,0.7994,0.7541,RankKD MW4 map guide

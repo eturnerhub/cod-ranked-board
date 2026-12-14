@@ -1,0 +1,29 @@
+name,cell,spot,x,y,source
+Engine,G2,W,0.6237,0.0970,RankKD MW4 map guide
+Office,I3,W,0.8177,0.1636,RankKD MW4 map guide
+Entrance,E4,N,0.4390,0.1976,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+L,E4,S,0.4607,0.2365,RankKD MW4 map guide
+Server,C5,SW,0.2284,0.2995,RankKD MW4 map guide
+Pillars,I6,NE,0.8858,0.3349,RankKD MW4 map guide
+Mid Cut,E7,N,0.4382,0.3892,RankKD MW4 map guide
+Mid,F7,S,0.5393,0.4226,RankKD MW4 map guide (Hardpoint name)
+Dock,G7,N,0.6339,0.3882,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Gens,I7,W,0.8009,0.4180,RankKD MW4 map guide (Hardpoint name)
+Dark,B8,NW,0.1113,0.4525,RankKD MW4 map guide
+Water,C8,N,0.2621,0.4530,RankKD MW4 map guide
+Reactor,D8,center,0.3556,0.4755,RankKD MW4 map guide (Hardpoint name)
+Big Door,F8,center,0.5566,0.4814,RankKD MW4 map guide
+Maintenance,B9,SW,0.1130,0.5631,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Boxes,D9,SW,0.3160,0.5528,RankKD MW4 map guide
+Broken,D9,E,0.3991,0.5431,RankKD MW4 map guide
+Alley,G9,NE,0.6951,0.5093,RankKD MW4 map guide
+Forklift,I9,N,0.8428,0.5193,RankKD MW4 map guide
+Shed,I9,SW,0.8069,0.5668,RankKD MW4 map guide
+Lockers,E10,center,0.4537,0.5976,RankKD MW4 map guide
+Blue,G10,S,0.6557,0.6305,RankKD MW4 map guide
+Pump Station,B11,S,0.1556,0.6954,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Con,D11,NE,0.3689,0.6442,RankKD MW4 map guide
+Train,F11,N,0.5539,0.6362,RankKD MW4 map guide
+Flood,C12,SE,0.2684,0.7549,RankKD MW4 map guide (Hardpoint name)
+Barrels,H12,S,0.7582,0.7490,RankKD MW4 map guide (Hardpoint name)
+Statue,F14,N,0.5411,0.8330,RankKD MW4 map guide
