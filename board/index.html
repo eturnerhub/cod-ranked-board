@@ -463,21 +463,32 @@ function objSvg(o, k) {
   return `<g transform="translate(${P(o.x, o.y).join(' ')}) scale(${k})" style="cursor:pointer">${g}</g>`;
 }
 const startSvg = (s, k) => `<g transform="translate(${(LAY.s[s.id] || P(s.x, s.y)).join(' ')}) scale(${k})" style="cursor:pointer"><circle r="11" fill="rgba(0,0,0,.6)" stroke="#fff" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="3 2.5"/><path d="M-3 6V-6M-3 -6L5 -3L-3 0" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>`;
-const TIER = {
-  1: {fs: 14.2, fw: 700, ls: 0.9, px: 3.5, h: 17.5, poi: 1},
-  2: {fs: 11.2, fw: 600, ls: 0.45, px: 4.5, h: 16.2, poi: 0},
-  3: {fs: 9.4,  fw: 600, ls: 0.35, px: 3.5, h: 13.8, poi: 0},
-};
+const zoomPct = () => { const f = fitV(); return clamp(((f.w / (S.view ? S.view.w : f.w)) - 1.1) / 1.2, 0, 1); };
+function tierSpec(wt, zp) {
+  if (wt === 1) return {fs: 14.6 - 0.6 * zp, fw: 700, ls: 0.95, px: 3.5, h: 17.8 - 0.8 * zp, op: 1 - 0.18 * zp, poi: 1};
+  if (wt === 3) return {fs: 8.2 + 2.4 * zp, fw: 600, ls: 0.35, px: 2.6 + 1.1 * zp, h: 11.4 + 3.6 * zp, op: 0.74 + 0.24 * zp, poi: 0};
+  return {fs: 10.8 + 0.8 * zp, fw: 600, ls: 0.45, px: 4.2 + 0.4 * zp, h: 15.2 + 1.2 * zp, op: 0.95 + 0.05 * zp, poi: 0};
+}
 function labelSvg(L, k, part) {
-  const tr = TIER[L.wt] || TIER[2], w = L.wl, lh = tr.h, hl = L.hl;
+  const tr = L.tr, w = L.wl, lh = tr.h, hl = L.hl;
   const dx = (L.x - L.cx) / k, dy = (L.y - L.cy) / k;
   const ex = clamp(dx, -w / 2, w / 2), ey = clamp(dy, -lh / 2, lh / 2), far = Math.hypot(dx - ex, dy - ey) > 3.5;
-  const dot = far ? `<line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#000" stroke-width="2.6" stroke-opacity=".55" stroke-linecap="round"/><line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="${hl || '#ecebe4'}" stroke-width="1.2" stroke-opacity=".78"/><circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2.2" fill="${hl || '#ecebe4'}" stroke="#000" stroke-width="1"/>` : '';
-  const g = `<g transform="translate(${L.cx} ${L.cy}) scale(${k})" pointer-events="none"${L.isNew ? ' class="ln"' : ''}>`;
+  const dot = far ? `<line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#000" stroke-width="2.4" stroke-opacity=".5" stroke-linecap="round"/><line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="${hl || '#ecebe4'}" stroke-width="1.15" stroke-opacity=".75"/><circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2" fill="${hl || '#ecebe4'}" stroke="#000" stroke-width=".9"/>` : '';
+  const op = hl ? 1 : tr.op;
+  const g = `<g transform="translate(${L.cx} ${L.cy}) scale(${k})" opacity="${op.toFixed(2)}" pointer-events="none"${L.isNew ? ' class="ln"' : ''}>`;
   if (part === 'dot') return dot ? g + dot + '</g>' : '';
-  const txtEl = tr.poi && !hl
-    ? `<text text-anchor="middle" dy=".36em" font-size="${tr.fs}" font-weight="${tr.fw}" letter-spacing="${tr.ls}" fill="#f5f4ed" stroke="rgba(6,8,10,.94)" stroke-width="4.2" stroke-linejoin="round" paint-order="stroke" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`
-    : `<rect x="${(-w / 2).toFixed(1)}" y="${(-lh / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${lh.toFixed(1)}" rx="2" fill="${hl ? '#ecebe4' : L.wt === 3 ? 'rgba(8,10,11,.66)' : 'rgba(8,10,11,.82)'}" stroke="${hl || (L.wt === 3 ? 'rgba(255,255,255,.15)' : 'rgba(255,255,255,.24)')}" stroke-width="${hl ? 2 : 1}"/><text text-anchor="middle" dy=".36em" font-size="${tr.fs}" font-weight="${tr.fw}" letter-spacing="${tr.ls}" fill="${hl ? '#0a0c0d' : L.wt === 3 ? '#cfd3ce' : '#f2f1ea'}" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`;
+  let txtEl;
+  if (tr.poi && !hl) {
+    txtEl = `<text text-anchor="middle" dy=".36em" font-size="${tr.fs.toFixed(1)}" font-weight="${tr.fw}" letter-spacing="${tr.ls}" fill="#f6f5ee" stroke="rgba(6,8,10,.94)" stroke-width="4.2" stroke-linejoin="round" paint-order="stroke" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`;
+  } else if (hl) {
+    txtEl = `<rect x="${(-w / 2).toFixed(1)}" y="${(-lh / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${lh.toFixed(1)}" rx="2" fill="#ecebe4" stroke="${hl}" stroke-width="2"/><text text-anchor="middle" dy=".36em" font-size="${tr.fs.toFixed(1)}" font-weight="700" letter-spacing="${tr.ls}" fill="#0a0c0d" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`;
+  } else if (L.wt === 2) {
+    // Tier 2 Landmark: crisp tactical dark badge with subtle bone-white left accent bar
+    txtEl = `<rect x="${(-w / 2).toFixed(1)}" y="${(-lh / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${lh.toFixed(1)}" rx="1.5" fill="rgba(10,13,15,.84)" stroke="rgba(236,235,228,.28)" stroke-width="1"/><rect x="${(-w / 2).toFixed(1)}" y="${(-lh / 2 + 1).toFixed(1)}" width="2.2" height="${(lh - 2).toFixed(1)}" fill="#ecebe4" fill-opacity=".75"/><text text-anchor="middle" x="1" dy=".36em" font-size="${tr.fs.toFixed(1)}" font-weight="${tr.fw}" letter-spacing="${tr.ls}" fill="#f2f1ea" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`;
+  } else {
+    // Tier 3 Detail: whisper-compact tag that stays quiet at 1x and sharpens on zoom
+    txtEl = `<rect x="${(-w / 2).toFixed(1)}" y="${(-lh / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${lh.toFixed(1)}" rx="1.5" fill="rgba(8,10,11,.62)" stroke="rgba(255,255,255,.14)" stroke-width=".85"/><text text-anchor="middle" dy=".36em" font-size="${tr.fs.toFixed(1)}" font-weight="${tr.fw}" letter-spacing="${tr.ls}" fill="#d2d6d1" font-family="Barlow Condensed,Arial Narrow,sans-serif">${esc(L.name.toUpperCase())}</text>`;
+  }
   return `${g}${part === 'box' ? '' : dot}${txtEl}</g>`;
 }
 function playerSvg(a, k) {
@@ -525,7 +536,7 @@ function setFocus(on) {
 addEventListener('resize', () => { const q = Q; if (S.rotq[S.map] == null) { setMap(); if (q !== Q) S.sel = null; } renderPicker(); fitFocus(); draw(); });
 let SIG = '', LAY = {p: {}, s: {}, items: []}, LBL = [], LBLk = 0, FREEZE = false;
 const TW = new Map(), tctx = document.createElement('canvas').getContext('2d');
-function textW(t, wt = 2) { const key = wt + ':' + t; if (!TW.has(key)) { const tr = TIER[wt] || TIER[2]; tctx.font = `${tr.fw} ${tr.fs}px "Barlow Condensed", "Arial Narrow", sans-serif`; TW.set(key, tctx.measureText(t).width + t.length * tr.ls); } return TW.get(key); }
+function textW(t, tr) { const fs = Math.round(tr.fs * 4) / 4, key = `${tr.fw}:${fs}:${t}`; if (!TW.has(key)) { tctx.font = `${tr.fw} ${fs}px "Barlow Condensed", "Arial Narrow", sans-serif`; TW.set(key, tctx.measureText(t).width + t.length * tr.ls); } return TW.get(key); }
 function layout(k) {
   const items = [];
   if (S.show.obj) for (const o of objs()) {
@@ -621,12 +632,13 @@ function labels(k) {
     for (const o of MB) { const a = ovA(b, o); if (a > 0) v += a * 4 + 220 * KK; if (ld && near(lb, o) && segBox(ld, o)) v += 260 * KK; if (v > stop) return v; }
     return v;
   };
+  const zp = zoomPct();
   const put = (it, oi, b) => placed.push({it, oi, b, ld: leader(it.c, b)});
   let todo = [];
   for (const c of list) {
-    const tr = TIER[c.wt] || TIER[2], wl = textW(c.name.toUpperCase(), c.wt) + tr.px * 2, w = wl * k, h = tr.h * k, cand = (all || c.hl) ? ring(w, h) : offs(w, h);
-    if (prev) { const oi = prev.get(c.name); if (oi == null || !cand[oi]) continue; out.push({...c, wl, cx: c.x + cand[oi][0], cy: c.y + cand[oi][1], oi}); continue; }
-    todo.push({c, wl, w, h, cand});
+    const tr = tierSpec(c.wt, zp), wl = textW(c.name.toUpperCase(), tr) + tr.px * 2 + (c.wt === 2 ? 2 : 0), w = wl * k, h = tr.h * k, cand = (all || c.hl) ? ring(w, h) : offs(w, h);
+    if (prev) { const oi = prev.get(c.name); if (oi == null || !cand[oi]) continue; out.push({...c, tr, wl, cx: c.x + cand[oi][0], cy: c.y + cand[oi][1], oi}); continue; }
+    todo.push({c, tr, wl, w, h, cand});
   }
   const solve = items => {
     placed = []; let rem = items.slice();
@@ -674,7 +686,7 @@ function labels(k) {
     for (const o of orders) { const t = solve(o), fl = t === 0 ? 0 : faults(); if (fl < bestF || (fl === bestF && t < bestCost)) { bestF = fl; bestCost = t; best = placed; } if (fl === 0 && t < 1 || performance.now() - t0 > 240) break; }
     placed = best;
   }
-  for (const q of placed) out.push({...q.it.c, wl: q.it.wl, cx: q.it.c.x + q.it.cand[q.oi][0], cy: q.it.c.y + q.it.cand[q.oi][1], oi: q.oi, isNew: !prevM.has(q.it.c.name)});
+  for (const q of placed) out.push({...q.it.c, tr: q.it.tr, wl: q.it.wl, cx: q.it.c.x + q.it.cand[q.oi][0], cy: q.it.c.y + q.it.cand[q.oi][1], oi: q.oi, isNew: !prevM.has(q.it.c.name)});
   if (!frozen) { LBL = out; LBLk = k; }
   return out;
 }
@@ -929,8 +941,9 @@ function renderUnder() {
   if (S.mode === 'snd') k.push(`<span>${I(sq(t('A', '#fff'), 'rgba(10,12,13,.88)', '#fff') + tagI('BOMB', '#fff', '#0a0c0d', 22), '-15 -22 30 37')}Bomb site</span>`);
   if (S.mode === 'hj') k.push(`<span>${I('<g transform="rotate(45)">' + sq('', 'rgba(10,12,13,.88)', '#fff') + '</g><path d="M2 -8L-5 1.5H0L-2 8 5 -1.5H0Z" fill="#fff"/>', '-17 -17 34 34')}Data Spike</span>`, `<span>${I(sq('<path d="M-5 6V2M0 6V-2M5 6V-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>', '#3fa9ff', '#000'))}Our Comm Station</span>`, `<span>${I(sq('<path d="M-5 6V2M0 6V-2M5 6V-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>', '#ff4646', '#000'))}Enemy Comm Station</span>`);
   if (S.mode !== 'hp' && S.show.starts) k.push(`<span>${I('<circle r="11" fill="rgba(0,0,0,.6)" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2.5"/><path d="M-3 6V-6M-3 -6L5 -3L-3 0" fill="none" stroke="#fff" stroke-width="2"/>')}Spawn</span>`);
-  k.push(`<span>${I('<text text-anchor="middle" dy=".36em" font-size="9.5" font-weight="700" letter-spacing=".5" fill="#f5f4ed" stroke="rgba(6,8,10,.95)" stroke-width="3" paint-order="stroke" font-family="Barlow Condensed,sans-serif">AREA</text>')}Major area</span>`);
-  k.push(`<span>${I('<rect x="-14" y="-7" width="28" height="14" rx="2" fill="rgba(8,10,11,.85)" stroke="rgba(255,255,255,.3)"/><text text-anchor="middle" dy=".36em" font-size="8" font-weight="600" fill="#fff" font-family="Barlow Condensed,sans-serif">NAME</text>')}Callout</span>`);
+  k.push(`<span>${I('<text text-anchor="middle" dy=".36em" font-size="9.5" font-weight="700" letter-spacing=".5" fill="#f6f5ee" stroke="rgba(6,8,10,.95)" stroke-width="3" paint-order="stroke" font-family="Barlow Condensed,sans-serif">AREA</text>')}Major area</span>`);
+  k.push(`<span>${I('<rect x="-14" y="-7" width="28" height="14" rx="1.5" fill="rgba(10,13,15,.85)" stroke="rgba(236,235,228,.3)"/><rect x="-14" y="-6" width="2.4" height="12" fill="#ecebe4" fill-opacity=".8"/><text text-anchor="middle" x="1" dy=".36em" font-size="7.5" font-weight="600" fill="#fff" font-family="Barlow Condensed,sans-serif">SPOT</text>')}Landmark</span>`);
+  k.push(`<span>${I('<rect x="-12" y="-5.5" width="24" height="11" rx="1.5" fill="rgba(8,10,11,.62)" stroke="rgba(255,255,255,.18)"/><text text-anchor="middle" dy=".36em" font-size="6.5" font-weight="600" fill="#d2d6d1" font-family="Barlow Condensed,sans-serif">DETAIL</text>')}Detail (zoom)</span>`);
   k.push(`<span>${I('<rect x="-14" y="-7" width="28" height="14" rx="2" fill="#ecebe4" stroke="' + COL.you + '" stroke-width="2"/><text text-anchor="middle" dy=".36em" font-size="8" font-weight="600" fill="#0a0c0d" font-family="Barlow Condensed,sans-serif">NAME</text>')}Tapped spot</span>`);
   if (!rot) k.pop();  // no tapped-player highlight without squad spots
   const rows = rot ? [k.slice(0, 3), k.slice(3, 5), k.slice(5)] : [k.slice(5)];
