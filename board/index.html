@@ -85,7 +85,11 @@ button{cursor:pointer}
 #ov .ln{animation:lfade .22s ease-out both}
 @keyframes lfade{from{opacity:0}}
 @media(max-width:430px){.mtools{gap:5px}.tb{padding:0 9px;gap:6px}.zg .tb{width:39px}.zg .tb.fit{width:44px}}
-@media(max-width:370px){#focusbtn span{display:none}}
+.fsl{display:inline-grid}
+.fsl>span{grid-area:1/1;text-align:center}
+.fsl-out,#focusbtn.on .fsl-in{visibility:hidden}
+#focusbtn.on .fsl-out{visibility:visible}
+@media(max-width:370px){#focusbtn .fsl{display:none}}
 .frame{position:relative;width:min(100%,var(--fw,100%));aspect-ratio:650/488;background:#050607;border:1px solid var(--line);overflow:hidden}
 #map{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 #map.grab{touch-action:none}
@@ -225,10 +229,7 @@ body.focus .stp{min-height:34px;font-size:15px;padding:0 10px}
 body.focus .stage{flex:1;min-height:0;display:flex;flex-direction:column;align-items:stretch;margin-top:5px}
 body.focus .mapcol{flex:1;min-height:0;margin:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:5px}
 body.focus .mapcol>*{flex:none}
-body.focus .mtools{padding-inline:0!important;gap:5px}
-body.focus .mtools .tb{height:38px;font-size:14px}
-body.focus .mtools .zg .tb{width:38px;font-size:21px}
-body.focus .mtools .zg .tb.fit{width:44px;font-size:14px}
+body.focus .mtools{padding-inline:0!important}
 body.focus .fshows{display:flex;gap:5px;padding-inline:0!important;overflow-x:auto;scrollbar-width:none}
 body.focus .fshows::-webkit-scrollbar{display:none}
 body.focus .fshows .sh{flex:1 1 auto;min-width:0;min-height:34px;padding:0 8px;gap:6px;font-size:14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden}
@@ -318,7 +319,7 @@ body.norot .stage{grid-template-columns:minmax(0,1fr)!important}
     <div class="mapcol">
       <div class="mtools">
         <button type="button" class="tb" id="rotbtn" aria-label="Rotate the map 90 degrees"><svg class="cmp" viewBox="-11 -11 22 22" aria-hidden="true"><circle r="10" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.4"/><g class="nd"><path d="M0 -8.2L3.2 0H-3.2Z" fill="#ff4646"/><path d="M0 8.2L3.2 0H-3.2Z" fill="currentColor" fill-opacity=".75"/></g></svg><span>Rotate</span></button>
-        <button type="button" class="tb" id="focusbtn" aria-label="Full screen map"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path id="fsico" d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4"/></svg><span>Full screen</span></button>
+        <button type="button" class="tb" id="focusbtn" aria-label="Full screen map"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path id="fsico" d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4"/></svg><span class="fsl"><span class="fsl-in">Full screen</span><span class="fsl-out" aria-hidden="true">Exit</span></span></button>
         <span class="sp"></span>
         <span class="zg"><button type="button" class="tb" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" class="tb" data-z="in" aria-label="Zoom in">+</button><button type="button" class="tb fit" data-z="fit" aria-label="Show the whole map">Fit</button></span>
       </div>
@@ -577,7 +578,7 @@ function setFocus(on) {
     if (!on && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
   } catch (err) {}
   S.focus = on; document.body.classList.toggle('focus', on); SIG = ''; renderFPanel();
-  $('#focusbtn').classList.toggle('on', on); $('#focusbtn span').textContent = on ? 'Exit' : 'Full screen';
+  $('#focusbtn').classList.toggle('on', on); $('#focusbtn').setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen map');
   $('#fsico').setAttribute('d', on ? 'M5 1v4H1M15 5h-4V1M11 15v-4h4M1 11h4v4' : 'M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4');
   svg.classList.toggle('grab', on || canPan());
   requestAnimationFrame(() => { fitFocus(); draw(); });
