@@ -23,7 +23,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
-Callouts already on the board (32):
+Callouts already on the board (34):
 
 * Flowers: B2 SE
 * Spawn Street: C2 center
@@ -57,6 +57,8 @@ Callouts already on the board (32):
 * Alley: E7 E
 * Shed: F7 N
 * Coffee: G7 W
+* Hostel: B2 N
+* Gardens: H7 NE
 
 Objectives:
 
@@ -78,7 +80,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
-Callouts already on the board (32):
+Callouts already on the board (37):
 
 * Chopper: C1 S
 * Convoy: E1 SE
@@ -112,6 +114,11 @@ Callouts already on the board (32):
 * Loading: G4 E
 * Loading Ramp: G4 SE
 * Statue: H4 E
+* Garage: D4 N
+* War Room: F2 N
+* Monitors: D2 NE
+* Ladder: F3 NE
+* Mural: I5 NW
 
 Objectives:
 
@@ -133,7 +140,7 @@ Objectives:
 
 Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Grid image: `grid/lithium-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lithium-grid.jpg)
 
-Callouts already on the board (31):
+Callouts already on the board (34):
 
 * Catwalk: D1 SE
 * Pit: C2 N
@@ -166,6 +173,9 @@ Callouts already on the board (31):
 * Packing: F6 NE
 * Back Alley: H6 S
 * Garage: E7 NW
+* Warehouse: D5 E
+* Runoff: F1 SE
+* Lab: H3 SW
 
 Objectives:
 
@@ -185,7 +195,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (39):
+Callouts already on the board (40):
 
 * Engine: G2 W
 * Office: I3 W
@@ -226,6 +236,7 @@ Callouts already on the board (39):
 * Waste: G12 SW
 * Barrels: H12 S
 * Statue: F14 N
+* Transformers: H6 center
 
 Objectives:
 
@@ -243,7 +254,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (36):
+Callouts already on the board (41):
 
 * Scaffold: F1 E
 * Parking: A2 center
@@ -281,6 +292,11 @@ Callouts already on the board (36):
 * Balcony: I4 W
 * Paint: I4 center
 * Graffiti: J4 W
+* HVAC: C4 center
+* Greenhouse: I2 W
+* Skylight: H3 E
+* Server: F2 NW
+* Tower: I4 N
 
 Objectives:
 
@@ -299,7 +315,7 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (40):
+Callouts already on the board (43):
 
 * Elbow: B1 SE
 * Shack: D1 SW
@@ -341,6 +357,9 @@ Callouts already on the board (40):
 * Garage: C6 NW
 * Green Crates: D6 NW
 * Bridge: F6 NW
+* Depot: I4 NE
+* Substation: J5 W
+* Fuel: B3 N
 
 Objectives:
 
@@ -356,7 +375,7 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 15. Grid image: `grid/coal-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/coal-grid.jpg)
 
-Callouts already on the board (34):
+Callouts already on the board (36):
 
 * Kitchen: D2 SE
 * Bricks: F3 SE
@@ -392,6 +411,8 @@ Callouts already on the board (34):
 * Wood: E12 N
 * Blue: F12 SW
 * Office: C14 center
+* Chute: D6 center
+* Flood Plain: F14 NW
 
 Objectives:
 
@@ -404,7 +425,7 @@ Objectives:
 
 Modes: Search & Destroy. Grid: columns A to J, rows 1 to 12. Grid image: `grid/silkworm-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/silkworm-grid.jpg)
 
-Callouts already on the board (27):
+Callouts already on the board (30):
 
 * Court: E2 center
 * Warehouse: F2 E
@@ -433,6 +454,9 @@ Callouts already on the board (27):
 * Bikes: A10 NE
 * Tank: F11 N
 * Parking: G11 center
+* Apartments: B8 center
+* Crosswalk: D3 S
+* Cars: E8 E
 
 Objectives:
 

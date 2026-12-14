@@ -1,37 +1,42 @@
-name,cell,spot,x,y,source
-Scaffold,F1,E,0.5783,0.1492,RankKD MW4 map guide
-Parking,A2,center,0.0638,0.3813,RankKD MW4 map guide
-Cones,B2,S,0.1386,0.4846,https://www.tacmaps.gg/
-Elevator,B2,NW,0.1170,0.2839,https://www.tacmaps.gg/
-Vents,B2,NE,0.1701,0.2882,RankKD MW4 map guide
-Fans,C2,SW,0.2166,0.4554,RankKD MW4 map guide
-Ramp,C2,NE,0.2970,0.2737,RankKD MW4 map guide
-Electrical,D2,S,0.3458,0.4184,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md (was Server)
-Bar,E2,E,0.4817,0.3237,RankKD MW4 map guide (Hardpoint name)
-Patio,E2,N,0.4480,0.2550,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Construction,G2,NW,0.6300,0.2680,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Pallets,F2,S,0.5377,0.4088,RankKD MW4 map guide
-Storage Cut,G2,S,0.6400,0.4108,RankKD MW4 map guide
-Storage,G2,SE,0.6830,0.4440,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
-Sandbags,H2,NW,0.7170,0.2839,https://www.tacmaps.gg/
-Garden,I2,SW,0.8077,0.4716,RankKD MW4 map guide (Hardpoint name)
-Chopper,B3,S,0.1620,0.6550,https://www.tacmaps.gg/
-Platform,D3,W,0.3285,0.5774,RankKD MW4 map guide
-Bins,E3,E,0.4830,0.6066,https://www.tacmaps.gg/
-Connector,E3,SE,0.4830,0.6867,https://www.tacmaps.gg/
-Laundry,E3,W,0.4161,0.6233,RankKD MW4 map guide (Hardpoint name)
-Stairwell,E3,SW,0.4170,0.6867,https://www.tacmaps.gg/
-Mid,F3,SW,0.5177,0.7021,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53) (was Center)
-Blue Tarp,F3,SE,0.5830,0.7164,RankKD MW4 map guide
-Boiler,G3,W,0.6234,0.6022,RankKD MW4 map guide
-Lights,G3,NE,0.6784,0.5323,RankKD MW4 map guide
-Dark,H3,N,0.7368,0.4907,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (5:22, KOI listen-in)"
-Glass,H3,S,0.7451,0.7005,RankKD MW4 map guide
-Square,D4,NW,0.3212,0.7983,RankKD MW4 map guide
-Gens,E4,W,0.4170,0.8492,"https://www.youtube.com/watch?v=mJszG9-zupo (21:43); https://www.youtube.com/watch?v=Ymvx0nv7vjY (18:35, 19:22); https://www.tacmaps.gg/"
-AC,F4,W,0.5161,0.8508,RankKD MW4 map guide (Hardpoint name)
-Water Tower,G4,center,0.6350,0.8420,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (4:49, 5:25, 5:38, KOI listen-in)"
-Dish,H4,center,0.7500,0.8492,https://www.tacmaps.gg/
-Balcony,I4,W,0.8045,0.8489,RankKD MW4 map guide
-Paint,I4,center,0.8650,0.8620,https://www.tacmaps.gg/
-Graffiti,J4,W,0.9015,0.8442,RankKD MW4 map guide
+name,cell,spot,x,y,weight,source
+Scaffold,F1,E,0.5783,0.1492,2,RankKD MW4 map guide
+Parking,A2,center,0.0638,0.3813,1,RankKD MW4 map guide
+Cones,B2,S,0.1386,0.4846,3,https://www.tacmaps.gg/
+Elevator,B2,NW,0.1170,0.2839,3,https://www.tacmaps.gg/
+Vents,B2,NE,0.1701,0.2882,3,RankKD MW4 map guide
+Fans,C2,SW,0.2166,0.4554,1,RankKD MW4 map guide
+Ramp,C2,NE,0.2970,0.2737,3,RankKD MW4 map guide
+Electrical,D2,S,0.3458,0.4184,2,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md (was Server)
+Bar,E2,E,0.4817,0.3237,1,RankKD MW4 map guide (Hardpoint name)
+Patio,E2,N,0.4480,0.2550,2,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Construction,G2,NW,0.6300,0.2680,1,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Pallets,F2,S,0.5377,0.4088,3,RankKD MW4 map guide
+Storage Cut,G2,S,0.6400,0.4108,3,RankKD MW4 map guide
+Storage,G2,SE,0.6830,0.4440,2,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
+Sandbags,H2,NW,0.7170,0.2839,3,https://www.tacmaps.gg/
+Garden,I2,SW,0.8077,0.4716,1,RankKD MW4 map guide (Hardpoint name)
+Chopper,B3,S,0.1620,0.6550,2,https://www.tacmaps.gg/
+Platform,D3,W,0.3285,0.5774,2,RankKD MW4 map guide
+Bins,E3,E,0.4830,0.6066,3,https://www.tacmaps.gg/
+Connector,E3,SE,0.4830,0.6867,2,https://www.tacmaps.gg/
+Laundry,E3,W,0.4161,0.6233,1,RankKD MW4 map guide (Hardpoint name)
+Stairwell,E3,SW,0.4170,0.6867,3,https://www.tacmaps.gg/
+Mid,F3,SW,0.5177,0.7021,1,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53) (was Center)
+Blue Tarp,F3,SE,0.5830,0.7164,3,RankKD MW4 map guide
+Boiler,G3,W,0.6234,0.6022,1,RankKD MW4 map guide
+Lights,G3,NE,0.6784,0.5323,3,RankKD MW4 map guide
+Dark,H3,N,0.7368,0.4907,3,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (5:22, KOI listen-in)"
+Glass,H3,S,0.7451,0.7005,1,RankKD MW4 map guide
+Square,D4,NW,0.3212,0.7983,2,RankKD MW4 map guide
+Gens,E4,W,0.4170,0.8492,2,"https://www.youtube.com/watch?v=mJszG9-zupo (21:43); https://www.youtube.com/watch?v=Ymvx0nv7vjY (18:35, 19:22); https://www.tacmaps.gg/"
+AC,F4,W,0.5161,0.8508,1,RankKD MW4 map guide (Hardpoint name)
+Water Tower,G4,center,0.6350,0.8420,3,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=niYYt337IdU (4:49, 5:25, 5:38, KOI listen-in)"
+Dish,H4,center,0.7500,0.8492,3,https://www.tacmaps.gg/
+Balcony,I4,W,0.8045,0.8489,2,RankKD MW4 map guide
+Paint,I4,center,0.8650,0.8620,3,https://www.tacmaps.gg/
+Graffiti,J4,W,0.9015,0.8442,3,RankKD MW4 map guide
+HVAC,C4,center,0.2650,0.8150,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
+Greenhouse,I2,W,0.8150,0.3450,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
+Skylight,H3,E,0.7850,0.5750,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
+Server,F2,NW,0.5300,0.3050,3,Official/community tac map (gamecoach.gg)
+Tower,I4,N,0.8450,0.7550,3,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
