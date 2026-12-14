@@ -1,35 +1,37 @@
 name,cell,spot,x,y,source
-Tractors,G1,E,0.6807,0.0286,"Pro callout (Gemini research, see research/)"
-Broken,D2,SE,0.3691,0.1195,"Pro name (Gemini research, see research/); was Kitchen"
-Spawn Truck,F3,SE,0.5893,0.1823,"Pro callout (Gemini research, see research/)"
-Statue,H3,W,0.7177,0.1748,"Pro name (Gemini research, see research/); was Monument"
-Beach,A4,E,0.0950,0.2420,"Pro callout (Gemini research, see research/)"
+Kitchen,D2,SE,0.3691,0.1195,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Bricks,F3,SE,0.5889,0.1864,https://www.tacmaps.gg/
+Statue,H3,W,0.7177,0.1748,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:15); https://www.youtube.com/watch?v=mph1d7T_myQ (2:36) (was Monument)
+Mud,B4,W,0.1170,0.2376,https://www.tacmaps.gg/
 Trench,C4,NW,0.2226,0.2146,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Bricks,E4,SW,0.4248,0.2538,"Pro name (Gemini research, see research/); was Smokestack"
+Tube,E4,SW,0.4248,0.2538,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=l4Gpl74yvDo (0:17) (was Smokestack)
+Plat,H4,NE,0.7830,0.2152,https://www.tacmaps.gg/
 Barrels,B5,SE,0.1900,0.3186,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Open,D6,center,0.3500,0.3734,"Pro callout (Gemini research, see research/)"
-Coal,H6,SE,0.7820,0.4023,"Pro name (Gemini research, see research/); was Garage"
-Top Crates,B7,E,0.1700,0.4505,"Pro callout (Gemini research, see research/)"
-Mid,E7,NE,0.4897,0.4136,"Pro name (Gemini research, see research/); was Service Road"
-Connector,F7,E,0.5879,0.4311,"Pro callout (Gemini research, see research/)"
-Coal Truck,H7,N,0.7450,0.4190,"Pro callout (Gemini research, see research/)"
-Top Coal,I7,W,0.8021,0.4360,"Pro callout (Gemini research, see research/)"
-Steps,A8,E,0.0914,0.5087,"Pro callout (Gemini research, see research/)"
-Crates,B8,N,0.1346,0.4933,"Pro name (Gemini research, see research/); was Graffiti"
+Radio,E5,center,0.4500,0.3055,https://www.tacmaps.gg/
+Dry,G6,center,0.6500,0.3734,https://www.tacmaps.gg/
+Garage,H6,SE,0.7820,0.4023,Official tac map (callofduty.com)
+Gate,D7,E,0.3830,0.4413,https://www.tacmaps.gg/
+Mid Street,E7,NE,0.4897,0.4136,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (19:55, 29:11); https://www.youtube.com/watch?v=aG6B9PCLBxM (14:40) (was Service Road)"
+Lockers,F7,E,0.5764,0.4317,https://www.tacmaps.gg/
+Metal,H7,S,0.7500,0.4637,https://www.tacmaps.gg/
+Loading,B8,N,0.1346,0.4933,https://www.tacmaps.gg/; https://www.reddit.com/r/modernwarfare4/comments/1xg7i89/map_callouts_coal/ (OP confirmed graffiti was accidental) (was Graffiti)
 Stockpiles,B8,SE,0.1906,0.5207,Official tac map (callofduty.com)
-Mid Truck,E8,E,0.4786,0.5005,"Pro callout (Gemini research, see research/)"
+Cat,C8,SW,0.2170,0.5316,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=aG6B9PCLBxM (19:50, 24:02)"
+Conn Steps,D8,S,0.3500,0.5316,https://www.tacmaps.gg/
+Fork,F8,N,0.5500,0.4868,https://www.tacmaps.gg/
+Skaffold,G8,NW,0.6170,0.4868,https://www.tacmaps.gg/
 Overpass,H8,W,0.7177,0.5198,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Outer,I8,N,0.8650,0.4821,"Pro callout (Gemini research, see research/)"
-Bottom Tracks,D9,center,0.3414,0.5854,"Pro callout (Gemini research, see research/)"
-Top Window,E9,SW,0.4271,0.5984,"Pro callout (Gemini research, see research/)"
-Bridge,F9,NW,0.5119,0.5636,"Pro name (Gemini research, see research/); was Conveyor"
-Top Bridge,G9,E,0.6879,0.5766,"Pro callout (Gemini research, see research/)"
-Secret,H9,S,0.7343,0.5960,"Pro callout (Gemini research, see research/)"
-Under Bridge,F10,N,0.5629,0.6115,"Pro callout (Gemini research, see research/)"
-Bed,H10,center,0.7500,0.6469,"Pro callout (Gemini research, see research/)"
-Underpass,I10,N,0.8350,0.6282,"Pro name (Gemini research, see research/); was Under Structure"
-White Cut,B11,E,0.1857,0.7173,"Pro callout (Gemini research, see research/)"
+Garage Alley,I8,NE,0.8738,0.4881,https://www.tacmaps.gg/
+Ramp,C9,W,0.2170,0.5771,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=aG6B9PCLBxM (19:42)
+Bridge,F9,NW,0.5119,0.5636,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (12:55, 14:36, 17:22); https://www.youtube.com/watch?v=aG6B9PCLBxM (15:41, 22:12); https://www.youtube.com/watch?v=r7NJMFJUgO8 (17:37, 25:04) (was Conveyor)"
+Under Bridge,F9,S,0.5500,0.5995,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=aG6B9PCLBxM (15:57)
+Posters,D10,SE,0.3830,0.6674,https://www.tacmaps.gg/
+Truck Hop,F10,NW,0.5170,0.6226,https://www.tacmaps.gg/
+Under Structure,I10,N,0.8350,0.6282,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Red,B11,E,0.1830,0.7129,https://www.tacmaps.gg/
 Trucks,E11,NE,0.4931,0.6936,Official tac map (callofduty.com)
-White,C12,SW,0.2226,0.7963,"Pro name (Gemini research, see research/); was Sorting"
-Green,F12,SW,0.5087,0.7965,"Pro name (Gemini research, see research/); was Blue Conveyor"
-Useless,C14,center,0.2384,0.9130,"Pro name (Gemini research, see research/); was Foreman's Office"
+Trash,F11,S,0.5500,0.7353,https://www.tacmaps.gg/
+Sorting,C12,SW,0.2226,0.7963,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Wood,E12,center,0.4500,0.7808,https://www.tacmaps.gg/
+Blue,F12,SW,0.5087,0.7965,https://www.tacmaps.gg/ (was Blue Conveyor)
+Office,C14,center,0.2384,0.9130,https://www.tacmaps.gg/ (was Foreman's Office)

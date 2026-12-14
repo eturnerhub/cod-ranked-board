@@ -1,37 +1,33 @@
 name,cell,spot,x,y,source
-Concrete,B1,S,0.1500,0.1118,"Pro callout (Gemini research, see research/)"
 Flowers,B2,SE,0.1853,0.2446,RankKD MW4 map guide
-Milk Truck,F2,SW,0.5000,0.2546,"Pro callout (Gemini research, see research/)"
+Yellow Street,C2,center,0.2466,0.1874,https://www.tacmaps.gg/
+Landing,D2,N,0.3500,0.1577,https://www.tacmaps.gg/
+Fish Truck,F2,SW,0.5000,0.2523,https://www.tacmaps.gg/
 Water,G2,center,0.6403,0.1991,RankKD MW4 map guide
+Houses,B3,NW,0.1170,0.2924,https://www.tacmaps.gg/
 Spawn Tank,D3,NW,0.3279,0.2844,RankKD MW4 map guide
-Kitchen,E3,S,0.4568,0.4035,"Pro callout (Gemini research, see research/)"
+Kitchen,E3,S,0.4568,0.4035,"https://www.youtube.com/watch?v=mJszG9-zupo (6:35, KOI listen-in)"
 Sushi,E3,W,0.4198,0.3397,RankKD MW4 map guide (Hardpoint name)
-Top Sushi,E3,N,0.4500,0.2924,"Pro callout (Gemini research, see research/)"
-Balcony,F3,S,0.5500,0.3813,"Pro callout (Gemini research, see research/)"
-Fire Crates,G3,center,0.6500,0.3369,"Pro callout (Gemini research, see research/)"
+Boat,H3,NW,0.7170,0.2924,https://www.tacmaps.gg/
 Fire,H3,S,0.7496,0.4022,RankKD MW4 map guide (Hardpoint name)
 L,B4,center,0.1366,0.4835,RankKD MW4 map guide
+Parking,C4,center,0.2500,0.4716,https://www.tacmaps.gg/
 Boxes,D4,center,0.3369,0.4869,RankKD MW4 map guide
 Gate,E4,NE,0.4999,0.4195,RankKD MW4 map guide
-Aquarium,F4,center,0.5465,0.4506,"Pro callout (Gemini research, see research/)"
 Fish,F4,SE,0.5675,0.5171,RankKD MW4 map guide (Hardpoint name)
-Fish Window,F4,S,0.5432,0.5344,"Pro callout (Gemini research, see research/)"
-Top Fish,F4,NE,0.5830,0.4271,"Pro callout (Gemini research, see research/)"
 Docks,G4,N,0.6489,0.4243,RankKD MW4 map guide
-Top Fire,H4,E,0.7908,0.4538,"Pro callout (Gemini research, see research/)"
 Benches,I4,NE,0.8671,0.4244,RankKD MW4 map guide
 Broken,I4,S,0.8508,0.5044,RankKD MW4 map guide
 Red,D5,SW,0.3168,0.6528,RankKD MW4 map guide (Hardpoint name)
-Top Red,D5,center,0.3500,0.6064,"Pro callout (Gemini research, see research/)"
 Mid Cut,E5,SE,0.4911,0.6621,RankKD MW4 map guide
 Mid Tank,E5,NE,0.4764,0.5437,RankKD MW4 map guide
 Mid Street,F5,center,0.5665,0.6185,RankKD MW4 map guide
-Top Tank,H5,W,0.7170,0.6064,"Pro callout (Gemini research, see research/)"
+T1,H5,W,0.7170,0.6064,https://www.tacmaps.gg/
 Street,I5,NW,0.8089,0.5818,RankKD MW4 map guide
+Planters,D6,SE,0.3830,0.7856,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=_FdFdbdwNJk (3:51)
 Gun,E6,SW,0.4210,0.7777,RankKD MW4 map guide (Hardpoint name)
-Planters,E6,NW,0.4170,0.6966,"Pro callout (Gemini research, see research/)"
-Top Shed,F6,S,0.5500,0.7856,"Pro callout (Gemini research, see research/)"
-White Truck,G6,N,0.6429,0.7113,"Pro callout (Gemini research, see research/)"
+White Truck,G6,N,0.6429,0.7113,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (6:11, M80 listen-in); https://www.tacmaps.gg/"
+Market,H6,NW,0.7170,0.6966,https://www.tacmaps.gg/
 Statue,H6,S,0.7522,0.7770,RankKD MW4 map guide
 Alley,E7,E,0.4863,0.8731,RankKD MW4 map guide
 Shed,F7,N,0.5641,0.8391,RankKD MW4 map guide

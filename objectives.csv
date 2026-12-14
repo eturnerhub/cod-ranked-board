@@ -43,7 +43,7 @@ reactor-u92,Hardpoint,P4,Flood,C12,E,0.2684,0.7290,CDL map data
 reactor-u92,Hardpoint,P5,Gens,I7,NW,0.8009,0.3921,CDL map data
 reactor-u92,Search & Destroy,A bomb site,,C9,center,0.2642,0.5326,CDL map data / RankKD
 reactor-u92,Search & Destroy,B bomb site,,I10,NE,0.8887,0.5856,CDL map data / RankKD
-reactor-u92,Start spawn,"North start (Engine, Office)",,F2,center,0.5504,0.0963,CDL map data
+reactor-u92,Start spawn,"North start (Engine, Admin)",,F2,center,0.5504,0.0963,CDL map data
 reactor-u92,Start spawn,South start (Statue),,F15,center,0.5337,0.9204,CDL map data
 rooftops,Hardpoint,P1,Laundry,E3,W,0.4161,0.5686,CDL map data
 rooftops,Hardpoint,P2,Fans,C2,W,0.2234,0.3771,CDL map data
@@ -60,7 +60,7 @@ sentry,Hardpoint,P2,Green,G2,NW,0.6178,0.1742,CDL map data
 sentry,Hardpoint,P3,Bridge,F5,SW,0.5239,0.8366,CDL map data
 sentry,Hardpoint,P4,White Truck,C3,S,0.2486,0.4700,CDL map data
 sentry,Hardpoint,P5,AC,H4,NW,0.7041,0.5159,CDL map data
-sentry,Start spawn,West start (Gate),,A3,SE,0.0737,0.4601,CDL map data
+sentry,Start spawn,West start (Crash),,A3,SE,0.0737,0.4601,CDL map data
 sentry,Start spawn,South-east start,,J4,SW,0.9296,0.6254,CDL map data
 coal,Search & Destroy,A bomb site,,H10,N,0.7658,0.6118,CDL map data / RankKD
 coal,Search & Destroy,B bomb site,,B10,NE,0.1769,0.6170,CDL map data / RankKD

@@ -1,27 +1,34 @@
 name,cell,spot,x,y,source
-Court,E2,center,0.4443,0.1222,"Pro name (Gemini research, see research/); was Basketball Court"
-Storage,F2,E,0.5830,0.1354,"Pro callout (Gemini research, see research/)"
-Karaoke,E3,S,0.4500,0.2554,"Pro callout (Gemini research, see research/)"
-Barbecue,G3,W,0.6170,0.2257,"Pro callout (Gemini research, see research/)"
+Court,E2,center,0.4443,0.1222,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md (was Basketball Court)
+Warehouse,F2,E,0.5830,0.1354,https://www.tacmaps.gg/
+L,G3,SW,0.6170,0.2554,https://www.tacmaps.gg/
 Pillars,H3,SE,0.7836,0.2462,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Alley Steps,C4,SW,0.2170,0.3457,"Pro callout (Gemini research, see research/)"
-Bar,H4,W,0.7170,0.3159,"Pro callout (Gemini research, see research/)"
+Secret,I3,NW,0.8170,0.1959,https://www.tacmaps.gg/
+Bricks Steps,C4,SW,0.2170,0.3457,https://www.tacmaps.gg/
+KTV,E4,NW,0.4170,0.2861,https://www.tacmaps.gg/
 Dumpster,A5,center,0.0387,0.4100,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Mid Cut,F5,S,0.5500,0.4360,"Pro callout (Gemini research, see research/)"
-White Truck,G5,SE,0.6830,0.4360,"Pro callout (Gemini research, see research/)"
+Triple,D5,NW,0.3170,0.3764,https://www.tacmaps.gg/
+Bench,E5,S,0.4500,0.4360,https://www.tacmaps.gg/
+Back Truck,G5,SE,0.6830,0.4360,https://www.tacmaps.gg/
 Game Room,I5,SW,0.8256,0.4373,Official tac map (callofduty.com)
-Bricks,B6,N,0.1500,0.4667,"Pro callout (Gemini research, see research/)"
-Ramp,C6,SE,0.2830,0.5262,"Pro callout (Gemini research, see research/)"
-Mid Car,E6,W,0.4128,0.4900,"Pro callout (Gemini research, see research/)"
+Bricks,B6,N,0.1500,0.4667,https://www.tacmaps.gg/
+Ramp,C6,SE,0.2830,0.5262,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:16:20); https://www.youtube.com/watch?v=Qn5T4WrqfVE (22:32)
+ATM,E6,E,0.4830,0.4965,https://www.tacmaps.gg/
+Main Truck,E6,W,0.4111,0.4877,https://www.tacmaps.gg/
 Subway,F6,S,0.5415,0.5126,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Open,G6,SE,0.6830,0.5262,"Pro callout (Gemini research, see research/)"
-Alley,B7,center,0.1420,0.5815,"Pro name (Gemini research, see research/); was Apartment Alley"
-Mid Street,E7,NW,0.4287,0.5700,"Pro name (Gemini research, see research/); was Main Street"
-Yellow Brick Road,G7,SE,0.6965,0.6048,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Zig,C8,N,0.2500,0.6472,"Pro callout (Gemini research, see research/)"
-Store,H8,NE,0.7974,0.6338,"Pro name (Gemini research, see research/); was Convenience Store"
-Long,B9,center,0.1500,0.7672,"Pro callout (Gemini research, see research/)"
-Short,D9,S,0.3500,0.7970,"Pro callout (Gemini research, see research/)"
-Crab,F9,SW,0.5170,0.7970,"Pro callout (Gemini research, see research/)"
-Useless,A10,NE,0.0830,0.8277,"Pro callout (Gemini research, see research/)"
-Parking Lot,G11,center,0.6500,0.9478,"Pro callout (Gemini research, see research/)"
+Music,I6,center,0.8500,0.4965,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (17:56, 25:24)"
+Back Alley,B7,center,0.1420,0.5815,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qn5T4WrqfVE (13:53) (was Apartment Alley)
+Main Street,E7,NW,0.4287,0.5700,Official tac map (callofduty.com)
+Moka,F7,S,0.5500,0.6165,https://www.tacmaps.gg/
+Yellow,G7,SE,0.6965,0.6048,https://www.tacmaps.gg/ (was Yellow Brick Road)
+Counter,I7,SE,0.8830,0.6165,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (29:00)
+Zig,C8,N,0.2500,0.6472,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qn5T4WrqfVE (16:07)
+Store,H8,NE,0.7974,0.6338,"https://www.youtube.com/watch?v=Qt5jn8a4twk (1:06:57, 1:12:38); https://www.youtube.com/watch?v=q2i2aMHR0rs (16:44, 28:37) (was Convenience Store)"
+Long,B9,center,0.1500,0.7672,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:18:23)
+Crab,F9,SW,0.5170,0.7970,https://www.tacmaps.gg/
+Bar,H9,NW,0.7170,0.7375,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:15:43); https://www.youtube.com/watch?v=Qn5T4WrqfVE (18:57); https://www.youtube.com/watch?v=q2i2aMHR0rs (12:57, 16:54)"
+Bar Alley,H9,SE,0.7830,0.7970,https://www.tacmaps.gg/
+Tents,I9,N,0.8500,0.7375,https://www.tacmaps.gg/
+Bikes,A10,NE,0.0830,0.8277,https://www.tacmaps.gg/
+Tank,F11,N,0.5374,0.9152,https://www.tacmaps.gg/
+Parking,G11,center,0.6500,0.9478,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md

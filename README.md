@@ -1,6 +1,6 @@
 # CoD Ranked Board (Modern Warfare 4)
 
-**AI assistants (Antigravity, Gemini): read [GEMINI.md](GEMINI.md). It has every callout and the job, and results go in [research/](research/).**
+**AI assistants (Antigravity, Gemini): read [GEMINI.md](GEMINI.md). It has every callout and the job. New research goes in a pull request.**
 
 Map callouts and objectives for every map in the Modern Warfare 4 Ranked Play / CDL pool, used by a phone-friendly map board for a small squad.
 
