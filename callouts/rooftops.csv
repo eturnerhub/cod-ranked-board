@@ -1,4 +1,5 @@
 name,cell,spot,x,y,source
+Back Bar,E1,S,0.4500,0.2014,"Pro callout (Gemini research, see research/)"
 Scaff,F1,E,0.5783,0.1492,RankKD MW4 map guide
 Parking Lot,A2,center,0.0638,0.3813,RankKD MW4 map guide
 Vents,B2,NE,0.1701,0.2882,RankKD MW4 map guide
@@ -10,15 +11,26 @@ Patio,E2,NW,0.4208,0.2512,"Community callout map (Reddit r/modernwarfare4, ""Map
 Construction,F2,NE,0.5869,0.3040,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Pallets,F2,S,0.5377,0.4088,RankKD MW4 map guide
 L,G2,S,0.6400,0.4108,RankKD MW4 map guide
+Storage,G2,W,0.6170,0.3640,"Pro callout (Gemini research, see research/)"
 Garden,I2,SW,0.8077,0.4716,RankKD MW4 map guide (Hardpoint name)
+God Heady,C3,SE,0.2830,0.6867,"Pro callout (Gemini research, see research/)"
 Plat,D3,W,0.3285,0.5774,RankKD MW4 map guide
 Laundry,E3,W,0.4161,0.6233,RankKD MW4 map guide (Hardpoint name)
-Blue Tarp,F3,SE,0.5830,0.7164,RankKD MW4 map guide
-Center,F3,SW,0.5177,0.7021,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Mid Steps,E3,SE,0.4830,0.6867,"Pro callout (Gemini research, see research/)"
+Top Laundry,E3,N,0.4500,0.5265,"Pro callout (Gemini research, see research/)"
+Mid,F3,SW,0.5177,0.7021,"Pro name (Gemini research, see research/); was Center"
+Mid Cut,F3,N,0.5500,0.5265,"Pro callout (Gemini research, see research/)"
+Tarp,F3,SE,0.5830,0.7164,"Pro name (Gemini research, see research/); was Blue Tarp"
 Boiler Room,G3,W,0.6234,0.6022,RankKD MW4 map guide
 Lights,G3,NE,0.6784,0.5323,RankKD MW4 map guide
+Pigeons,G3,SE,0.6830,0.6867,"Pro callout (Gemini research, see research/)"
 Glass,H3,S,0.7451,0.7005,RankKD MW4 map guide
+Mid Ramp,I3,S,0.8500,0.6867,"Pro callout (Gemini research, see research/)"
+Heli,B4,N,0.1500,0.7692,"Pro callout (Gemini research, see research/)"
 Square,D4,NW,0.3212,0.7983,RankKD MW4 map guide
+Gens,E4,W,0.4170,0.8492,"Pro callout (Gemini research, see research/)"
 AC,F4,W,0.5161,0.8508,RankKD MW4 map guide (Hardpoint name)
+Water Tower,G4,W,0.6170,0.8492,"Pro callout (Gemini research, see research/)"
+Catwalk,H4,N,0.7500,0.7692,"Pro callout (Gemini research, see research/)"
 Balcony,I4,W,0.8045,0.8489,RankKD MW4 map guide
 Graffiti,J4,W,0.9015,0.8442,RankKD MW4 map guide

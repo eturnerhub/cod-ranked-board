@@ -1,10 +1,27 @@
 name,cell,spot,x,y,source
-Basketball Court,E2,center,0.4443,0.1222,Official tac map (callofduty.com)
+Court,E2,center,0.4443,0.1222,"Pro name (Gemini research, see research/); was Basketball Court"
+Storage,F2,E,0.5830,0.1354,"Pro callout (Gemini research, see research/)"
+Karaoke,E3,S,0.4500,0.2554,"Pro callout (Gemini research, see research/)"
+Barbecue,G3,W,0.6170,0.2257,"Pro callout (Gemini research, see research/)"
 Pillars,H3,SE,0.7836,0.2462,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Alley Steps,C4,SW,0.2170,0.3457,"Pro callout (Gemini research, see research/)"
+Bar,H4,W,0.7170,0.3159,"Pro callout (Gemini research, see research/)"
 Dumpster,A5,center,0.0387,0.4100,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Mid Cut,F5,S,0.5500,0.4360,"Pro callout (Gemini research, see research/)"
+White Truck,G5,SE,0.6830,0.4360,"Pro callout (Gemini research, see research/)"
 Game Room,I5,SW,0.8256,0.4373,Official tac map (callofduty.com)
+Bricks,B6,N,0.1500,0.4667,"Pro callout (Gemini research, see research/)"
+Ramp,C6,SE,0.2830,0.5262,"Pro callout (Gemini research, see research/)"
+Mid Car,E6,W,0.4128,0.4900,"Pro callout (Gemini research, see research/)"
 Subway,F6,S,0.5415,0.5126,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Apartment Alley,B7,center,0.1420,0.5815,Official tac map (callofduty.com)
-Main Street,E7,NW,0.4287,0.5700,Official tac map (callofduty.com)
+Open,G6,SE,0.6830,0.5262,"Pro callout (Gemini research, see research/)"
+Alley,B7,center,0.1420,0.5815,"Pro name (Gemini research, see research/); was Apartment Alley"
+Mid Street,E7,NW,0.4287,0.5700,"Pro name (Gemini research, see research/); was Main Street"
 Yellow Brick Road,G7,SE,0.6965,0.6048,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Convenience Store,H8,NE,0.7974,0.6338,Official tac map (callofduty.com)
+Zig,C8,N,0.2500,0.6472,"Pro callout (Gemini research, see research/)"
+Store,H8,NE,0.7974,0.6338,"Pro name (Gemini research, see research/); was Convenience Store"
+Long,B9,center,0.1500,0.7672,"Pro callout (Gemini research, see research/)"
+Short,D9,S,0.3500,0.7970,"Pro callout (Gemini research, see research/)"
+Crab,F9,SW,0.5170,0.7970,"Pro callout (Gemini research, see research/)"
+Useless,A10,NE,0.0830,0.8277,"Pro callout (Gemini research, see research/)"
+Parking Lot,G11,center,0.6500,0.9478,"Pro callout (Gemini research, see research/)"
