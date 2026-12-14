@@ -1,7 +1,7 @@
 map,mode,objective,hill name,cell,spot,x,y,source
 lotus,Hardpoint,P1,Fish,F4,E,0.5675,0.4831,CDL map data
 lotus,Hardpoint,P2,Red,D5,W,0.3168,0.6189,CDL map data
-lotus,Hardpoint,P3,Fire,H3,S,0.7496,0.3683,CDL map data
+lotus,Hardpoint,P3,Burning,H3,S,0.7496,0.3683,CDL map data
 lotus,Hardpoint,P4,Gun,E6,W,0.4210,0.7438,CDL map data
 lotus,Hardpoint,P5,Sushi,E3,NW,0.4198,0.3058,CDL map data
 lotus,Hardpoint,P6,Statue,H6,S,0.7473,0.8055,CDL map data

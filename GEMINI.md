@@ -33,7 +33,7 @@ Callouts already on the board (37):
 * Kitchen: E3 S
 * Sushi: E3 center
 * Boat: H2 SW
-* Fire: H4 N
+* Burning: H4 N
 * Courtyard: B4 center
 * Parking: C4 S
 * Boxes: D4 center
@@ -65,7 +65,7 @@ Objectives:
 
 * Hardpoint P1 "Fish": F4 E
 * Hardpoint P2 "Red": D5 W
-* Hardpoint P3 "Fire": H3 S
+* Hardpoint P3 "Burning": H3 S
 * Hardpoint P4 "Gun": E6 W
 * Hardpoint P5 "Sushi": E3 NW
 * Hardpoint P6 "Statue": H6 S
