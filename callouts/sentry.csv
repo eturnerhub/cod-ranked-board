@@ -1,41 +1,44 @@
-name,cell,spot,x,y,source
-Elbow,B1,SE,0.1830,0.1410,"https://www.youtube.com/watch?v=mJszG9-zupo (1:21:06, 1:21:36, 1:25:02); https://www.youtube.com/watch?v=Ymvx0nv7vjY (2:37, 7:28)"
-Shack,D1,SW,0.3109,0.1283,RankKD MW4 map guide
-Overhang,E1,E,0.4830,0.0850,https://www.tacmaps.gg/
-Barracks,G1,center,0.6473,0.0983,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Fridge,H1,W,0.7118,0.0811,https://www.tacmaps.gg/
-Tanker,B2,SE,0.1737,0.2858,RankKD MW4 map guide
-Block,D2,W,0.3061,0.2653,RankKD MW4 map guide
-Trees,D2,NW,0.3170,0.1988,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (49:37, 52:13, 55:23); https://www.youtube.com/watch?v=Ymvx0nv7vjY (8:46)"
-Mid Street,F2,S,0.5500,0.3109,https://www.tacmaps.gg/
-Green,G2,NW,0.6178,0.2180,RankKD MW4 map guide (Hardpoint name)
-Freezer,H2,NW,0.7035,0.2222,https://www.tacmaps.gg/
-Medical Stairs,H2,center,0.7500,0.2549,https://www.tacmaps.gg/
-Medical,J2,NW,0.9320,0.2150,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Main Gate,A3,SW,0.0278,0.4722,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Driveway,C3,NW,0.2286,0.3808,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Square,F3,center,0.5500,0.4248,https://www.tacmaps.gg/
-Utility,G3,SE,0.6830,0.4808,https://www.tacmaps.gg/
-Containers,H3,center,0.7482,0.4056,RankKD MW4 map guide
-Helipad,I3,NE,0.8893,0.3651,RankKD MW4 map guide
-Crash,B4,E,0.1751,0.5785,https://www.tacmaps.gg/ (was Gate)
-White Truck,C4,N,0.2486,0.5139,RankKD MW4 map guide (Hardpoint name)
-Control,D4,E,0.3926,0.5678,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Mid,E4,NE,0.4822,0.5178,RankKD MW4 map guide (Hardpoint name)
-Broken,F4,center,0.5384,0.6098,RankKD MW4 map guide
-AC,H4,NW,0.7041,0.5597,RankKD MW4 map guide (Hardpoint name)
-Tarp,H4,SE,0.7980,0.6420,https://www.tacmaps.gg/
-Gas Tanks,I4,NW,0.8217,0.5334,RankKD MW4 map guide
-Trailer,A5,NE,0.0722,0.7134,https://www.tacmaps.gg/
-Silos,D5,NE,0.3687,0.6859,RankKD MW4 map guide
-Dome,E5,SE,0.4783,0.8380,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Office,E5,NW,0.4318,0.7260,RankKD MW4 map guide
-Office Hole,E5,W,0.4170,0.7646,https://www.tacmaps.gg/
-Catwalk,F5,center,0.5480,0.7818,RankKD MW4 map guide
-Mid Alley,G5,N,0.6347,0.6823,RankKD MW4 map guide
-Vent,G5,NE,0.6724,0.7181,RankKD MW4 map guide
-Server,H5,SW,0.7260,0.8426,RankKD MW4 map guide
-Gens,I5,SW,0.8150,0.8450,RankKD MW4 map guide
-Garage,C6,NW,0.2228,0.8635,RankKD MW4 map guide
-Green Crates,D6,NW,0.3170,0.8784,https://www.tacmaps.gg/
-Bridge,F6,NW,0.5239,0.8805,RankKD MW4 map guide (Hardpoint name)
+name,cell,spot,x,y,weight,source
+Elbow,B1,SE,0.1830,0.1410,3,"https://www.youtube.com/watch?v=mJszG9-zupo (1:21:06, 1:21:36, 1:25:02); https://www.youtube.com/watch?v=Ymvx0nv7vjY (2:37, 7:28)"
+Shack,D1,SW,0.3109,0.1283,3,RankKD MW4 map guide
+Overhang,E1,E,0.4830,0.0850,3,https://www.tacmaps.gg/
+Barracks,G1,center,0.6473,0.0983,1,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Fridge,H1,W,0.7118,0.0811,3,https://www.tacmaps.gg/
+Tanker,B2,SE,0.1737,0.2858,2,RankKD MW4 map guide
+Block,D2,W,0.3061,0.2653,3,RankKD MW4 map guide
+Trees,D2,NW,0.3170,0.1988,3,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (49:37, 52:13, 55:23); https://www.youtube.com/watch?v=Ymvx0nv7vjY (8:46)"
+Mid Street,F2,S,0.5500,0.3109,2,https://www.tacmaps.gg/
+Green,G2,NW,0.6178,0.2180,1,RankKD MW4 map guide (Hardpoint name)
+Freezer,H2,NW,0.7035,0.2222,3,https://www.tacmaps.gg/
+Medical Stairs,H2,center,0.7500,0.2549,3,https://www.tacmaps.gg/
+Medical,J2,NW,0.9320,0.2150,1,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Main Gate,A3,SW,0.0278,0.4722,3,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Driveway,C3,NW,0.2286,0.3808,2,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Square,F3,center,0.5500,0.4248,2,https://www.tacmaps.gg/
+Utility,G3,SE,0.6830,0.4808,2,https://www.tacmaps.gg/
+Containers,H3,center,0.7482,0.4056,2,RankKD MW4 map guide
+Helipad,I3,NE,0.8893,0.3651,1,RankKD MW4 map guide
+Crash,B4,E,0.1751,0.5785,2,https://www.tacmaps.gg/ (was Gate)
+White Truck,C4,N,0.2486,0.5139,1,RankKD MW4 map guide (Hardpoint name)
+Control,D4,E,0.3926,0.5678,1,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Mid,E4,NE,0.4822,0.5178,1,RankKD MW4 map guide (Hardpoint name)
+Broken,F4,center,0.5384,0.6098,3,RankKD MW4 map guide
+AC,H4,NW,0.7041,0.5597,1,RankKD MW4 map guide (Hardpoint name)
+Tarp,H4,SE,0.7980,0.6420,3,https://www.tacmaps.gg/
+Gas Tanks,I4,NW,0.8217,0.5334,3,RankKD MW4 map guide
+Trailer,A5,NE,0.0722,0.7134,3,https://www.tacmaps.gg/
+Silos,D5,NE,0.3687,0.6859,3,RankKD MW4 map guide
+Dome,E5,SE,0.4783,0.8380,3,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Office,E5,NW,0.4318,0.7260,2,RankKD MW4 map guide
+Office Hole,E5,W,0.4170,0.7646,3,https://www.tacmaps.gg/
+Catwalk,F5,center,0.5480,0.7818,2,RankKD MW4 map guide
+Mid Alley,G5,N,0.6347,0.6823,2,RankKD MW4 map guide
+Vent,G5,NE,0.6724,0.7181,3,RankKD MW4 map guide
+Server,H5,SW,0.7260,0.8426,1,RankKD MW4 map guide
+Gens,I5,SW,0.8150,0.8450,2,RankKD MW4 map guide
+Garage,C6,NW,0.2228,0.8635,1,RankKD MW4 map guide
+Green Crates,D6,NW,0.3170,0.8784,3,https://www.tacmaps.gg/
+Bridge,F6,NW,0.5239,0.8805,1,RankKD MW4 map guide (Hardpoint name)
+Depot,I4,NE,0.8950,0.5650,2,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+Substation,J5,W,0.9050,0.7750,2,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
+Fuel,B3,N,0.1550,0.3850,2,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
