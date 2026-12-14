@@ -5,20 +5,19 @@ Entrance,E4,N,0.4390,0.1976,3,"Community callout map (Reddit r/modernwarfare4, "
 Hallway,E4,S,0.4607,0.2365,3,RankKD MW4 map guide
 Street,F4,center,0.5500,0.2215,2,https://www.tacmaps.gg/
 Control Stairs,B5,S,0.1500,0.3057,3,https://www.tacmaps.gg/
-Control,C5,SW,0.2284,0.2995,1,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19) (was Server)
+Control,C5,center,0.2650,0.2850,1,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19) (was Server)
 Street Cut,G5,center,0.6500,0.2750,3,https://www.tacmaps.gg/
 Sign,I5,N,0.8500,0.2639,3,https://www.tacmaps.gg/
 Printer,D6,N,0.3500,0.3272,3,https://www.tacmaps.gg/
 Pillars,I6,NE,0.8858,0.3349,3,RankKD MW4 map guide
 Control Platform,C7,NW,0.2170,0.3905,2,https://www.tacmaps.gg/
 Mid Cut,E7,N,0.4382,0.3892,3,RankKD MW4 map guide
-Mid,F7,S,0.5393,0.4226,1,RankKD MW4 map guide (Hardpoint name)
-Dock,F7,NE,0.5950,0.3920,2,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Gens,I7,W,0.8009,0.4180,1,RankKD MW4 map guide (Hardpoint name)
+Mid,F7,N,0.5450,0.3980,1,RankKD MW4 map guide (Hardpoint name)
+Gens,H7,NE,0.7680,0.3820,1,RankKD MW4 map guide (Hardpoint name)
 Dark,B8,NW,0.1113,0.4525,3,RankKD MW4 map guide
 Pool,C8,N,0.2621,0.4530,1,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34) (was Water)
 Reactor,D8,center,0.3556,0.4755,1,RankKD MW4 map guide (Hardpoint name)
-Big Door,F8,center,0.5566,0.4814,2,RankKD MW4 map guide
+Train Door,F8,center,0.5450,0.4760,2,RankKD MW4 map guide
 Cans,B9,NE,0.1830,0.5171,3,https://www.tacmaps.gg/
 Maintenance,B9,SW,0.1130,0.5631,2,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Boxes,D9,SW,0.3160,0.5528,3,RankKD MW4 map guide
@@ -38,4 +37,4 @@ Caution,E12,W,0.4150,0.7250,3,https://www.tacmaps.gg/
 Waste,G12,SW,0.6170,0.7487,3,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
 Barrels,H12,S,0.7582,0.7490,1,RankKD MW4 map guide (Hardpoint name)
 Statue,F14,N,0.5411,0.8330,1,RankKD MW4 map guide
-Transformers,H6,center,0.7550,0.3450,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
+Street Door,F5,S,0.5450,0.3050,2,Physical landmark (north blast door of Mid opening to Street)

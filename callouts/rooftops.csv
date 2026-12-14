@@ -19,7 +19,7 @@ Chopper,B3,S,0.1620,0.6550,2,https://www.tacmaps.gg/
 Platform,D3,W,0.3285,0.5774,2,RankKD MW4 map guide
 Bins,E3,E,0.4830,0.6066,3,https://www.tacmaps.gg/
 Connector,E3,SE,0.4830,0.6867,2,https://www.tacmaps.gg/
-Laundry,E3,W,0.4161,0.6233,1,RankKD MW4 map guide (Hardpoint name)
+Laundry,E3,W,0.4250,0.6050,1,RankKD MW4 map guide (Hardpoint name)
 Stairwell,E3,SW,0.4170,0.6867,3,https://www.tacmaps.gg/
 Mid,F3,SW,0.5177,0.7021,1,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (11:18); https://www.youtube.com/watch?v=_FdFdbdwNJk (13:53) (was Center)
 Blue Tarp,F3,SE,0.5830,0.7164,3,RankKD MW4 map guide
@@ -36,7 +36,4 @@ Balcony,I4,W,0.8045,0.8489,2,RankKD MW4 map guide
 Paint,I4,center,0.8650,0.8620,3,https://www.tacmaps.gg/
 Graffiti,J4,W,0.9015,0.8442,3,RankKD MW4 map guide
 HVAC,C4,center,0.2650,0.8150,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
-Greenhouse,I2,W,0.8150,0.3450,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
-Skylight,H3,E,0.7850,0.5750,2,Community callout map (MW4 Callout Atlas / gamecoach.gg)
-Server,F2,NW,0.5300,0.3050,3,Official/community tac map (gamecoach.gg)
 Tower,I4,N,0.8450,0.7550,3,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
