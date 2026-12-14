@@ -82,6 +82,9 @@ def load_callouts(map_id: str) -> list[dict]:
                 x, y = round(float(r["x"]), 4), round(float(r["y"]), 4)
             w_raw = (r.get("weight") or "2").strip()
             weight = int(w_raw) if w_raw in ("1", "2", "3") else 2
+            level = (r.get("level") or "").strip().lower()
+            if level not in ("", "under"):
+                raise ValueError(f"Invalid level '{level}' for '{name}' in {path}")
             rows.append({
                 "name": name,
                 "cell": cell,
@@ -89,11 +92,12 @@ def load_callouts(map_id: str) -> list[dict]:
                 "x": x,
                 "y": y,
                 "weight": weight,
+                "level": level,
                 "source": r["source"].strip(),
             })
     if dirty:
         with open(path, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=["name", "cell", "spot", "x", "y", "weight", "source"])
+            w = csv.DictWriter(f, fieldnames=["name", "cell", "spot", "x", "y", "weight", "level", "source"])
             w.writeheader()
             for r in rows:
                 w.writerow({
@@ -103,6 +107,7 @@ def load_callouts(map_id: str) -> list[dict]:
                     "x": f"{r['x']:.4f}",
                     "y": f"{r['y']:.4f}",
                     "weight": str(r["weight"]),
+                    "level": r["level"],
                     "source": r["source"],
                 })
     return rows
@@ -117,7 +122,12 @@ def update_board_html(all_callouts: dict[str, list[dict]]) -> None:
     for map_id, rows in all_callouts.items():
         if map_id in data["maps"]:
             data["maps"][map_id]["callouts"] = [
-                [r["name"], round(r["x"], 4), round(r["y"], 4), r["weight"]] for r in rows
+                (
+                    [r["name"], round(r["x"], 4), round(r["y"], 4), r["weight"], r["level"]]
+                    if r["level"]
+                    else [r["name"], round(r["x"], 4), round(r["y"], 4), r["weight"]]
+                )
+                for r in rows
             ]
             data["maps"][map_id].pop("lanes", None)
     data["order"] = sorted(data["order"], key=lambda k: data["maps"][k]["name"].lower())
@@ -291,7 +301,8 @@ def regenerate_gemini_docs(all_callouts: dict[str, list[dict]], grid_rows: dict[
         lines.append(f"Callouts already on the board ({len(rows)}):")
         lines.append("")
         for r in rows:
-            lines.append(f"* {r['name']}: {r['cell']} {r['spot']}")
+            lvl = " (under)" if r["level"] == "under" else ""
+            lines.append(f"* {r['name']}: {r['cell']} {r['spot']}{lvl}")
         lines.append("")
         lines.append("Objectives:")
         lines.append("")
