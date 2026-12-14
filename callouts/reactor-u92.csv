@@ -13,7 +13,7 @@ Pillars,I6,NE,0.8858,0.3349,3,,RankKD MW4 map guide
 Control Platform,C7,NW,0.2170,0.3905,2,,https://www.tacmaps.gg/
 Mid Cut,E7,N,0.4382,0.3892,3,,RankKD MW4 map guide
 Mid,F7,N,0.5450,0.3980,1,,RankKD MW4 map guide (Hardpoint name)
-Gens,H7,NE,0.7680,0.3820,1,,RankKD MW4 map guide (Hardpoint name)
+Generators,H7,NE,0.7680,0.3820,1,,RankKD MW4 map guide (Hardpoint name)
 Dark,B8,NW,0.1113,0.4525,3,under,RankKD MW4 map guide
 Pool,C8,N,0.2621,0.4530,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34) (was Water)
 Reactor,D8,center,0.3556,0.4755,1,,RankKD MW4 map guide (Hardpoint name)
@@ -38,3 +38,5 @@ Waste,G12,SW,0.6170,0.7487,3,,https://www.tacmaps.gg/; https://github.com/Emad47
 Barrels,H12,S,0.7582,0.7490,1,,RankKD MW4 map guide (Hardpoint name)
 Statue,F14,N,0.5411,0.8330,1,,RankKD MW4 map guide
 Street Door,F5,S,0.5450,0.3050,2,,Physical landmark (north blast door of Mid opening to Street)
+Blue Platform,H11,SE,0.7830,0.6854,3,,https://www.tacmaps.gg/ (was Plat)
+Lights,C10,S,0.2500,0.6222,3,,https://www.tacmaps.gg/
