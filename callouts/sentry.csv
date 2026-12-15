@@ -2,24 +2,24 @@ name,cell,spot,x,y,weight,level,source
 Elbow,B1,SE,0.1850,0.1280,3,,"https://www.youtube.com/watch?v=mJszG9-zupo (1:21:06, 1:21:36, 1:25:02); https://www.youtube.com/watch?v=Ymvx0nv7vjY (2:37, 7:28)"
 Shack,D1,SW,0.3170,0.1160,3,,RankKD MW4 map guide
 Overhang,E1,E,0.4800,0.1150,3,under,https://www.tacmaps.gg/
-Barracks,F1,S,0.5950,0.1100,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Barracks,F1,S,0.5950,0.1550,1,,Official tac map (callofduty.com) (merged duplicate Green)
 Fridge,H1,W,0.7080,0.0860,3,,https://www.tacmaps.gg/
 Tanker,B2,E,0.1620,0.2680,2,,RankKD MW4 map guide
 Block,C2,SE,0.2850,0.2400,3,,RankKD MW4 map guide
 Trees,D2,center,0.3550,0.2050,3,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (49:37, 52:13, 55:23); https://www.youtube.com/watch?v=Ymvx0nv7vjY (8:46)"
 Mid Street,F2,S,0.5700,0.3120,2,,https://www.tacmaps.gg/
-Green,F2,E,0.5950,0.2050,1,,RankKD MW4 map guide (Hardpoint name)
 Freezer,G2,E,0.6920,0.2120,3,,https://www.tacmaps.gg/
 Medical Stairs,H2,center,0.7480,0.2450,3,,https://www.tacmaps.gg/
 Medical,I2,N,0.8780,0.2180,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Main Gate,A3,S,0.0550,0.4680,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Driveway,C3,N,0.2500,0.3880,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Driveway,C3,SW,0.2180,0.4520,1,,Official tac map (callofduty.com)
+Jeep,C3,N,0.2500,0.3880,3,,Physical vehicle in Driveway (Games Atlas: Driveway white jeeps)
 Square,F3,E,0.5740,0.4100,2,,https://www.tacmaps.gg/
 Utility,G3,S,0.6600,0.4760,2,,https://www.tacmaps.gg/
 Containers,H3,NW,0.7400,0.3950,2,,RankKD MW4 map guide
 Helipad,J2,SW,0.9080,0.3320,1,,RankKD MW4 map guide
 Crash,B4,N,0.1620,0.5280,2,,https://www.tacmaps.gg/ (was Gate)
-White Truck,C4,NE,0.2780,0.5270,1,,RankKD MW4 map guide (Hardpoint name)
+White Truck,C4,NE,0.2780,0.5270,2,,RankKD MW4 map guide (Hardpoint name)
 Control,E4,W,0.4150,0.5720,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Mid,E4,center,0.4720,0.5620,1,,RankKD MW4 map guide (Hardpoint name)
 Broken,F4,E,0.5650,0.5950,3,,RankKD MW4 map guide
