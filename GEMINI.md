@@ -85,40 +85,40 @@ Callouts already on the board (37):
 * Chopper: C1 SE
 * Convoy: E1 S
 * Missile Truck: F1 SE
-* Nuke: C2 SE
+* Nuke: C2 E
 * Hangar: D2 S
 * Mid Hop Up: E2 E
-* Showers: E2 S
+* Showers: E2 SW (under)
 * Top TV: E2 W (over)
-* Maps: F2 SE
+* Maps: F2 SE (over)
 * Courtyard: G2 S
 * Hut: G2 E
-* Generators: H2 E
+* Generators: H2 SE
 * Side Road: H2 NE
 * Semi Truck: C3 S
-* Crane: C3 NE
+* Crane: C2 SE
 * Oil Tanker: C3 NW
-* Balcony: E3 W (over)
-* Low Bridge: E3 E (under)
+* Balcony: E3 NW (over)
+* Low Bridge: E2 SE (under)
 * Mid Window: E3 SE (over)
-* Top Bridge: E3 NE (over)
-* Basement: F3 center (under)
-* Mid Street: G3 W
+* Top Bridge: E2 SE (over)
+* Basement: F3 NE (under)
+* Mid Street: G3 S
 * Mid Truck: G3 center
 * Gate: H3 SW
 * Shack: H3 E
 * Water Tower: C4 SE
 * Crate: D4 NE
-* Fences: E4 SW
+* Fences: D4 S
 * Missile Room: E4 NE
 * Loading: G4 E
-* Loading Ramp: G4 SE
+* Loading Ramp: H4 S
 * Statue: H4 E
 * Garage: D4 NW
 * Mural: I5 NW
-* Pipes: F2 SW
+* Pipes: F2 S (under)
 * Ladder: F3 NE
-* Square: E3 SW
+* Square: E3 W
 
 Objectives:
 
