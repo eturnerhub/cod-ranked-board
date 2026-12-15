@@ -9,7 +9,7 @@ This file has every callout and objective on the board, plus our unified naming 
 1. **Official CoD POIs & physical truth first:** Anchor major areas on the official Call of Duty tac-map POIs (`Smokestack`, `Conveyor`, `Excavator`, `Back Gate`, `Fuel Depot`, etc.) and physical structures actually visible in-game. Drop redundant filler words (`Basketball Court` -> `Court`, `Convenience Store` -> `Store`, `Foreman's Office` -> `Office`, `Parking Lot` -> `Parking`), never change what a spot actually is.
 2. **Full, plain English words — zero clipped slang or cryptic shorthand:** Never clip a word itself (`Generators` not `Gens`, `Excavator`/`Bulldozer` not `Dozer`, `Semi Truck` not `Semi`, `Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`). Avoid cryptic letters/jargon (`L`, `Zig`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Short`, `Triple`). Everyday acronyms (`AC`, `ATM`, `HVAC`, `TV`) and universal FPS `Mid` are fine.
 3. **Competitive connector grammar (`[Anchor] + [Feature]`):** Always prefix generic traversal features with their parent landmark or lane: `[Anchor] Stairs` / `[Anchor] Steps` (`Apartment Stairs`, `Control Stairs`, `Medical Stairs`, `Water Stairs`, `Mid Steps`, `Brick Steps`), `[Anchor] Ramp` (`Conveyor Ramp`, `Bridge Ramp`, `Loading Ramp`, `Pit Ramp`, `Fans Ramp`, `Alley Ramp`), `[Anchor] Cut` (`Mid Cut`, `Silo Cut`, `Storage Cut`, `Street Cut`), `[Anchor] Hop Up` (`Water Hop Up`, `Truck Hop Up`, `Mid Hop Up`), `[Anchor] Door` / `[Anchor] Window` (`Train Door`, `Street Door`, `Mid Window`), and `[Anchor] Alley` / `[Anchor] Street`.
-4. **Verticality & elevation (`Top`/`Bottom` vs. `level=under`):** Label multi-story buildings once on the map (`Red`, `Sushi`, `Office`, `Boiler`) and use spoken `Top [Location]` / `Bottom [Location]` in comms. Only add separate below-grade callouts for distinct tunnels, basements, or underpasses (`Under Conveyor`, `Tunnel`, `Underpass`, `Low Bridge`, `Basement`, `Subway`, `Dark`, `Connector`, `Vent`, `Overhang`) and tag them `level=under` so they render in the recessed dashed + downward-chevron style.
+4. **Verticality & elevation (`level=over` ↑ / `level=under` ↓):** Label multi-story buildings once on the map (`Red`, `Sushi`, `Office`, `Boiler`) and use spoken `Top [Location]` / `Bottom [Location]` in comms. When a two-story or split-level structure has distinct upper and lower callouts, tag elevated/upstairs spots `level=over` (renders with an upward chevron `^`) and below-grade tunnels, basements, or underpasses `level=under` (renders in the recessed dashed + downward chevron `v` style).
 5. **Anti-clutter & disambiguation:** No compass directions (`North`, `South`, `East`, `West`), no hill/site codes (`P1`–`P6`, `T1`–`T3`), no `Spawn`-based callout names (spawns flip — anchor on permanent landmarks like `Hostel Street` and `Sushi Tank`), no bare colors on roads/streets (save colors for buildings/objects like `Red`, `Blue`, `Green`, `White Truck`, `Yellow Crate`), and no cross-source duplicate synonyms.
 6. **Weight tiers & build validation:** Assign `weight` (`1` Main buildings, main streets, major areas, and top callouts; `2` Side streets, alleys, doorways/gates, stairs/ramps/cuts, and secondary spots; `3` Vehicles, boxes/crates, and smaller cover spots) and place `x,y` directly on the feature in `callouts/<map>.csv` (or leave blank to compute from `cell` + `spot`). Run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt` — `build.py` automatically validates naming rules and scans every map image for uncovered playable areas (`--gap-dist` to tune sensitivity). Open a pull request against `main`; merging deploys `board/` to GitHub Pages.
 
@@ -56,7 +56,7 @@ Callouts already on the board (36):
 * Coffee: G7 W
 * Hostel: B2 N
 * Gardens: I7 NW
-* Balcony: F3 S
+* Balcony: F3 S (over)
 * Dock Crates: G3 center
 * Fire Tank: H5 W
 
@@ -89,29 +89,29 @@ Callouts already on the board (37):
 * Hangar: D2 S
 * Mid Hop Up: E2 E
 * Showers: E2 S
-* Top TV: E2 W
+* Top TV: E2 W (over)
 * Maps: F2 SE
-* Courtyard: G2 SE
+* Courtyard: G2 S
 * Hut: G2 E
 * Generators: H2 E
-* Side Road: H2 N
+* Side Road: H2 NE
 * Semi Truck: C3 S
 * Crane: C3 NE
 * Oil Tanker: C3 NW
-* Balcony: E3 W
+* Balcony: E3 W (over)
 * Low Bridge: E3 E (under)
-* Mid Window: E3 SE
-* Top Bridge: E3 NE
+* Mid Window: E3 SE (over)
+* Top Bridge: E3 NE (over)
 * Basement: F3 center (under)
 * Mid Street: G3 W
-* Mid Truck: G3 E
+* Mid Truck: G3 center
 * Gate: H3 SW
 * Shack: H3 E
 * Water Tower: C4 SE
 * Crate: D4 NE
 * Fences: E4 SW
 * Missile Room: E4 NE
-* Loading: G4 center
+* Loading: G4 E
 * Loading Ramp: G4 SE
 * Statue: H4 E
 * Garage: D4 NW
@@ -142,7 +142,7 @@ Modes: Hardpoint, Hijack. Grid: columns A to J, rows 1 to 7. Official CoD POIs: 
 
 Callouts already on the board (32):
 
-* Catwalk: D1 SE
+* Catwalk: D1 SE (over)
 * Pit: C2 N
 * Refinery: E2 SE
 * Water Stairs: E2 N
@@ -154,7 +154,7 @@ Callouts already on the board (32):
 * Pit Box: C3 W
 * Lockers: D3 NE
 * Fans: G3 W
-* Bridge: G3 S
+* Bridge: G3 S (over)
 * Underpass: G3 N (under)
 * Silos: B4 W
 * Metal Truck: C4 NE
@@ -206,7 +206,7 @@ Callouts already on the board (39):
 * Sign: I5 N
 * Printer: D6 N
 * Pillars: I6 NE
-* Control Platform: C7 NW
+* Control Platform: C7 NW (over)
 * Mid Cut: E7 N
 * Mid: F7 center
 * Generators: H7 NE
@@ -220,7 +220,7 @@ Callouts already on the board (39):
 * Broken: D9 E
 * Desk: E9 S
 * Alley: H9 NW
-* Balcony: H9 S
+* Balcony: H9 S (over)
 * Forklift: I9 NW
 * Shed: H9 SE
 * Lockers: E10 center
@@ -232,7 +232,7 @@ Callouts already on the board (39):
 * Barrels: G12 E
 * Statue: F14 N
 * Street Door: F5 S
-* Blue Platform: H11 SE
+* Blue Platform: H11 SE (over)
 * Lights: C10 S
 
 Coverage gap scan candidates (playable floor far from any callout):
@@ -257,7 +257,7 @@ Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Official 
 
 Callouts already on the board (40):
 
-* Scaffold: F1 E
+* Scaffold: F1 E (over)
 * Parking: A2 E
 * Cones: B2 S
 * Elevator: B2 NW
@@ -290,12 +290,12 @@ Callouts already on the board (40):
 * AC: F4 W
 * Water Tower: G4 E
 * Dish: H4 center
-* Balcony: I4 center
+* Balcony: I4 center (over)
 * Graffiti: J4 W
 * HVAC: C4 center
 * Tower: I4 N
 * Mid Cut: F3 N
-* Catwalk: H4 N
+* Catwalk: H4 N (over)
 * Pigeons: G3 SE
 
 Objectives:
@@ -346,7 +346,7 @@ Callouts already on the board (40):
 * Silos: D5 NW
 * Office: F5 NW
 * Office Hole: E5 W
-* Catwalk: F5 E
+* Catwalk: F5 E (over)
 * Mid Alley: G5 N
 * Vent: G5 E (under)
 * Server: H5 SW
@@ -389,14 +389,14 @@ Callouts already on the board (36):
 * Lockers: G7 W
 * Loading: B7 SE
 * Stockpiles: B10 E
-* Catwalk: C8 center
+* Catwalk: C8 center (over)
 * Mid Steps: D8 S
 * Mid Truck: E8 E
-* Scaffold: G8 NW
-* Overpass: H8 SW
+* Scaffold: G8 NW (over)
+* Overpass: H8 SW (over)
 * Garage Alley: I8 E
 * Conveyor Ramp: C9 center
-* Conveyor: E9 center
+* Conveyor: E9 center (over)
 * Under Conveyor: G9 W (under)
 * Posters: D10 SE
 * Truck Hop Up: F10 NW
