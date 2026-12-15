@@ -20,8 +20,7 @@ Containers,H3,NW,0.7400,0.3950,2,,RankKD MW4 map guide
 Helipad,J2,SW,0.9080,0.3320,1,,RankKD MW4 map guide
 Crash,B4,N,0.1620,0.5280,2,,https://www.tacmaps.gg/ (was Gate)
 White Truck,C4,NE,0.2780,0.5270,2,,RankKD MW4 map guide (Hardpoint name)
-Control,E4,W,0.4150,0.5720,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Mid,E4,center,0.4720,0.5620,1,,RankKD MW4 map guide (Hardpoint name)
+Mid,E4,center,0.4720,0.5620,1,,RankKD MW4 map guide (Hardpoint name; merged duplicate Control)
 Broken,F4,E,0.5650,0.5950,3,,RankKD MW4 map guide
 AC,H4,NW,0.7250,0.5580,1,,RankKD MW4 map guide (Hardpoint name)
 Tarp,I4,S,0.8600,0.6410,3,,https://www.tacmaps.gg/
