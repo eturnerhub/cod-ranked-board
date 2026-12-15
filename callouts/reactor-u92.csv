@@ -1,20 +1,20 @@
 name,cell,spot,x,y,weight,level,source
-Engine,G2,W,0.6060,0.0980,2,,RankKD MW4 map guide
+Engine,G2,W,0.6060,0.0980,3,,RankKD MW4 map guide
 Office,I3,W,0.8250,0.1680,1,,RankKD MW4 map guide
-Entrance,E4,N,0.4550,0.1850,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Hallway,E4,S,0.4560,0.2420,3,,RankKD MW4 map guide
+Entrance,E4,N,0.4550,0.1850,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Hallway,E4,S,0.4560,0.2420,2,,RankKD MW4 map guide
 Street,F4,center,0.5780,0.2320,2,,https://www.tacmaps.gg/
-Control Stairs,B6,NW,0.1300,0.3280,3,,https://www.tacmaps.gg/
+Control Stairs,B6,NW,0.1300,0.3280,2,,https://www.tacmaps.gg/
 Control,C5,center,0.2480,0.2680,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (12:53); https://www.youtube.com/watch?v=iR-ZBvlfbe4 (2:19) (was Server)
-Street Cut,G5,center,0.6800,0.2620,3,,https://www.tacmaps.gg/
+Street Cut,G5,center,0.6800,0.2620,2,,https://www.tacmaps.gg/
 Sign,I5,N,0.8750,0.2680,3,,https://www.tacmaps.gg/
 Printer,D6,N,0.3420,0.3280,3,,https://www.tacmaps.gg/
 Pillars,I6,NE,0.8880,0.3380,3,,RankKD MW4 map guide
 Control Platform,C7,NW,0.2450,0.3780,2,,https://www.tacmaps.gg/
-Mid Cut,E7,N,0.4480,0.3880,3,,RankKD MW4 map guide
+Mid Cut,E7,N,0.4480,0.3880,2,,RankKD MW4 map guide
 Mid,F7,center,0.5480,0.4020,1,,RankKD MW4 map guide (Hardpoint name)
 Generators,H7,NE,0.7850,0.3860,1,,RankKD MW4 map guide (Hardpoint name)
-Dark,B8,NW,0.1120,0.4520,3,under,RankKD MW4 map guide
+Dark,B8,NW,0.1120,0.4520,2,under,RankKD MW4 map guide
 Pool,C8,N,0.2480,0.4540,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=mph1d7T_myQ (13:34) (was Water)
 Reactor,D8,center,0.3720,0.4760,1,,RankKD MW4 map guide (Hardpoint name)
 Train Door,F8,center,0.5450,0.4760,2,,RankKD MW4 map guide
@@ -24,9 +24,9 @@ Boxes,D9,SW,0.3180,0.5540,3,,RankKD MW4 map guide
 Broken,D9,E,0.3820,0.5450,3,,RankKD MW4 map guide
 Desk,E9,S,0.4500,0.5620,3,,https://www.tacmaps.gg/
 Alley,H9,NW,0.7350,0.5080,2,,RankKD MW4 map guide
-Balcony,H9,S,0.7380,0.5600,3,,https://www.tacmaps.gg/
+Balcony,H9,S,0.7380,0.5600,2,,https://www.tacmaps.gg/
 Forklift,I9,NW,0.8320,0.5180,3,,RankKD MW4 map guide
-Shed,H9,SE,0.7880,0.5680,3,,RankKD MW4 map guide
+Shed,H9,SE,0.7880,0.5680,2,,RankKD MW4 map guide
 Lockers,E10,center,0.4520,0.6120,2,,RankKD MW4 map guide
 Blue,G11,center,0.6480,0.6680,1,,RankKD MW4 map guide
 Connector,D11,NE,0.3680,0.6420,2,,RankKD MW4 map guide
@@ -36,5 +36,5 @@ Caution,E12,W,0.4480,0.7250,3,,https://www.tacmaps.gg/
 Barrels,G12,E,0.6950,0.7550,1,,RankKD MW4 map guide (Hardpoint name; merged duplicate Waste)
 Statue,F14,N,0.5360,0.8320,1,,RankKD MW4 map guide
 Street Door,F5,S,0.5450,0.3050,2,,Physical landmark (north blast door of Mid opening to Street)
-Blue Platform,H11,SE,0.7820,0.6850,3,,https://www.tacmaps.gg/ (was Plat)
+Blue Platform,H11,SE,0.7820,0.6850,2,,https://www.tacmaps.gg/ (was Plat)
 Lights,C10,S,0.2680,0.6280,3,,https://www.tacmaps.gg/

@@ -11,7 +11,7 @@ This file has every callout and objective on the board, plus our unified naming 
 3. **Competitive connector grammar (`[Anchor] + [Feature]`):** Always prefix generic traversal features with their parent landmark or lane: `[Anchor] Stairs` / `[Anchor] Steps` (`Apartment Stairs`, `Control Stairs`, `Medical Stairs`, `Water Stairs`, `Mid Steps`, `Brick Steps`), `[Anchor] Ramp` (`Conveyor Ramp`, `Bridge Ramp`, `Loading Ramp`, `Pit Ramp`, `Fans Ramp`, `Alley Ramp`), `[Anchor] Cut` (`Mid Cut`, `Silo Cut`, `Storage Cut`, `Street Cut`), `[Anchor] Hop Up` (`Water Hop Up`, `Truck Hop Up`, `Mid Hop Up`), `[Anchor] Door` / `[Anchor] Window` (`Train Door`, `Street Door`, `Mid Window`), and `[Anchor] Alley` / `[Anchor] Street`.
 4. **Verticality & elevation (`Top`/`Bottom` vs. `level=under`):** Label multi-story buildings once on the map (`Red`, `Sushi`, `Office`, `Boiler`) and use spoken `Top [Location]` / `Bottom [Location]` in comms. Only add separate below-grade callouts for distinct tunnels, basements, or underpasses (`Under Conveyor`, `Tunnel`, `Underpass`, `Low Bridge`, `Basement`, `Subway`, `Dark`, `Connector`, `Vent`, `Overhang`) and tag them `level=under` so they render in the recessed dashed + downward-chevron style.
 5. **Anti-clutter & disambiguation:** No compass directions (`North`, `South`, `East`, `West`), no hill/site codes (`P1`–`P6`, `T1`–`T3`), no `Spawn`-based callout names (spawns flip — anchor on permanent landmarks like `Hostel Street` and `Sushi Tank`), no bare colors on roads/streets (save colors for buildings/objects like `Red`, `Blue`, `Green`, `White Truck`, `Yellow Crate`), and no cross-source duplicate synonyms.
-6. **Weight tiers & build validation:** Assign `weight` (`1` Major Area, `2` Landmark, `3` Detail) and place `x,y` directly on the feature in `callouts/<map>.csv` (or leave blank to compute from `cell` + `spot`). Run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt` — `build.py` automatically validates naming rules and scans every map image for uncovered playable areas (`--gap-dist` to tune sensitivity). Open a pull request against `main`; merging deploys `board/` to GitHub Pages.
+6. **Weight tiers & build validation:** Assign `weight` (`1` Main buildings, main streets, major areas, and top callouts; `2` Side streets, alleys, doorways/gates, stairs/ramps/cuts, and secondary spots; `3` Vehicles, boxes/crates, and smaller cover spots) and place `x,y` directly on the feature in `callouts/<map>.csv` (or leave blank to compute from `cell` + `spot`). Run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt` — `build.py` automatically validates naming rules and scans every map image for uncovered playable areas (`--gap-dist` to tune sensitivity). Open a pull request against `main`; merging deploys `board/` to GitHub Pages.
 
 ## How the grid works
 
@@ -33,13 +33,13 @@ Callouts already on the board (36):
 * Kitchen: E3 S
 * Sushi: E3 center
 * Boat: H2 SW
-* Burning: H4 N
+* Fire: H4 N
 * Courtyard: B4 center
 * Parking: C4 S
 * Boxes: D4 center
 * Gate: E4 NE
 * Fish: F4 SE
-* Dock: G4 N
+* Docks: G4 N
 * Benches: I4 NE
 * Broken: I4 S
 * Red: D5 center
@@ -58,13 +58,13 @@ Callouts already on the board (36):
 * Gardens: I7 NW
 * Balcony: F3 S
 * Dock Crates: G3 center
-* Burning Tank: H5 W
+* Fire Tank: H5 W
 
 Objectives:
 
 * Hardpoint P1 "Fish": F4 E
 * Hardpoint P2 "Red": D5 W
-* Hardpoint P3 "Burning": H3 S
+* Hardpoint P3 "Fire": H3 S
 * Hardpoint P4 "Gun": E6 W
 * Hardpoint P5 "Sushi": E3 NW
 * Hardpoint P6 "Statue": H6 S
