@@ -331,12 +331,12 @@ Callouts already on the board (43):
 * Block: C2 SE
 * Trees: D2 center
 * Mid Street: F2 S
-* Green: F2 E
 * Freezer: G2 E
 * Medical Stairs: H2 center
 * Medical: I2 N
 * Main Gate: A3 S
-* Driveway: C3 N
+* Driveway: C3 SW
+* Jeep: C3 N
 * Square: F3 E
 * Utility: G3 S
 * Containers: H3 NW
@@ -369,7 +369,7 @@ Callouts already on the board (43):
 Objectives:
 
 * Hardpoint P1 "Mid": E3 SE
-* Hardpoint P2 "Green": G2 NW
+* Hardpoint P2 "Barracks": G2 NW
 * Hardpoint P3 "Bridge": F5 SW
 * Hardpoint P4 "White Truck": C3 S
 * Hardpoint P5 "AC": H4 NW
