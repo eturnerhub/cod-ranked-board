@@ -8,7 +8,7 @@ This file has every callout and objective on the board, plus our unified naming 
 
 1. **Official CoD POIs & physical truth first:** Anchor major areas on the official Call of Duty tac-map POIs (`Smokestack`, `Conveyor`, `Excavator`, `Back Gate`, `Fuel Depot`, etc.) and physical structures actually visible in-game. Drop redundant filler words (`Basketball Court` -> `Court`, `Convenience Store` -> `Store`, `Foreman's Office` -> `Office`, `Parking Lot` -> `Parking`), never change what a spot actually is.
 2. **Full, plain English words — zero clipped slang or cryptic shorthand:** Never clip a word itself (`Generators` not `Gens`, `Excavator`/`Bulldozer` not `Dozer`, `Semi Truck` not `Semi`, `Balcony` not `Balc`, `Connector` not `Conn`, `Platform` not `Plat`, `Utility` not `Util`, `Scaffold` not `Scaff`). Avoid cryptic letters/jargon (`L`, `Zig`, `Moka`, `KTV`, `Admin`, `Dry`, `Long`, `Short`, `Triple`). Everyday acronyms (`AC`, `ATM`, `HVAC`, `TV`) and universal FPS `Mid` are fine.
-3. **Competitive connector grammar (`[Anchor] + [Feature]`):** Always prefix generic traversal features with their parent landmark or lane: `[Anchor] Stairs` / `[Anchor] Steps` (`Apartment Stairs`, `Control Stairs`, `Medical Stairs`, `Water Stairs`, `Mid Steps`, `Brick Steps`), `[Anchor] Ramp` (`Conveyor Ramp`, `Bridge Ramp`, `Loading Ramp`, `Pit Ramp`, `Fans Ramp`, `Alley Ramp`), `[Anchor] Cut` (`Mid Cut`, `Silo Cut`, `Storage Cut`, `Street Cut`), `[Anchor] Hop Up` (`Water Hop Up`, `Truck Hop Up`, `Mid Hop Up`), `[Anchor] Door` / `[Anchor] Window` (`Train Door`, `Street Door`, `Mid Window`), and `[Anchor] Alley` / `[Anchor] Street`.
+3. **Competitive connector grammar (`[Anchor] + [Feature]`):** Always prefix generic traversal features with their parent landmark or lane: `[Anchor] Stairs` / `[Anchor] Steps` (`Apartment Stairs`, `Control Stairs`, `Medical Stairs`, `Water Stairs`, `Mid Steps`, `Brick Steps`), `[Anchor] Ramp` (`Conveyor Ramp`, `Bridge Ramp`, `Pit Ramp`, `Fans Ramp`, `Alley Ramp`), `[Anchor] Cut` (`Mid Cut`, `Silo Cut`, `Storage Cut`, `Street Cut`), `[Anchor] Hop Up` (`Water Hop Up`, `Truck Hop Up`, `Mid Hop Up`), `[Anchor] Door` / `[Anchor] Window` (`Train Door`, `Street Door`, `Mid Window`), and `[Anchor] Alley` / `[Anchor] Street`.
 4. **Verticality & elevation (`level=over` ↑ / `level=under` ↓):** Label multi-story buildings once on the map (`Red`, `Sushi`, `Office`, `Boiler`) and use spoken `Top [Location]` / `Bottom [Location]` in comms. When a two-story or split-level structure has distinct upper and lower callouts, tag elevated/upstairs spots `level=over` (renders with an upward chevron `^`) and below-grade tunnels, basements, or underpasses `level=under` (renders in the recessed dashed + downward chevron `v` style).
 5. **Anti-clutter & disambiguation:** No compass directions (`North`, `South`, `East`, `West`), no hill/site codes (`P1`–`P6`, `T1`–`T3`), no `Spawn`-based callout names (spawns flip — anchor on permanent landmarks like `Hostel Street` and `Sushi Tank`), no bare colors on roads/streets (save colors for buildings/objects like `Red`, `Blue`, `Green`, `White Truck`, `Yellow Crate`), and no cross-source duplicate synonyms.
 6. **Weight tiers & build validation:** Assign `weight` (`1` Main buildings, main streets, major areas, and top callouts; `2` Side streets, alleys, doorways/gates, stairs/ramps/cuts, and secondary spots; `3` Vehicles, boxes/crates, and smaller cover spots) and place `x,y` directly on the feature in `callouts/<map>.csv` (or leave blank to compute from `cell` + `spot`). Run `python3 build.py` to regenerate `board/index.html`, `grid/*-grid.jpg`, `GEMINI.md`, and `gemini.txt` — `build.py` automatically validates naming rules and scans every map image for uncovered playable areas (`--gap-dist` to tune sensitivity). Open a pull request against `main`; merging deploys `board/` to GitHub Pages.
@@ -80,7 +80,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 5. Official CoD POIs: Convoy, Garage, Missile Cache, Mural, Research Room, Water Tower. Grid image: `grid/munition-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/munition-grid.jpg)
 
-Callouts already on the board (37):
+Callouts already on the board (36):
 
 * Chopper: C1 SE
 * Convoy: E1 S
@@ -89,7 +89,7 @@ Callouts already on the board (37):
 * Hangar: D2 S
 * Mid Hop Up: E2 E
 * Showers: E2 SW (under)
-* Top TV: E2 W (over)
+* TV: E2 W (over)
 * Maps: F2 SE (over)
 * Courtyard: G2 S
 * Hut: G2 E
@@ -112,7 +112,6 @@ Callouts already on the board (37):
 * Fences: D4 S
 * Missile Room: E4 NE
 * Loading: G4 E
-* Loading Ramp: H4 S
 * Statue: H4 E
 * Garage: D4 NW
 * Mural: I5 NW
