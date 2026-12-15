@@ -384,40 +384,40 @@ Callouts already on the board (36):
 
 * Kitchen: D2 SE
 * Bricks: F3 SE
-* Statue: H3 W
+* Statue: H4 NW
 * Mud: B4 W
 * Trench: C4 NW
 * Smokestack: E4 center
-* Platform: H4 NE
-* Barrels: B5 SE
+* Platform: I4 W
+* Barrels: C5 NW
 * Radio: E5 center
-* Garage: H7 NE
-* Gate: D7 E
+* Garage: I7 W
+* Gate: E7 W
 * Mid Street: E7 NE
-* Lockers: F7 E
-* Loading: B8 N
+* Lockers: G7 W
+* Loading: B7 SE
 * Stockpiles: B10 E
-* Catwalk: C8 SW
+* Catwalk: C8 center
 * Mid Steps: D8 S
-* Forklift: E8 E
+* Mid Truck: E8 E
 * Scaffold: G8 NW
 * Overpass: H8 SW
-* Garage Alley: I8 NE
+* Garage Alley: I8 E
 * Conveyor Ramp: C9 center
-* Conveyor: E9 E
-* Under Conveyor: F9 S (under)
+* Conveyor: E9 center
+* Under Conveyor: G9 W (under)
 * Posters: D10 SE
 * Truck Hop Up: F10 NW
 * Tunnel: H10 center (under)
 * Red: B11 E
 * Trucks: E11 NE
 * Trash: F11 S
-* Sorting: C12 SW
+* Sorting: C12 W
 * Wood: E12 N
-* Blue: F12 SE
-* Office: D14 W
-* Chute: D6 center
-* Flood Plain: F14 NW
+* Blue: F12 center
+* Office: C14 E
+* Chute: D6 W
+* Flood Plain: F14 center
 
 Objectives:
 
