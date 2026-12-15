@@ -24,10 +24,8 @@ Mid,E4,center,0.4720,0.5620,1,,RankKD MW4 map guide (Hardpoint name; merged dupl
 Broken,F4,E,0.5650,0.5950,3,,RankKD MW4 map guide
 AC,H4,NW,0.7250,0.5580,1,,RankKD MW4 map guide (Hardpoint name)
 Tarp,I4,S,0.8600,0.6410,3,,https://www.tacmaps.gg/
-Gas Tanks,I4,NW,0.8240,0.5440,3,,RankKD MW4 map guide
 Trailer,A5,center,0.0700,0.7150,3,,https://www.tacmaps.gg/
 Silos,D5,NW,0.3450,0.6950,3,,RankKD MW4 map guide
-Dome,E5,SE,0.4950,0.8320,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Office,F5,NW,0.5040,0.7280,2,,RankKD MW4 map guide
 Office Hole,E5,W,0.4220,0.7680,3,,https://www.tacmaps.gg/
 Catwalk,F5,E,0.5880,0.7820,2,,RankKD MW4 map guide
@@ -37,7 +35,7 @@ Server,H5,SW,0.7150,0.8550,1,,RankKD MW4 map guide
 Generators,I5,center,0.8700,0.8020,2,,RankKD MW4 map guide
 Garage,C5,SW,0.2270,0.8320,1,,RankKD MW4 map guide
 Green Crates,D6,N,0.3480,0.8840,3,,https://www.tacmaps.gg/
-Bridge,F6,W,0.5120,0.9080,1,,RankKD MW4 map guide (Hardpoint name)
-Fuel Depot,J4,W,0.9120,0.5750,2,,Official tac map (callofduty.com)
+Bridge,F6,W,0.5120,0.8850,1,,RankKD MW4 map guide (Hardpoint name; merged duplicate Dome)
+Fuel Depot,I4,E,0.8680,0.5580,2,,Official tac map (callofduty.com) (merged duplicate Gas Tanks)
 Back Medical,J1,S,0.9420,0.1300,3,,RankKD MW4 map guide
 Substation,J5,center,0.9440,0.7900,2,,Official MW4 Sentry map description (callofduty.com)

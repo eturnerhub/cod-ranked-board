@@ -21,7 +21,7 @@ Each map uses the in game tac map with north up and a grid on top. Columns are l
 
 Modes: Hardpoint, Search & Destroy, Hijack. Grid: columns A to J, rows 1 to 8. Official CoD POIs: Alley, Boathouse, Fish Market, Hostel, Residential. Grid image: `grid/lotus-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/lotus-grid.jpg)
 
-Callouts already on the board (37):
+Callouts already on the board (36):
 
 * Flowers: B2 SE
 * Hostel Street: C2 center
@@ -50,7 +50,6 @@ Callouts already on the board (37):
 * Planters: D6 SE
 * Gun: E6 W
 * White Truck: G6 N
-* Market: H6 W
 * Statue: H6 S
 * Alley: E7 E
 * Shed: F7 N
@@ -194,7 +193,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Official CoD POIs: Loading Dock, Reactor Hall, Statue, Train Cars, Train Engine, Transformers. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (41):
+Callouts already on the board (39):
 
 * Engine: G2 W
 * Office: I3 W
@@ -226,13 +225,11 @@ Callouts already on the board (41):
 * Shed: H9 SE
 * Lockers: E10 center
 * Blue: G11 center
-* Pumps: C11 SE
 * Connector: D11 NE
 * Train: F11 N
-* Flood: C12 S
+* Flood: C12 N
 * Caution: E12 W
-* Waste: G12 SW
-* Barrels: H12 W
+* Barrels: G12 E
 * Statue: F14 N
 * Street Door: F5 S
 * Blue Platform: H11 SE
@@ -258,7 +255,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 5. Official CoD POIs: Center, HVAC, Parking Lot, Patio, Skylight. Grid image: `grid/rooftops-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/rooftops-grid.jpg)
 
-Callouts already on the board (42):
+Callouts already on the board (40):
 
 * Scaffold: F1 E
 * Parking: A2 E
@@ -298,8 +295,6 @@ Callouts already on the board (42):
 * HVAC: C4 center
 * Tower: I4 N
 * Mid Cut: F3 N
-* Greenhouse: I2 NW
-* Skylight: H3 E
 * Catwalk: H4 N
 * Pigeons: G3 SE
 
@@ -320,7 +315,7 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Official CoD POIs: Barracks, Control Center, Driveway, Fuel Depot, Generator. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (42):
+Callouts already on the board (40):
 
 * Elbow: B1 SE
 * Shack: D1 SW
@@ -347,10 +342,8 @@ Callouts already on the board (42):
 * Broken: F4 E
 * AC: H4 NW
 * Tarp: I4 S
-* Gas Tanks: I4 NW
 * Trailer: A5 center
 * Silos: D5 NW
-* Dome: E5 SE
 * Office: F5 NW
 * Office Hole: E5 W
 * Catwalk: F5 E
@@ -361,7 +354,7 @@ Callouts already on the board (42):
 * Garage: C5 SW
 * Green Crates: D6 N
 * Bridge: F6 W
-* Fuel Depot: J4 W
+* Fuel Depot: I4 E
 * Back Medical: J1 S
 * Substation: J5 center
 

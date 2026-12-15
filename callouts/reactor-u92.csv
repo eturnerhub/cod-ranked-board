@@ -29,13 +29,11 @@ Forklift,I9,NW,0.8320,0.5180,3,,RankKD MW4 map guide
 Shed,H9,SE,0.7880,0.5680,3,,RankKD MW4 map guide
 Lockers,E10,center,0.4520,0.6120,2,,RankKD MW4 map guide
 Blue,G11,center,0.6480,0.6680,1,,RankKD MW4 map guide
-Pumps,C11,SE,0.2650,0.6940,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
 Connector,D11,NE,0.3680,0.6420,2,,RankKD MW4 map guide
 Train,F11,N,0.5400,0.6480,1,,RankKD MW4 map guide
-Flood,C12,S,0.2650,0.7620,1,,RankKD MW4 map guide (Hardpoint name)
+Flood,C12,N,0.2650,0.7280,1,,RankKD MW4 map guide (Hardpoint name; merged duplicate Pumps)
 Caution,E12,W,0.4480,0.7250,3,,https://www.tacmaps.gg/
-Waste,G12,SW,0.6420,0.7550,3,,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
-Barrels,H12,W,0.7220,0.7550,1,,RankKD MW4 map guide (Hardpoint name)
+Barrels,G12,E,0.6950,0.7550,1,,RankKD MW4 map guide (Hardpoint name; merged duplicate Waste)
 Statue,F14,N,0.5360,0.8320,1,,RankKD MW4 map guide
 Street Door,F5,S,0.5450,0.3050,2,,Physical landmark (north blast door of Mid opening to Street)
 Blue Platform,H11,SE,0.7820,0.6850,3,,https://www.tacmaps.gg/ (was Plat)
