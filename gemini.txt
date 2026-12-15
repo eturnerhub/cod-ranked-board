@@ -169,7 +169,7 @@ Callouts already on the board (32):
 * Yellow Crate: H5 W
 * Forklift: D6 NE
 * Pallets: D6 S
-* Excavator: E6 center
+* Scoop: E6 center
 * Packing: F6 NE
 * Back Alley: H6 S
 * Garage: E7 center
