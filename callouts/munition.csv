@@ -6,7 +6,7 @@ Nuke,C2,E,0.2710,0.3450,3,,https://www.tacmaps.gg/
 Hangar,D2,S,0.3530,0.4220,1,,RankKD MW4 map guide
 Mid Hop Up,E2,E,0.4910,0.3240,3,,RankKD MW4 map guide
 Showers,E2,SW,0.4240,0.4140,2,under,"https://www.youtube.com/watch?v=ujdEUJ3a1kY (33:08, 37:09)"
-Top TV,E2,W,0.4240,0.3320,2,over,RankKD MW4 map guide
+TV,E2,W,0.4240,0.3320,2,over,RankKD MW4 map guide
 Maps,F2,SE,0.5850,0.3600,2,over,RankKD MW4 map guide
 Courtyard,G2,S,0.6520,0.3950,1,,RankKD MW4 map guide
 Hut,G2,E,0.6840,0.3250,1,,RankKD MW4 map guide (Hardpoint name)
@@ -29,7 +29,6 @@ Crate,D4,NE,0.3850,0.6500,3,,RankKD MW4 map guide
 Fences,D4,S,0.3520,0.8220,3,,https://www.tacmaps.gg/
 Missile Room,E4,NE,0.4900,0.7040,1,,RankKD MW4 map guide (Hardpoint name)
 Loading,G4,E,0.6820,0.7420,2,,RankKD MW4 map guide
-Loading Ramp,H4,S,0.7350,0.7900,2,,https://www.tacmaps.gg/
 Statue,H4,E,0.7865,0.7350,3,,RankKD MW4 map guide
 Garage,D4,NW,0.3060,0.6540,1,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
 Mural,I5,NW,0.8050,0.8700,2,,Community callout map (MW4 Callout Atlas / r/modernwarfare4)
