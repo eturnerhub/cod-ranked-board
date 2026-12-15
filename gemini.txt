@@ -192,7 +192,7 @@ Objectives:
 
 Modes: Hardpoint, Search & Destroy. Grid: columns A to J, rows 1 to 16. Official CoD POIs: Loading Dock, Reactor Hall, Statue, Train Cars, Train Engine, Transformers. Grid image: `grid/reactor-u92-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/reactor-u92-grid.jpg)
 
-Callouts already on the board (39):
+Callouts already on the board (38):
 
 * Engine: G2 W
 * Office: I3 W
@@ -223,20 +223,20 @@ Callouts already on the board (39):
 * Forklift: I9 NW
 * Shed: H9 SE
 * Lockers: E10 center
-* Blue: G11 center
+* Blue: G10 S
 * Connector: D11 NE
 * Train: F11 N
 * Flood: C12 N
 * Caution: E12 W
-* Barrels: G12 E
+* Barrels: H12 NE
 * Statue: F14 N
 * Street Door: F5 S
-* Blue Platform: H11 SE (over)
 * Lights: C10 S
 
 Coverage gap scan candidates (playable floor far from any callout):
 
 * B11 W (`0.1050, 0.6614`) — 1.56 grid cells from Maintenance
+* G13 E (`0.6750, 0.7880`) — 1.55 grid cells from Statue
 
 Objectives:
 
