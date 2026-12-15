@@ -43,20 +43,20 @@ Callouts already on the board (37):
 * Benches: I4 NE
 * Broken: I4 S
 * Red: D5 center
-* Mid Cut: E5 SE
+* Mid Cut: F5 W
 * Mid Tank: E4 S
 * Mid Street: F5 center
 * Street: I5 NW
 * Planters: D6 SE
 * Gun: E6 W
 * White Truck: G6 N
-* Market: G6 E
+* Market: H6 W
 * Statue: H6 S
 * Alley: E7 E
 * Shed: F7 N
 * Coffee: G7 W
 * Hostel: B2 N
-* Gardens: H7 NE
+* Gardens: I7 NW
 * Balcony: F3 S
 * Dock Crates: G3 center
 * Burning Tank: H5 W
@@ -92,7 +92,7 @@ Callouts already on the board (37):
 * Showers: E2 S
 * Top TV: E2 W
 * Maps: F2 SE
-* Courtyard: G2 S
+* Courtyard: G2 SE
 * Hut: G2 E
 * Generators: H2 E
 * Side Road: H2 N
@@ -104,13 +104,13 @@ Callouts already on the board (37):
 * Mid Window: E3 SE
 * Top Bridge: E3 NE
 * Basement: F3 center (under)
-* Mid Street: G3 SW
+* Mid Street: G3 W
 * Mid Truck: G3 E
 * Gate: H3 SW
 * Shack: H3 E
 * Water Tower: C4 SE
 * Crate: D4 NE
-* Fences: D4 S
+* Fences: E4 SW
 * Missile Room: E4 NE
 * Loading: G4 center
 * Loading Ramp: G4 SE
@@ -147,14 +147,14 @@ Callouts already on the board (32):
 * Pit: C2 N
 * Refinery: E2 SE
 * Water Stairs: E2 N
-* Tarp: F2 SE
-* Water Hop Up: F2 NW
+* Tarp: G2 SW
+* Water Hop Up: F2 N
 * Water: G2 NE
 * Generators: I2 SW
 * Pit Ramp: B3 NE
 * Pit Box: C3 W
 * Lockers: D3 NE
-* Fans: F3 NE
+* Fans: G3 W
 * Bridge: G3 S
 * Underpass: G3 N (under)
 * Silos: B4 W
@@ -162,18 +162,18 @@ Callouts already on the board (32):
 * Washroom: H3 S
 * Bridge Ramp: H4 W
 * Back Gate: J4 W
-* Silo Cut: C5 NW
+* Silo Cut: C5 N
 * Fire: E5 NW
 * Main Road: F5 N
 * Jeep: G5 N
-* Dumpster: H5 E
+* Dumpster: I5 W
 * Yellow Crate: H5 W
 * Forklift: D6 NE
 * Pallets: D6 S
 * Excavator: E6 center
 * Packing: F6 NE
 * Back Alley: H6 S
-* Garage: E7 NW
+* Garage: E7 center
 * Warehouse: D5 E
 
 Objectives:
@@ -201,7 +201,7 @@ Callouts already on the board (41):
 * Entrance: E4 N
 * Hallway: E4 S
 * Street: F4 center
-* Control Stairs: B5 S
+* Control Stairs: B6 NW
 * Control: C5 center
 * Street Cut: G5 center
 * Sign: I5 N
@@ -220,10 +220,10 @@ Callouts already on the board (41):
 * Boxes: D9 SW
 * Broken: D9 E
 * Desk: E9 S
-* Alley: G9 NE
+* Alley: H9 NW
 * Balcony: H9 S
 * Forklift: I9 NW
-* Shed: I9 SW
+* Shed: H9 SE
 * Lockers: E10 center
 * Blue: G11 center
 * Pumps: C11 SE
@@ -232,7 +232,7 @@ Callouts already on the board (41):
 * Flood: C12 S
 * Caution: E12 W
 * Waste: G12 SW
-* Barrels: H12 S
+* Barrels: H12 W
 * Statue: F14 N
 * Street Door: F5 S
 * Blue Platform: H11 SE
@@ -240,7 +240,7 @@ Callouts already on the board (41):
 
 Coverage gap scan candidates (playable floor far from any callout):
 
-* B11 W (`0.1050, 0.6614`) — 1.57 grid cells from Maintenance
+* B11 W (`0.1050, 0.6614`) — 1.56 grid cells from Maintenance
 
 Objectives:
 
@@ -264,42 +264,42 @@ Callouts already on the board (42):
 * Parking: A2 E
 * Cones: B2 S
 * Elevator: B2 NW
-* Vents: B2 NE
+* Vents: C2 NW
 * Fans: C2 S
-* Fans Ramp: C2 NE
+* Fans Ramp: D2 NW
 * Electrical: D2 S
-* Bar: E2 E
+* Bar: F2 W
 * Patio: E2 N
-* Construction: G2 NW
+* Construction: G2 center
 * Pallets: F2 S
 * Storage Cut: G2 S
 * Storage: G2 SE
-* Sandbags: H2 NW
+* Sandbags: H2 center
 * Garden: I2 SW
 * Chopper: B3 SE
 * Platform: D3 center
-* Bins: E3 E
+* Bins: F3 W
 * Connector: E3 SE (under)
 * Laundry: E3 N
-* Stairwell: E3 SW
+* Stairwell: D3 SE
 * Mid: F3 SW
 * Blue Tarp: F3 SE
 * Boiler: G3 W
-* Lights: G3 NE
+* Lights: H3 NW
 * Dark: H3 N (under)
 * Glass: H3 S
-* Square: D4 N
-* Generators: E4 W
+* Square: D4 NE
+* Generators: E4 center
 * AC: F4 W
-* Water Tower: G4 center
+* Water Tower: G4 E
 * Dish: H4 center
-* Balcony: I4 W
+* Balcony: I4 center
 * Graffiti: J4 W
 * HVAC: C4 center
 * Tower: I4 N
 * Mid Cut: F3 N
 * Greenhouse: I2 NW
-* Skylight: H3 center
+* Skylight: H3 E
 * Catwalk: H4 N
 * Pigeons: G3 SE
 
@@ -325,44 +325,44 @@ Callouts already on the board (43):
 * Elbow: B1 SE
 * Shack: D1 SW
 * Overhang: E1 E (under)
-* Barracks: G1 SW
+* Barracks: F1 S
 * Fridge: H1 W
 * Tanker: B2 E
-* Block: D2 W
-* Trees: D2 NW
+* Block: C2 SE
+* Trees: D2 center
 * Mid Street: F2 S
-* Green: G2 NW
-* Freezer: H2 NW
+* Green: F2 E
+* Freezer: G2 E
 * Medical Stairs: H2 center
-* Medical: I2 NE
-* Main Gate: A3 SW
+* Medical: I2 N
+* Main Gate: A3 S
 * Driveway: C3 N
-* Square: F3 center
-* Utility: G3 SE
+* Square: F3 E
+* Utility: G3 S
 * Containers: H3 NW
-* Helipad: I2 SE
+* Helipad: J2 SW
 * Crash: B4 N
 * White Truck: C4 NE
-* Control: D4 E
-* Mid: E4 NE
-* Broken: F4 center
+* Control: E4 W
+* Mid: E4 center
+* Broken: F4 E
 * AC: H4 NW
-* Tarp: H4 SE
+* Tarp: I4 S
 * Gas Tanks: I4 NW
-* Trailer: A5 NE
-* Silos: D5 NE
+* Trailer: A5 center
+* Silos: D5 NW
 * Dome: E5 SE
-* Office: E5 NW
+* Office: F5 NW
 * Office Hole: E5 W
-* Catwalk: F5 center
+* Catwalk: F5 E
 * Mid Alley: G5 N
-* Vent: G5 NE (under)
+* Vent: G5 E (under)
 * Server: H5 SW
-* Generators: I5 SW
-* Garage: C5 S
+* Generators: I5 center
+* Garage: C5 SW
 * Green Crates: D6 N
-* Bridge: F6 NW
-* Fuel Depot: I4 NE
+* Bridge: F6 W
+* Fuel Depot: J4 W
 * Back Medical: J1 S
 * Substation: J5 center
 
@@ -437,7 +437,7 @@ Callouts already on the board (34):
 * Pillars: H3 SE
 * Secret: I3 NW
 * Brick Steps: C4 W
-* Dumpster: A5 E
+* Dumpster: B5 W
 * Bench: E5 S
 * Back Truck: G6 NE
 * Game Room: I5 SW
@@ -450,15 +450,15 @@ Callouts already on the board (34):
 * Back Alley: B7 center
 * Main Street: E7 NW
 * Store Street: G7 SE
-* Counter: I7 SE
+* Counter: I7 W
 * Store: H7 SE
 * Crab: F9 SW
 * Bar: H9 NW
 * Bar Alley: H9 S
 * Tents: I9 N
-* Bikes: A10 NE
+* Bikes: A10 center
 * Tank: F11 N
-* Parking: G11 NE
+* Parking: H11 W
 * Apartments: B8 center
 * Crosswalk: D3 S
 * Cars: E8 E

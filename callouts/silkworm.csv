@@ -1,35 +1,35 @@
 name,cell,spot,x,y,weight,level,source
-Court,E2,center,0.4600,0.1250,1,,Official tac map (callofduty.com)
-Warehouse,F2,E,0.5880,0.1350,1,,https://www.tacmaps.gg/
-Pillars,H3,SE,0.7680,0.2650,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Secret,I3,NW,0.8170,0.1959,3,,https://www.tacmaps.gg/
-Brick Steps,C4,W,0.2280,0.3180,3,,https://www.tacmaps.gg/
-Dumpster,A5,E,0.0880,0.4150,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Bench,E5,S,0.4500,0.4360,3,,https://www.tacmaps.gg/
-Back Truck,G6,NE,0.6880,0.4580,3,,https://www.tacmaps.gg/
-Game Room,I5,SW,0.8180,0.4380,1,,Official tac map (callofduty.com)
+Court,E2,center,0.4450,0.1180,1,,Official tac map (callofduty.com)
+Warehouse,F2,E,0.5880,0.1320,1,,https://www.tacmaps.gg/
+Pillars,H3,SE,0.7620,0.3050,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Secret,I3,NW,0.8120,0.1980,3,,https://www.tacmaps.gg/
+Brick Steps,C4,W,0.2000,0.3280,3,,https://www.tacmaps.gg/
+Dumpster,B5,W,0.1050,0.4100,3,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Bench,E5,S,0.4520,0.4350,3,,https://www.tacmaps.gg/
+Back Truck,G6,NE,0.6920,0.4550,3,,https://www.tacmaps.gg/
+Game Room,I5,SW,0.8220,0.4420,1,,Official tac map (callofduty.com)
 Bricks,B6,N,0.1350,0.4780,3,,https://www.tacmaps.gg/
-Alley Ramp,C6,SE,0.2830,0.5262,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:16:20); https://www.youtube.com/watch?v=Qn5T4WrqfVE (22:32)
-ATM,E6,E,0.4700,0.5020,3,,https://www.tacmaps.gg/
-Main Truck,E6,W,0.4120,0.4920,3,,https://www.tacmaps.gg/
-Subway,F6,S,0.5560,0.5250,1,under,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Music,I6,center,0.8500,0.4965,2,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (17:56, 25:24)"
-Back Alley,B7,center,0.1420,0.5815,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qn5T4WrqfVE (13:53) (was Apartment Alley)
-Main Street,E7,NW,0.4287,0.5700,1,,Official tac map (callofduty.com)
-Store Street,G7,SE,0.6965,0.6048,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Counter,I7,SE,0.8830,0.6165,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (29:00)
-Store,H7,SE,0.7850,0.6180,1,,"https://www.youtube.com/watch?v=Qt5jn8a4twk (1:06:57, 1:12:38); https://www.youtube.com/watch?v=q2i2aMHR0rs (16:44, 28:37) (was Convenience Store)"
-Crab,F9,SW,0.5120,0.7880,2,,https://www.tacmaps.gg/
-Bar,H9,NW,0.7220,0.7480,1,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:15:43); https://www.youtube.com/watch?v=Qn5T4WrqfVE (18:57); https://www.youtube.com/watch?v=q2i2aMHR0rs (12:57, 16:54)"
-Bar Alley,H9,S,0.7450,0.7970,2,,https://www.tacmaps.gg/
-Tents,I9,N,0.8500,0.7375,3,,https://www.tacmaps.gg/
-Bikes,A10,NE,0.0830,0.8277,3,,https://www.tacmaps.gg/
-Tank,F11,N,0.5370,0.9100,3,,https://www.tacmaps.gg/
-Parking,G11,NE,0.6800,0.9150,1,,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
-Apartments,B8,center,0.1650,0.6850,2,,Official MW4 Silkworm guide & MW4 Callout Atlas
-Crosswalk,D3,S,0.3550,0.2450,2,,Official MW4 Silkworm tac map (callofduty.com)
-Cars,E8,E,0.4850,0.6900,3,,Official MW4 Silkworm Beta guide (callofduty.com)
-Apartment Stairs,D8,W,0.3080,0.6760,2,,Physical landmark (stairs connecting Apartments/Back Alley to Main Street; formerly Zig on TacMaps.gg)
-Karaoke,E3,S,0.4500,0.2554,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
-Barbecue,G3,W,0.6250,0.2280,2,,https://www.tacmaps.gg/
-Mid Cut,F5,S,0.5560,0.4380,2,,https://www.tacmaps.gg/
+Alley Ramp,C6,SE,0.2850,0.5240,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:16:20); https://www.youtube.com/watch?v=Qn5T4WrqfVE (22:32)
+ATM,E6,E,0.4600,0.5080,3,,https://www.tacmaps.gg/
+Main Truck,E6,W,0.4060,0.4860,3,,https://www.tacmaps.gg/
+Subway,F6,S,0.5580,0.5450,1,under,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Music,I6,center,0.8550,0.5050,2,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (17:56, 25:24)"
+Back Alley,B7,center,0.1420,0.5820,1,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qn5T4WrqfVE (13:53) (was Apartment Alley)
+Main Street,E7,NW,0.4250,0.5780,1,,Official tac map (callofduty.com)
+Store Street,G7,SE,0.6780,0.6050,1,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Counter,I7,W,0.8580,0.6180,3,,https://www.tacmaps.gg/; https://www.youtube.com/watch?v=q2i2aMHR0rs (29:00)
+Store,H7,SE,0.7950,0.6150,1,,"https://www.youtube.com/watch?v=Qt5jn8a4twk (1:06:57, 1:12:38); https://www.youtube.com/watch?v=q2i2aMHR0rs (16:44, 28:37) (was Convenience Store)"
+Crab,F9,SW,0.5050,0.7980,2,,https://www.tacmaps.gg/
+Bar,H9,NW,0.7450,0.7520,1,,"https://www.tacmaps.gg/; https://www.youtube.com/watch?v=Qt5jn8a4twk (1:15:43); https://www.youtube.com/watch?v=Qn5T4WrqfVE (18:57); https://www.youtube.com/watch?v=q2i2aMHR0rs (12:57, 16:54)"
+Bar Alley,H9,S,0.7620,0.8150,2,,https://www.tacmaps.gg/
+Tents,I9,N,0.8550,0.7420,3,,https://www.tacmaps.gg/
+Bikes,A10,center,0.0720,0.8050,3,,https://www.tacmaps.gg/
+Tank,F11,N,0.5350,0.9140,3,,https://www.tacmaps.gg/
+Parking,H11,W,0.7050,0.9120,1,,https://www.tacmaps.gg/; https://github.com/Emad4770/mw4-callout-atlas/blob/main/mw4_callouts/CALLOUTS.md
+Apartments,B8,center,0.1550,0.6850,2,,Official MW4 Silkworm guide & MW4 Callout Atlas
+Crosswalk,D3,S,0.3750,0.2450,2,,Official MW4 Silkworm tac map (callofduty.com)
+Cars,E8,E,0.4780,0.6880,3,,Official MW4 Silkworm Beta guide (callofduty.com)
+Apartment Stairs,D8,W,0.3020,0.6780,2,,Physical landmark (stairs connecting Apartments/Back Alley to Main Street; formerly Zig on TacMaps.gg)
+Karaoke,E3,S,0.4360,0.2820,2,,"Community callout map (Reddit r/modernwarfare4, ""Map callouts - all 6v6 maps"")"
+Barbecue,G3,W,0.6350,0.2220,2,,https://www.tacmaps.gg/
+Mid Cut,F5,S,0.5550,0.4400,2,,https://www.tacmaps.gg/
