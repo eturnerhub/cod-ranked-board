@@ -100,7 +100,7 @@ Callouts already on the board (37):
 * Oil Tanker: C3 NW
 * Balcony: E3 NW (over)
 * Low Bridge: E2 SE (under)
-* Mid Window: E3 SE (over)
+* Mid Window: E3 SE
 * Top Bridge: E2 SE (over)
 * Basement: F3 NE (under)
 * Mid Street: G3 S
