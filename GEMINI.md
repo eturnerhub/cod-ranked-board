@@ -320,7 +320,7 @@ Objectives:
 
 Modes: Hardpoint. Grid: columns A to J, rows 1 to 6. Official CoD POIs: Barracks, Control Center, Driveway, Fuel Depot, Generator. Grid image: `grid/sentry-grid.jpg` (https://raw.githubusercontent.com/eturnerhub/cod-ranked-board/main/grid/sentry-grid.jpg)
 
-Callouts already on the board (43):
+Callouts already on the board (42):
 
 * Elbow: B1 SE
 * Shack: D1 SW
@@ -343,7 +343,6 @@ Callouts already on the board (43):
 * Helipad: J2 SW
 * Crash: B4 N
 * White Truck: C4 NE
-* Control: E4 W
 * Mid: E4 center
 * Broken: F4 E
 * AC: H4 NW
