@@ -452,7 +452,7 @@ Callouts already on the board (34):
 * Counter: I7 W
 * Store: H7 SE
 * Crab: F9 SW
-* Bar: H9 NW
+* Bar: H8 SE
 * Bar Alley: H9 S
 * Tents: I9 N
 * Bikes: A10 center
